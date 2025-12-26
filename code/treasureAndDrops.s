@@ -200,7 +200,7 @@ giveTreasure_body:
 ; column with the parameter in the third column.
 ; Example: When Link gets the seed satchel, he also gets 20 ember seeds.
 @extraItemsToAddTable:
-	.db TREASURE_SEED_SATCHEL	TREASURE_EMBER_SEEDS		$20
+	.db TREASURE_SEED_SATCHEL	TREASURE_MYSTERY_SEEDS		$ff
 	.db TREASURE_HEART_CONTAINER	TREASURE_HEART_REFILL		$40
 	.db TREASURE_BOMB_FLOWER	TREASURE_BOMB_FLOWER_LOWER_HALF	$00
 	.db TREASURE_TUNE_OF_ECHOES	TREASURE_HARP			$01
@@ -426,25 +426,38 @@ giveTreasure_body:
 
 ; Add a ring to the unappraised ring list.
 @mode9:
-	; Setting bit 6 means the ring is unappraised
-	set 6,c
-	call realignUnappraisedRings
+    ld a,c
+    ld hl,wRingsObtained
+    call checkFlag
+    ret nz
 
-	; Check that there are less than 64 unappraised rings (checking aginst a bcd
-	; number)
-	cp $64
-	jr c,+
+    ; Mark as owned/appraised
+    ld a,c
+    call setFlag
 
-	; If there are already 64 unappraised rings, remove one duplicate ring and
-	; re-align the list.
-	call @removeOneDuplicateRing
-	call realignUnappraisedRings
-+
-	; Add the ring to the end of the list
-	ld a,c
-	ld (wUnappraisedRingsEnd-1),a
-	jr realignUnappraisedRings
+    ld a,GLOBALFLAG_OBTAINED_RING_BOX
+    call checkGlobalFlag
+    ret nz
 
+    ld a,GLOBALFLAG_OBTAINED_RING_BOX
+    call setGlobalFlag
+    call vasu_giveRingBox
+
+vasu_giveRingBox:
+	call getFreeInteractionSlot
+	ldbc TREASURE_RING_BOX, $04
+	ld (hl),INTERAC_TREASURE
+	inc l
+	ld (hl),b
+	inc l
+	ld (hl),c
+	ld l,Interaction.yh
+	ld a,(w1Link.yh)
+	ldi (hl),a
+	inc l
+	ld a,(w1Link.xh)
+	ld (hl),a
+	ret
 ;;
 ; Decides on one ring to remove by counting all of the unappraised rings and finding the
 ; one with the most duplicates.
@@ -894,14 +907,14 @@ itemDropSetTable:
 itemDropAvailabilityTable:
 	.db <wc608, $ff				; ITEM_DROP_FAIRY
 	.db <wc608, $ff				; ITEM_DROP_HEART
-	.db <wc608, $ff				; ITEM_DROP_1_RUPEE
-	.db <wc608, $ff				; ITEM_DROP_5_RUPEES
+	.db <wLinkNameNullTerminator, $00	; ITEM_DROP_1_ORE_CHUNK
+	.db <wLinkNameNullTerminator, $00	; ITEM_DROP_10_ORE_CHUNKS
 	.db (<wObtainedTreasureFlags+TREASURE_BOMBS/8)        , 1<<(TREASURE_BOMBS&7)
-	.db (<wObtainedTreasureFlags+TREASURE_EMBER_SEEDS/8)  , 1<<(TREASURE_EMBER_SEEDS&7)
-	.db (<wObtainedTreasureFlags+TREASURE_SCENT_SEEDS/8)  , 1<<(TREASURE_SCENT_SEEDS&7)
-	.db (<wObtainedTreasureFlags+TREASURE_PEGASUS_SEEDS/8), 1<<(TREASURE_PEGASUS_SEEDS&7)
-	.db (<wObtainedTreasureFlags+TREASURE_GALE_SEEDS/8)   , 1<<(TREASURE_GALE_SEEDS&7)
-	.db (<wObtainedTreasureFlags+TREASURE_MYSTERY_SEEDS/8), 1<<(TREASURE_MYSTERY_SEEDS&7)
+	.db (<wObtainedTreasureFlags+TREASURE_BOMBS/8)  , 1<<(TREASURE_BOMBS&7)
+	.db (<wObtainedTreasureFlags+TREASURE_BOMBS/8)  , 1<<(TREASURE_BOMBS&7)
+	.db (<wObtainedTreasureFlags+TREASURE_BOMBS/8), 1<<(TREASURE_BOMBS&7)
+	.db (<wObtainedTreasureFlags+TREASURE_BOMBS/8)   , 1<<(TREASURE_BOMBS&7)
+	.db (<wObtainedTreasureFlags+TREASURE_BOMBS/8), 1<<(TREASURE_BOMBS&7)
 	.db <wLinkNameNullTerminator, $00	; ITEM_DROP_0a
 	.db <wLinkNameNullTerminator, $00	; ITEM_DROP_0b
 .ifdef ROM_AGES

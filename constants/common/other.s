@@ -43,14 +43,14 @@
 	.define OVERWORD_MAP_POPUP_SHIFT_INDEX_Y	8
 
 	; Subrosia size (seasons only)
-	.define SUBROSIA_WIDTH	11
+	.define SUBROSIA_WIDTH	7
 	.define SUBROSIA_HEIGHT	8
 
-	.define SUBROSIA_MAP_START_X	4
+	.define SUBROSIA_MAP_START_X	9
 	.define SUBROSIA_MAP_START_Y	5
 
-	.define SUBROSIA_MAP_POPUP_SHIFT_INDEX_X	5
-	.define SUBROSIA_MAP_POPUP_SHIFT_INDEX_Y	4
+	.define SUBROSIA_MAP_POPUP_SHIFT_INDEX_X	4
+	.define SUBROSIA_MAP_POPUP_SHIFT_INDEX_Y	5
 
 	.define NUM_DUNGEONS		$0c
 	.define NUM_DUNGEONS_DIV_8	2 ; Above value divided by 8, rounded up

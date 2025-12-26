@@ -80,6 +80,7 @@ breakableTileCollisionTable:
 	.db $f9 $00
 	.db $f2 $0d
 	.db $e9 $09
+	.db $d9 $0e
 	.db $01 $17
 	.db $04 $17
 	.db $05 $17
@@ -131,6 +132,8 @@ breakableTileCollisionTable:
 	.db $be $17
 	.db $bf $17
 	.db $2f $16
+	.db $10 $33
+	.db $fc $32
 	.db $00
 
 @indoors:
@@ -158,6 +161,8 @@ breakableTileCollisionTable:
 	.db $15 $2b
 	.db $2b $2c
 	.db $2a $2c
+	.db $d9 $30
+	.db $df $31
 	.db $00
 
 @sidescrolling:
@@ -215,29 +220,32 @@ breakableTileModes:
 	m_BreakableTileData %00000010 %00000000 %0000 $0 $0a $e1 ; $16
 	m_BreakableTileData %00000010 %00000000 %0000 $a $0a $e1 ; $17
 	m_BreakableTileData %00000010 %00000000 %0000 $b $0a $e1 ; $18
-	m_BreakableTileData %11101101 %10001100 %0010 $1 $00 $a0 ; $19
+	m_BreakableTileData %11101101 %10001101 %0110 $1 $00 $a0 ; $19
 	m_BreakableTileData %11101101 %10001100 %0010 $0 $00 $a0 ; $1a
 	m_BreakableTileData %11101101 %10001100 %0010 $0 $40 $45 ; $1b
 	m_BreakableTileData %11101101 %10001100 %0010 $0 $00 $f3 ; $1c
 	m_BreakableTileData %10100100 %10000000 %0000 $0 $06 $a0 ; $1d
-	m_BreakableTileData %10100100 %10000000 %0000 $0 $46 $45 ; $1e
+	m_BreakableTileData %10100100 %10000000 %0000 $2 $06 $8c ; $1e
 	m_BreakableTileData %10100100 %10000000 %0000 $2 $06 $a0 ; $1f
 	m_BreakableTileData %10100100 %10000000 %0000 $0 $46 $0d ; $20
-	m_BreakableTileData %00001100 %00000000 %0000 $0 $06 $a0 ; $21
-	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $34 ; $22
-	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $35 ; $23
-	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $36 ; $24
-	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $37 ; $25
+	m_BreakableTileData %00000000 %00000100 %0000 $0 $c6 $4c ; $21
+	m_BreakableTileData %00000000 %00000100 %0000 $0 $c6 $34 ; $22
+	m_BreakableTileData %00000000 %00000100 %0000 $0 $c6 $35 ; $23
+	m_BreakableTileData %00000000 %00000100 %0000 $0 $c6 $36 ; $24
+	m_BreakableTileData %00000000 %00000100 %0000 $0 $c6 $37 ; $25
 	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $34 ; $26
 	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $35 ; $27
 	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $36 ; $28
 	m_BreakableTileData %00001100 %00000000 %0000 $0 $c6 $37 ; $29
-	m_BreakableTileData %11111100 %00000000 %0000 $0 $06 $a0 ; $2a
-	m_BreakableTileData %10000100 %00000000 %0000 $4 $06 $4c ; $2b
+	m_BreakableTileData %11111101 %00000000 %0000 $0 $00 $4c ; $2a
+	m_BreakableTileData %10000100 %00000000 %0000 $4 $06 $fa ; $2b
 	m_BreakableTileData %01100000 %00000000 %0000 $0 $07 $00 ; $2c
 	m_BreakableTileData %01101001 %00001100 %0100 $0 $10 $ef ; $2d
 	m_BreakableTileData %00000010 %00000000 %0000 $c $0a $4c ; $2e
 	m_BreakableTileData %00001100 %00000000 %0000 $0 $06 $01 ; $2f
-
+	m_BreakableTileData %00000010 %00000001 %1110 $4 $19 $8c ; $30
+	m_BreakableTileData %00000010 %00000000 %0000 $0 $c6 $44 ; $31
+	m_BreakableTileData %10100100 %10000000 %0000 $2 $06 $2d ; $32
+	m_BreakableTileData %10100100 %10000000 %0000 $2 $06 $84 ; $33
 caneBreakableTileData:
 	m_BreakableTileData %01111100 %00000001 %1101 $0 $1f $00

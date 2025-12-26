@@ -22,5 +22,5 @@ seedsDontBounceTilesTable:
 @indoors:
 @dungeons:
 	.db TILEINDEX_UNLIT_TORCH
-	.db TILEINDEX_LIT_TORCH
+	.db $20 $21 $22 $23 $1f $30 $31 $32 $33
 	.db $00

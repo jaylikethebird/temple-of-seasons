@@ -1,4 +1,10 @@
-; See data/ages/staticDungeonObjects.s for documentation
+; Data format:
+; b0: object type (3=interaction, 4=enemy, 5=part)
+; b1: room index
+; b2: High byte of ID
+; b3: Bits 0-6 = low byte of id, bit 7 sets bit 1 of the object's ENABLED byte
+; b4: Y
+; b5: X
 
 staticDungeonObjects:
 	.dw dungeon0StaticObjects
@@ -19,7 +25,15 @@ dungeon0StaticObjects:
 	.db $ff
 
 dungeon1StaticObjects:
-	.db $03, $15, INTERAC_MINECART, $00, $28, $78
+	.db $03, $15, INTERAC_MINECART, 			$00, $28, $38
+	.db $03, $20, INTERAC_MINECART, 			$00, $58, $78
+	.db $03, $41, INTERAC_MINECART, 			$00, $78, $28
+	.db $03, $16, INTERAC_MINECART, 			$00, $58, $68
+	.db $03, $12, INTERAC_MINECART, 			$00, $28, $58
+	.db $03, $30, INTERAC_MINECART, 			$00, $78, $68
+	.db $03, $30, INTERAC_MINECART, 			$00, $78, $88
+	.db $03, $28, INTERAC_MINECART, 			$00, $68, $a8
+	.db $03, $24, INTERAC_MINECART, 			$00, $58, $28
 	.db $ff
 
 dungeon2StaticObjects:
@@ -27,10 +41,6 @@ dungeon3StaticObjects:
 	.db $ff
 
 dungeon4StaticObjects:
-	.db $03, $65, INTERAC_MINECART, $00, $88, $38
-	.db $03, $6f, INTERAC_MINECART, $01, $28, $58
-	.db $03, $7c, INTERAC_MINECART, $02, $38, $38
-	.db $03, $7f, INTERAC_MINECART, $00, $68, $28
 	.db $ff
 
 dungeon5StaticObjects:
@@ -44,21 +54,17 @@ dungeon5StaticObjects:
 	.db $ff
 
 dungeon6StaticObjects:
-	.db $03, $ab, INTERAC_DUNGEON_STUFF, $05, $98, $28
-	.db $03, $ac, INTERAC_DUNGEON_STUFF, $05, $48, $98
-	.db $03, $b6, INTERAC_DUNGEON_STUFF, $05, $18, $18
-	.db $03, $d2, INTERAC_DUNGEON_STUFF, $05, $28, $c8
+	.db $03, $aa, INTERAC_DUNGEON_STUFF, $05, $28, $78
+	.db $03, $b5, INTERAC_DUNGEON_STUFF, $05, $78, $d8
+	.db $03, $b4, INTERAC_DUNGEON_STUFF, $05, $98, $48
+	.db $03, $c5, INTERAC_DUNGEON_STUFF, $05, $18, $18
 	.db $ff
 
 dungeon7StaticObjects:
-	.db $03, $47, INTERAC_DUNGEON_STUFF, $05, $48, $78
+	.db $03, $65, INTERAC_DUNGEON_STUFF, $05, $58, $78
 	.db $ff
 
 dungeon8StaticObjects:
-	.db $03, $84, INTERAC_MINECART,      $00, $58, $28
-	.db $03, $88, INTERAC_MINECART,      $00, $38, $38
-	.db $03, $75, INTERAC_DUNGEON_STUFF, $05, $18, $38
-	.db $03, $8e, INTERAC_DUNGEON_STUFF, $05, $38, $48
 	.db $ff
 
 dungeon9StaticObjects:

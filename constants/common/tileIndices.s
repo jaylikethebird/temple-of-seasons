@@ -32,6 +32,7 @@
 	.define TILEINDEX_OVERWORLD_SWITCH_ON	$b0 ; Overworld only
 .endif
 .define TILEINDEX_MOVING_POT		$10
+.define TILEINDEX_MOVING_POT2		$12
 .define TILEINDEX_OVERWORLD_DUG_DIRT	$1c ; Overworld only
 .define TILEINDEX_HORIZONTAL_BRIDGE_TOP		$1d ; Overworld only
 .define TILEINDEX_HORIZONTAL_BRIDGE_BOTTOM	$1e ; Overworld only
@@ -59,6 +60,8 @@
 .define TILEINDEX_OVERWORLD_LIT_TORCH	$a1 ; overworld only (might only be used in seasons?)
 .define TILEINDEX_OVERWORLD_ROCK	$c0 ; outdoors only
 .define TILEINDEX_DUG_HOLE		$e1 ; outdoors only
+.define TILEINDEX_MOVING_POT3		$fc
+
 
 .ifdef ROM_AGES
 	.define TILEINDEX_OVERWORLD_BUSH_1	$c5 ; Overworld only
@@ -83,7 +86,7 @@
 .define TILEINDEX_CURRENT_DOWN		$e1
 .define TILEINDEX_CURRENT_LEFT		$e2
 .define TILEINDEX_CURRENT_RIGHT		$e3
-.define TILEINDEX_OVERWORLD_LAVA_1	$e4 ; overworld only
+.define TILEINDEX_OVERWORLD_LAVA_1	$61 ; overworld only
 .define TILEINDEX_WHIRLPOOL		$e9
 .define TILEINDEX_POLLUTION		$eb
 .define TILEINDEX_DUNGEON_DOOR_1	$ee ; overworld only
@@ -188,10 +191,10 @@
 
 	; For seasons, $f8-$f9 count as grass, $fa-$fc count as puddles
 	.define TILEINDEX_PUDDLE	$fa
+	.define TILEINDEX_DEEP_WATER	$61
 	.define TILEINDEX_WATER		$fd
 .endif
 
-.define TILEINDEX_DEEP_WATER		$fc
 .define TILERANGE_WATER             $fd-TILEINDEX_PUDDLE+1 ; number of puddle/water tiles
 
 ; Tiles in sidescrolling tilesets

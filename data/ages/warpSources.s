@@ -505,7 +505,6 @@ group4WarpSources:
 	m_StandardWarp $0 $86 $07 $6 $2
 	m_StandardWarp $0 $99 $0f $6 $2
 	m_StandardWarp $0 $9b $10 $6 $2
-	m_StandardWarp $0 $a0 $0d $6 $2
 	m_StandardWarp $0 $a2 $0a $6 $2
 	m_StandardWarp $0 $a3 $0e $6 $2
 	m_StandardWarp $0 $ad $0b $6 $2

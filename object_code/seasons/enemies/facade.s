@@ -93,8 +93,8 @@ enemyCode71:
 	jp objectSetVisible83
 
 @table_48c4:
-	.db $00
-	.db $01
+	.db $02
+	.db $02
 	.db $02
 	.db $02
 

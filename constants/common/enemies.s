@@ -504,8 +504,6 @@
 ;
 ; @subid_00{Fairy}
 ; @subid_01{Heart}
-; @subid_02{1 rupee}
-; @subid_03{5 rupees}
 ; @subid_04{Bombs}
 ; @subid_05{Ember seeds}
 ; @subid_06{Scent seeds}

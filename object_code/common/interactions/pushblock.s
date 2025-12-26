@@ -69,7 +69,7 @@ interactionCode14:
 	ld l,Interaction.var34
 	bit 5,(hl)
 	jr nz,+
-	ldbc SPEED_c0, $15
+	ldbc SPEED_80, $20
 +
 	ld l,Interaction.speed
 	ld (hl),b

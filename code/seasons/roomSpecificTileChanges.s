@@ -66,7 +66,7 @@ roomTileChangerCodeGroup0Data:
 	.db $c5 $00
 	.db $d9 $01
 	.db $54 $10
-	.db $7f $11
+	.db $7a $11
 	.db $62 $12
 	.db $60 $13
 	.db $61 $14
@@ -75,7 +75,7 @@ roomTileChangerCodeGroup0Data:
 	.db $81 $17
 	.db $0d $18
 	.db $1d $19
-	.db $63 $1e
+	.db $7f $1e
 	.db $e4 $26
 	.db $f4 $1f
 	.db $6f $20
@@ -479,7 +479,7 @@ tileReplacement_group0Map54:
 ; Holly's house - opening door
 tileReplacement_group0Map7f:
 	ld a,(wRoomStateModifier)
-	cp SEASON_WINTER
+	cp SEASON_AUTUMN
 	ret nz
 	ld hl,wRoomLayout+$47
 	ld (hl),$ea

@@ -1,7 +1,7 @@
 paletteDataStart:
 
 paletteData4000:
-	m_RGB16 $19 $1a $1d
+	m_RGB16 $00 $00 $00
 	m_RGB16 $14 $15 $18
 	m_RGB16 $0b $0d $10
 	m_RGB16 $06 $08 $0c
@@ -1715,9 +1715,9 @@ paletteData4a40:
 	m_RGB16 $01 $0a $0e
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $16 $0f $10
-	m_RGB16 $04 $16 $17
-	m_RGB16 $01 $0a $0e
+	m_RGB16 $1f $1f $16
+	m_RGB16 $04 $0e $1f
+	m_RGB16 $00 $02 $12
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1e $1f
@@ -1870,9 +1870,9 @@ paletteData4b30:
 	m_RGB16 $06 $11 $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $18 $10 $03
-	m_RGB16 $0e $1c $02
-	m_RGB16 $06 $11 $00
+	m_RGB16 $1f $1f $16
+	m_RGB16 $04 $16 $1f
+	m_RGB16 $00 $0b $17
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1f $0e
@@ -1901,9 +1901,9 @@ paletteData4b60:
 	m_RGB16 $01 $0c $03
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $18 $11 $04
-	m_RGB16 $01 $19 $0a
-	m_RGB16 $01 $0c $03
+	m_RGB16 $1f $1f $16
+	m_RGB16 $03 $0c $1f
+	m_RGB16 $00 $03 $11
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1e $1f $07
@@ -1932,9 +1932,9 @@ paletteData4b90:
 	m_RGB16 $15 $00 $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $17 $0c $07
-	m_RGB16 $1e $0c $04
-	m_RGB16 $15 $00 $00
+	m_RGB16 $1f $1f $16
+	m_RGB16 $03 $10 $15
+	m_RGB16 $02 $06 $0d
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1d $0f
@@ -1963,9 +1963,9 @@ paletteData4bc0:
 	m_RGB16 $01 $0a $0e
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $16 $0f $10
-	m_RGB16 $04 $16 $17
-	m_RGB16 $01 $0a $0e
+	m_RGB16 $1f $1f $16
+	m_RGB16 $04 $0e $1f
+	m_RGB16 $00 $02 $12
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1e $1f
@@ -2578,19 +2578,19 @@ paletteData4f50:
 	m_RGB16 $00 $00 $00
 
 paletteData4f80:
-	m_RGB16 $1a $0e $11
-	m_RGB16 $15 $07 $0f
-	m_RGB16 $0c $03 $0b
+	m_RGB16 $14 $0d $09
+	m_RGB16 $16 $11 $01
+	m_RGB16 $0d $01 $01
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1a $0e $11
-	m_RGB16 $13 $06 $12
-	m_RGB16 $0a $03 $09
+	m_RGB16 $1f $0f $07
+	m_RGB16 $10 $00 $00
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1a $0e $11
-	m_RGB16 $13 $06 $0e
-	m_RGB16 $0c $03 $0b
+	m_RGB16 $14 $0d $09
+	m_RGB16 $0e $05 $01
+	m_RGB16 $09 $04 $04
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1a $0e $11
@@ -2599,22 +2599,22 @@ paletteData4f80:
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $17 $1b $1c
-	m_RGB16 $03 $0f $14
-	m_RGB16 $02 $05 $0c
+	m_RGB16 $03 $0a $0c
+	m_RGB16 $02 $02 $08
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1a $0e $11
-	m_RGB16 $1d $00 $14
-	m_RGB16 $0a $15 $08
+	m_RGB16 $14 $0d $09
+	m_RGB16 $07 $02 $02
+	m_RGB16 $1a $14 $07
 	m_RGB16 $00 $00 $00
 
 paletteData4fb0:
-	m_RGB16 $13 $11 $18
-	m_RGB16 $09 $0b $14
-	m_RGB16 $04 $05 $0c
+	m_RGB16 $1f $1e $1f
+	m_RGB16 $04 $16 $17
+	m_RGB16 $01 $0a $0e
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $13 $11 $18
+	m_RGB16 $16 $0f $10
 	m_RGB16 $0e $0b $15
 	m_RGB16 $09 $05 $0d
 	m_RGB16 $00 $00 $00
@@ -2709,7 +2709,7 @@ paletteData5040:
 
 	m_RGB16 $18 $04 $00
 	m_RGB16 $10 $00 $00
-	m_RGB16 $08 $00 $00
+	m_RGB16 $0b $02 $02
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1d $0f
@@ -2888,9 +2888,9 @@ paletteData5130:
 	m_RGB16 $01 $06 $0d
 
 paletteData5160:
-	m_RGB16 $18 $10 $03
-	m_RGB16 $0e $1c $02
-	m_RGB16 $06 $11 $00
+	m_RGB16 $18 $0c $19
+	m_RGB16 $18 $0c $19
+	m_RGB16 $12 $08 $15
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $0c $04 $09
@@ -2898,8 +2898,8 @@ paletteData5160:
 	m_RGB16 $12 $0a $14
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $1f $0e
-	m_RGB16 $18 $10 $03
+	m_RGB16 $1b $11 $1b
+	m_RGB16 $0e $0e $0f
 	m_RGB16 $0c $07 $00
 	m_RGB16 $00 $00 $00
 
@@ -3151,12 +3151,12 @@ paletteData52e0:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $0d $04
 	m_RGB16 $1a $03 $03
-	m_RGB16 $0a $02 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1b $00
@@ -3182,12 +3182,12 @@ paletteData5310:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $0d $04
 	m_RGB16 $1a $03 $03
-	m_RGB16 $0a $02 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $0c $1e $00
@@ -3195,7 +3195,7 @@ paletteData5310:
 	m_RGB16 $02 $0b $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $18 $00
+	m_RGB16 $10 $0f $04
 	m_RGB16 $1f $0b $00
 	m_RGB16 $10 $00 $00
 	m_RGB16 $00 $00 $00
@@ -3213,7 +3213,7 @@ paletteData5340:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $08 $00 $00
@@ -3244,7 +3244,7 @@ paletteData5370:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $08 $00 $00
@@ -3275,7 +3275,7 @@ paletteData53a0:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $08 $00 $00
@@ -3306,7 +3306,7 @@ paletteData53d0:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $08 $00 $00
@@ -3337,7 +3337,7 @@ paletteData5400:
 
 	m_RGB16 $1f $0f $07
 	m_RGB16 $19 $05 $04
-	m_RGB16 $0d $03 $02
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $09 $0b $15
@@ -3635,7 +3635,7 @@ paletteData55b0:
 	m_RGB16 $00 $00 $00
 
 paletteData55e0:
-	m_RGB16 $0e $0c $10
+	m_RGB16 $1c $1c $1c
 	m_RGB16 $0d $10 $1b
 	m_RGB16 $04 $09 $14
 	m_RGB16 $00 $00 $00
@@ -3656,8 +3656,8 @@ paletteData55e0:
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1f $11
-	m_RGB16 $19 $14 $03
-	m_RGB16 $0c $0a $00
+	m_RGB16 $0e $16 $0b
+	m_RGB16 $04 $09 $14
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $0e $0c $10
@@ -3759,32 +3759,32 @@ paletteData5670:
 	m_RGB16 $1f $1a $11
 
 paletteData56a0:
-	m_RGB16 $0b $09 $09
-	m_RGB16 $10 $18 $00
-	m_RGB16 $08 $0e $00
+	m_RGB16 $0b $11 $17
+	m_RGB16 $0d $12 $04
+	m_RGB16 $03 $0a $02
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $19 $00
+	m_RGB16 $1b $1b $0f
 	m_RGB16 $15 $0d $00
 	m_RGB16 $09 $05 $00
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $14 $12 $0f
 	m_RGB16 $0f $0d $0e
-	m_RGB16 $0b $09 $09
+	m_RGB16 $0d $06 $0e
+	m_RGB16 $00 $00 $00
+
+	m_RGB16 $16 $1d $1d
+	m_RGB16 $11 $0a $19
+	m_RGB16 $05 $01 $09
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1f $11
-	m_RGB16 $18 $09 $13
-	m_RGB16 $0f $02 $09
+	m_RGB16 $19 $05 $05
+	m_RGB16 $0c $00 $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $1f $11
-	m_RGB16 $1d $11 $01
-	m_RGB16 $12 $04 $05
-	m_RGB16 $00 $00 $00
-
-	m_RGB16 $1f $1f $11
+	m_RGB16 $15 $1f $1f
 	m_RGB16 $0b $11 $17
 	m_RGB16 $00 $08 $10
 	m_RGB16 $00 $00 $00
@@ -3806,8 +3806,8 @@ paletteData56d0:
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $14 $14 $0c
-	m_RGB16 $18 $09 $13
-	m_RGB16 $10 $03 $0a
+	m_RGB16 $09 $0c $18
+	m_RGB16 $05 $06 $11
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1f $11
@@ -4104,10 +4104,10 @@ paletteData5880:
 	m_RGB16 $06 $0d $02
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $13 $10 $0c
+	m_RGB16 $18 $04 $00
+	m_RGB16 $10 $00 $00
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
-	m_RGB16 $02 $15 $08
-	m_RGB16 $1f $17 $11
 
 paletteData58b0:
 	m_RGB16 $10 $0c $07
@@ -4161,9 +4161,9 @@ paletteData58e0:
 	m_RGB16 $03 $0c $0e
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $1a $11
-	m_RGB16 $14 $17 $01
 	m_RGB16 $07 $0e $03
+	m_RGB16 $05 $15 $10
+	m_RGB16 $03 $0d $0a
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $18 $04 $00
@@ -4203,8 +4203,8 @@ paletteData5910:
 	m_RGB16 $00 $00 $00
 
 paletteData5940:
-	m_RGB16 $12 $14 $17
 	m_RGB16 $19 $1f $1f
+	m_RGB16 $12 $14 $17
 	m_RGB16 $0c $08 $0f
 	m_RGB16 $00 $00 $00
 
@@ -4228,9 +4228,9 @@ paletteData5940:
 	m_RGB16 $0c $0f $13
 	m_RGB16 $06 $09 $0d
 
-	m_RGB16 $18 $04 $00
-	m_RGB16 $10 $00 $00
-	m_RGB16 $08 $00 $00
+	m_RGB16 $07 $0f $1a
+	m_RGB16 $19 $1f $1f
+	m_RGB16 $07 $0f $1a
 	m_RGB16 $00 $00 $00
 
 paletteData5970:
@@ -4487,14 +4487,14 @@ paletteData5af0:
 	m_RGB16 $01 $0c $08
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1c $15 $1f
+	m_RGB16 $00 $00 $00
 	m_RGB16 $12 $0c $17
 	m_RGB16 $08 $05 $0d
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $19 $14 $11
 	m_RGB16 $12 $0c $17
-	m_RGB16 $08 $08 $0d
+	m_RGB16 $13 $18 $1c
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1c $10 $0b
@@ -4770,13 +4770,13 @@ paletteData5ca0:
 	m_RGB16 $11 $0d $0f
 
 paletteData5ca8:
-	m_RGB16 $0b $0f $11
+	m_RGB16 $0a $1c $11
 	m_RGB16 $1f $1b $0b
 	m_RGB16 $10 $12 $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1b $1b $11
-	m_RGB16 $10 $17 $00
+	m_RGB16 $06 $1a $0f
+	m_RGB16 $05 $0d $00
 	m_RGB16 $05 $0d $00
 	m_RGB16 $00 $00 $00
 
@@ -4785,9 +4785,9 @@ paletteData5ca8:
 	m_RGB16 $08 $08 $08
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $1e $17
-	m_RGB16 $1f $1b $0b
-	m_RGB16 $10 $12 $00
+	m_RGB16 $1f $1f $11
+	m_RGB16 $0b $11 $17
+	m_RGB16 $02 $09 $0e
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $19 $1f
@@ -4801,7 +4801,7 @@ paletteData5ca8:
 	m_RGB16 $00 $00 $00
 
 paletteData5cd8:
-	m_RGB16 $0b $0c $15
+	m_RGB16 $03 $0e $1b
 	m_RGB16 $1b $19 $0b
 	m_RGB16 $1a $0d $00
 	m_RGB16 $00 $00 $00
@@ -4811,9 +4811,9 @@ paletteData5cd8:
 	m_RGB16 $10 $06 $00
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $14 $12 $16
-	m_RGB16 $0d $0b $13
-	m_RGB16 $08 $06 $08
+	m_RGB16 $03 $0b $16
+	m_RGB16 $06 $10 $1c
+	m_RGB16 $04 $12 $12
 	m_RGB16 $00 $00 $00
 
 	m_RGB16 $1f $1e $16
@@ -4832,12 +4832,12 @@ paletteData5cd8:
 	m_RGB16 $00 $00 $00
 
 paletteData5d08:
-	m_RGB16 $12 $12 $0a
-	m_RGB16 $1c $18 $00
-	m_RGB16 $10 $08 $02
+	m_RGB16 $1f $1f $1f
+	m_RGB16 $0b $12 $12
+	m_RGB16 $07 $0a $0a
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1e $1b $0d
+	m_RGB16 $12 $12 $0a
 	m_RGB16 $16 $11 $08
 	m_RGB16 $0b $08 $01
 	m_RGB16 $00 $00 $00
@@ -4888,23 +4888,23 @@ paletteData5d38:
 	m_RGB16 $00 $0b $15
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $18 $04 $00
-	m_RGB16 $10 $00 $00
-	m_RGB16 $08 $00 $00
+	m_RGB16 $14 $1b $1f
+	m_RGB16 $18 $18 $1f
+	m_RGB16 $0e $0a $10
 	m_RGB16 $00 $00 $00
 
 paletteData5d68:
-	m_RGB16 $10 $0c $07
+	m_RGB16 $0c $0c $07
 	m_RGB16 $18 $12 $0c
 	m_RGB16 $10 $0c $05
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $1f $1a $1a
-	m_RGB16 $15 $0f $11
-	m_RGB16 $0d $07 $0e
+	m_RGB16 $1f $1f $11
+	m_RGB16 $1a $12 $01
+	m_RGB16 $0d $08 $01
 	m_RGB16 $00 $00 $00
 
-	m_RGB16 $10 $11 $0b
+	m_RGB16 $18 $12 $0c
 	m_RGB16 $0c $0c $07
 	m_RGB16 $08 $07 $02
 	m_RGB16 $00 $00 $00
@@ -4919,9 +4919,9 @@ paletteData5d68:
 	m_RGB16 $02 $15 $08
 	m_RGB16 $1f $1a $11
 
-	m_RGB16 $1e $1e $1e
-	m_RGB16 $11 $16 $02
-	m_RGB16 $0c $0c $00
+	m_RGB16 $18 $04 $00
+	m_RGB16 $10 $00 $00
+	m_RGB16 $08 $00 $00
 	m_RGB16 $00 $00 $00
 
 paletteData5d98:

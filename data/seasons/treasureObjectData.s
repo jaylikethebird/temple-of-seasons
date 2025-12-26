@@ -26,11 +26,11 @@ m_section_free TreasureObjectData NAMESPACE treasureData
 .define CURRENT_TREASURE_INDEX $10000
 
 treasureObjectData:
-	/* $00 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_NONE_00
+	/* $00 */ m_TreasureSubid   $32, $00, $ff, $00, TREASURE_OBJECT_NONE_00
 	/* $01 */ m_TreasurePointer treasureObjectData01
 	/* $02 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_PUNCH_00
 	/* $03 */ m_TreasurePointer treasureObjectData03
-	/* $04 */ m_TreasureSubid   $38, $00, <TX_00_GET_CANE, $7e, TREASURE_OBJECT_CANE_OF_SOMARIA_00
+	/* $04 */ m_TreasureSubid   $3a, $00, <TX_00_GET_CANE, $7e, TREASURE_OBJECT_CANE_OF_SOMARIA_00
 	/* $05 */ m_TreasurePointer treasureObjectData05
 	/* $06 */ m_TreasurePointer treasureObjectData06
 	/* $07 */ m_TreasurePointer treasureObjectData07
@@ -40,14 +40,14 @@ treasureObjectData:
 	/* $0b */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_SWITCH_HOOK_CHAIN_00
 	/* $0c */ m_TreasurePointer treasureObjectData0c
 	/* $0d */ m_TreasurePointer treasureObjectData0d
-	/* $0e */ m_TreasureSubid   $0a, $0c, $3b, $23, TREASURE_OBJECT_FLUTE_00
-	/* $0f */ m_TreasureSubid   $38, $01, <TX_00_GET_SEEDSHOOTER, $80, TREASURE_OBJECT_SHOOTER_00
+	/* $0e */ m_TreasureSubid   $3a, $0e, $3b, $23, TREASURE_OBJECT_FLUTE_00
+	/* $0f */ m_TreasureSubid   $38, $00, <TX_00_GET_SEEDSHOOTER, $80, TREASURE_OBJECT_SHOOTER_00
 	/* $10 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_10_00
 	/* $11 */ m_TreasureSubid   $38, $00, <TX_00_GET_HARP, $81, TREASURE_OBJECT_HARP_00
 	/* $12 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_12_00
 	/* $13 */ m_TreasurePointer treasureObjectData13
 	/* $14 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_14_00
-	/* $15 */ m_TreasureSubid   $0a, $00, $25, $1b, TREASURE_OBJECT_SHOVEL_00
+	/* $15 */ m_TreasureSubid   $3a, $00, $25, $1b, TREASURE_OBJECT_SHOVEL_00
 	/* $16 */ m_TreasurePointer treasureObjectData16
 	/* $17 */ m_TreasurePointer treasureObjectData17
 	/* $18 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_18_00
@@ -59,10 +59,10 @@ treasureObjectData:
 	/* $1e */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_FOOLS_ORE_00
 	/* $1f */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_1f_00
 	/* $20 */ m_TreasurePointer treasureObjectData20
-	/* $21 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_SCENT_SEEDS_00
-	/* $22 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_PEGASUS_SEEDS_00
-	/* $23 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_GALE_SEEDS_00
-	/* $24 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_MYSTERY_SEEDS_00
+	/* $21 */ m_TreasureSubid   $30, $99, $29, $07, TREASURE_OBJECT_SCENT_SEEDS_00
+	/* $22 */ m_TreasureSubid   $30, $99, $2b, $08, TREASURE_OBJECT_PEGASUS_SEEDS_00
+	/* $23 */ m_TreasureSubid   $30, $99, $2C, $09, TREASURE_OBJECT_GALE_SEEDS_00
+	/* $24 */ m_TreasureSubid   $30, $00, $ff, $00, TREASURE_OBJECT_MYSTERY_SEEDS_00
 	/* $25 */ m_TreasureSubid   $38, $00, <TX_00_GET_ECHOES,   $82, TREASURE_OBJECT_TUNE_OF_ECHOES_00
 	/* $26 */ m_TreasureSubid   $38, $00, <TX_00_GET_CURRENTS, $83, TREASURE_OBJECT_TUNE_OF_CURRENTS_00
 	/* $27 */ m_TreasureSubid   $38, $00, <TX_00_GET_AGES,     $84, TREASURE_OBJECT_TUNE_OF_AGES_00
@@ -72,7 +72,7 @@ treasureObjectData:
 	/* $2b */ m_TreasurePointer treasureObjectData2b
 	/* $2c */ m_TreasurePointer treasureObjectData2c
 	/* $2d */ m_TreasurePointer treasureObjectData2d
-	/* $2e */ m_TreasureSubid   $02, $00, $31, $31, TREASURE_OBJECT_FLIPPERS_00
+	/* $2e */ m_TreasureSubid   $32, $00, $31, $31, TREASURE_OBJECT_FLIPPERS_00
 	/* $2f */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_POTION_00
 	/* $30 */ m_TreasurePointer treasureObjectData30
 	/* $31 */ m_TreasurePointer treasureObjectData31
@@ -96,16 +96,16 @@ treasureObjectData:
 	/* $43 */ m_TreasureSubid   $09, $00, $43, $45, TREASURE_OBJECT_FLOODGATE_KEY_00
 	/* $44 */ m_TreasureSubid   $09, $00, $44, $46, TREASURE_OBJECT_DRAGON_KEY_00
 	/* $45 */ m_TreasureSubid   $5a, $00, $40, $57, TREASURE_OBJECT_STAR_ORE_00
-	/* $46 */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_RIBBON_00
+	/* $46 */ m_TreasureSubid   $30, $00, $ff, $00, TREASURE_OBJECT_RIBBON_00
 	/* $47 */ m_TreasureSubid   $0a, $00, $66, $54, TREASURE_OBJECT_SPRING_BANANA_00
 	/* $48 */ m_TreasureSubid   $09, $01, $67, $55, TREASURE_OBJECT_RICKY_GLOVES_00
 	/* $49 */ m_TreasureSubid   $0a, $00, $3c, $56, TREASURE_OBJECT_BOMB_FLOWER_00
 	/* $4a */ m_TreasurePointer treasureObjectData4a
 	/* $4b */ m_TreasureSubid   $00, $00, $ff, $00, TREASURE_OBJECT_TREASURE_MAP_00
-	/* $4c */ m_TreasureSubid   $0a, $00, $47, $36, TREASURE_OBJECT_ROUND_JEWEL_00
+	/* $4c */ m_TreasurePointer treasureObjectData4c
 	/* $4d */ m_TreasurePointer treasureObjectData4d
-	/* $4e */ m_TreasureSubid   $38, $00, $48, $38, TREASURE_OBJECT_SQUARE_JEWEL_00
-	/* $4f */ m_TreasureSubid   $38, $00, $49, $39, TREASURE_OBJECT_X_SHAPED_JEWEL_00
+	/* $4e */ m_TreasurePointer treasureObjectData4e
+	/* $4f */ m_TreasureSubid   $0a, $00, $49, $39, TREASURE_OBJECT_X_SHAPED_JEWEL_00
 	/* $50 */ m_TreasureSubid   $38, $00, $3f, $59, TREASURE_OBJECT_RED_ORE_00
 	/* $51 */ m_TreasureSubid   $38, $00, $3e, $58, TREASURE_OBJECT_BLUE_ORE_00
 	/* $52 */ m_TreasureSubid   $0a, $00, $3d, $5a, TREASURE_OBJECT_HARD_ORE_00
@@ -134,14 +134,14 @@ treasureObjectData16:
 
 treasureObjectData19:
 	m_BeginTreasureSubids TREASURE_SEED_SATCHEL
-	m_TreasureSubid $0a, $01, $2d, $20, TREASURE_OBJECT_SEED_SATCHEL_00
-	m_TreasureSubid $01, $00, $46, $20, TREASURE_OBJECT_SEED_SATCHEL_UPGRADE
+	m_TreasureSubid $3a, $01, $2d, $20, TREASURE_OBJECT_SEED_SATCHEL_00
+	m_TreasureSubid $31, $00, $46, $20, TREASURE_OBJECT_SEED_SATCHEL_UPGRADE
 
 treasureObjectData01:
 	m_BeginTreasureSubids TREASURE_SHIELD
-	m_TreasureSubid $0a, $01, $1f, $13, TREASURE_OBJECT_SHIELD_00
-	m_TreasureSubid $0a, $02, $20, $14, TREASURE_OBJECT_SHIELD_01
-	m_TreasureSubid $0a, $03, $21, $15, TREASURE_OBJECT_SHIELD_02
+	m_TreasureSubid $3a, $01, $1f, $13, TREASURE_OBJECT_SHIELD_00
+	m_TreasureSubid $3a, $02, $20, $14, TREASURE_OBJECT_SHIELD_01
+	m_TreasureSubid $3a, $03, $21, $15, TREASURE_OBJECT_SHIELD_02
 
 treasureObjectData03:
 	m_BeginTreasureSubids TREASURE_BOMBS
@@ -154,23 +154,23 @@ treasureObjectData05:
 	m_BeginTreasureSubids TREASURE_SWORD
 	m_TreasureSubid $38, $01, $1c, $10, TREASURE_OBJECT_SWORD_00
 	m_TreasureSubid $09, $02, $1d, $11, TREASURE_OBJECT_SWORD_01
-	m_TreasureSubid $09, $03, $1e, $12, TREASURE_OBJECT_SWORD_02
+	m_TreasureSubid $39, $03, $1e, $12, TREASURE_OBJECT_SWORD_02
 	m_TreasureSubid $03, $01, $ff, $10, TREASURE_OBJECT_SWORD_03
 	m_TreasureSubid $03, $02, $ff, $11, TREASURE_OBJECT_SWORD_04
 	m_TreasureSubid $03, $03, $ff, $12, TREASURE_OBJECT_SWORD_05
 
 treasureObjectData06:
 	m_BeginTreasureSubids TREASURE_BOOMERANG
-	m_TreasureSubid $0a, $01, $22, $1c, TREASURE_OBJECT_BOOMERANG_00
+	m_TreasureSubid $3a, $01, $22, $1c, TREASURE_OBJECT_BOOMERANG_00
 	m_TreasureSubid $38, $02, $23, $1d, TREASURE_OBJECT_BOOMERANG_01
 
 treasureObjectData07:
 	m_BeginTreasureSubids TREASURE_ROD_OF_SEASONS
-	m_TreasureSubid $38, $07, $0a, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_00
-	m_TreasureSubid $01, $07, $ff, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_01
+	m_TreasureSubid $3a, $07, $0a, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_00
+	m_TreasureSubid $31, $07, $ff, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_01
 	m_TreasureSubid $09, $00, $0d, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_02
 	m_TreasureSubid $09, $01, $0b, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_03
-	m_TreasureSubid $09, $02, $0c, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_04
+	m_TreasureSubid $39, $02, $0c, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_04
 	m_TreasureSubid $09, $03, $0a, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_05
 	m_TreasureSubid $09, $07, $71, $1e, TREASURE_OBJECT_ROD_OF_SEASONS_06
 
@@ -181,7 +181,7 @@ treasureObjectData0a:
 
 treasureObjectData0c:
 	m_BeginTreasureSubids TREASURE_BIGGORON_SWORD
-	m_TreasureSubid $02, $00, $6f, $25, TREASURE_OBJECT_BIGGORON_SWORD_00
+	m_TreasureSubid $32, $00, $6f, $25, TREASURE_OBJECT_BIGGORON_SWORD_00
 	m_TreasureSubid $30, $00, $6f, $25, TREASURE_OBJECT_BIGGORON_SWORD_01
 
 treasureObjectData0d:
@@ -202,7 +202,7 @@ treasureObjectData17:
 
 treasureObjectData20:
 	m_BeginTreasureSubids TREASURE_EMBER_SEEDS
-	m_TreasureSubid $30, $04, $4f, $06, TREASURE_OBJECT_EMBER_SEEDS_00
+	m_TreasureSubid $30, $99, $4f, $06, TREASURE_OBJECT_EMBER_SEEDS_00
 
 treasureObjectData34:
 	m_BeginTreasureSubids TREASURE_GASHA_SEED
@@ -232,67 +232,70 @@ treasureObjectData28:
 
 treasureObjectData2b:
 	m_BeginTreasureSubids TREASURE_HEART_PIECE
-	m_TreasureSubid $0a, $01, $17, $3a, TREASURE_OBJECT_HEART_PIECE_00
-	m_TreasureSubid $38, $01, $17, $3a, TREASURE_OBJECT_HEART_PIECE_01
-	m_TreasureSubid $02, $01, $17, $3a, TREASURE_OBJECT_HEART_PIECE_02
+	m_TreasureSubid $3a, $01, $17, $3a, TREASURE_OBJECT_HEART_PIECE_00
+	m_TreasureSubid $0a, $01, $17, $3a, TREASURE_OBJECT_HEART_PIECE_01
+	m_TreasureSubid $32, $01, $17, $3a, TREASURE_OBJECT_HEART_PIECE_02
 
 treasureObjectData2a:
 	m_BeginTreasureSubids TREASURE_HEART_CONTAINER
-	m_TreasureSubid $1a, $04, $16, $3b, TREASURE_OBJECT_HEART_CONTAINER_00
-	m_TreasureSubid $30, $04, $16, $3b, TREASURE_OBJECT_HEART_CONTAINER_01
+	m_TreasureSubid $3a, $04, $16, $3b, TREASURE_OBJECT_HEART_CONTAINER_00
+	m_TreasureSubid $32, $04, $16, $3b, TREASURE_OBJECT_HEART_CONTAINER_01
 	m_TreasureSubid $02, $04, $16, $3b, TREASURE_OBJECT_HEART_CONTAINER_02
 
 treasureObjectData2c:
 	m_BeginTreasureSubids TREASURE_RING_BOX
-	m_TreasureSubid $02, $01, $57, $33, TREASURE_OBJECT_RING_BOX_00
+	m_TreasureSubid $32, $01, $57, $33, TREASURE_OBJECT_RING_BOX_00
 	m_TreasureSubid $02, $02, $34, $34, TREASURE_OBJECT_RING_BOX_01
-	m_TreasureSubid $02, $03, $34, $35, TREASURE_OBJECT_RING_BOX_02
+	m_TreasureSubid $32, $03, $34, $35, TREASURE_OBJECT_RING_BOX_02
 	m_TreasureSubid $02, $02, $58, $34, TREASURE_OBJECT_RING_BOX_03
 	m_TreasureSubid $02, $03, $59, $35, TREASURE_OBJECT_RING_BOX_04
 
 treasureObjectData2d:
 	m_BeginTreasureSubids TREASURE_RING
-	m_TreasureSubid $09, $ff, $54, $0e, TREASURE_OBJECT_RING_00
-	m_TreasureSubid $29, $ff, $54, $0e, TREASURE_OBJECT_RING_01
-	m_TreasureSubid $49, $ff, $54, $0e, TREASURE_OBJECT_RING_02
-	m_TreasureSubid $59, $ff, $54, $0e, TREASURE_OBJECT_RING_03
-	m_TreasureSubid $38, $28, $54, $0e, TREASURE_OBJECT_RING_04
-	m_TreasureSubid $38, $2b, $54, $0e, TREASURE_OBJECT_RING_05
-	m_TreasureSubid $38, $10, $54, $0e, TREASURE_OBJECT_RING_06
-	m_TreasureSubid $38, $0c, $54, $0e, TREASURE_OBJECT_RING_07
-	m_TreasureSubid $38, $0d, $54, $0e, TREASURE_OBJECT_RING_08
-	m_TreasureSubid $38, $2a, $54, $0e, TREASURE_OBJECT_RING_09
-	m_TreasureSubid $38, $23, $54, $0e, TREASURE_OBJECT_RING_0a
-	m_TreasureSubid $38, $05, $54, $0e, TREASURE_OBJECT_RING_0b
-	m_TreasureSubid $30, $2f, $54, $0e, TREASURE_OBJECT_RING_0c
+	m_TreasureSubid $39, $00, $58, $0e, TREASURE_OBJECT_RING_00
+	m_TreasureSubid $39, $01, $57, $0e, TREASURE_OBJECT_RING_01
+	m_TreasureSubid $39, $02, $55, $0e, TREASURE_OBJECT_RING_02
+	m_TreasureSubid $39, $03, $54, $0e, TREASURE_OBJECT_RING_03
+	m_TreasureSubid $39, $04, $56, $0e, TREASURE_OBJECT_RING_04
+	m_TreasureSubid $3a, $05, $54, $0e, TREASURE_OBJECT_RING_05
+	m_TreasureSubid $38, $06, $54, $0e, TREASURE_OBJECT_RING_06
+	m_TreasureSubid $38, $07, $54, $0e, TREASURE_OBJECT_RING_07
+	m_TreasureSubid $38, $08, $54, $0e, TREASURE_OBJECT_RING_08
+	m_TreasureSubid $38, $09, $54, $0e, TREASURE_OBJECT_RING_09
+	m_TreasureSubid $38, $0a, $54, $0e, TREASURE_OBJECT_RING_0a
+	m_TreasureSubid $39, $04, $54, $0e, TREASURE_OBJECT_RING_0b
+	m_TreasureSubid $30, $0c, $54, $0e, TREASURE_OBJECT_RING_0c
 	m_TreasureSubid $30, $21, $54, $0e, TREASURE_OBJECT_RING_0d
 	m_TreasureSubid $38, $01, $54, $0e, TREASURE_OBJECT_RING_0e
 	m_TreasureSubid $38, $03, $54, $0e, TREASURE_OBJECT_RING_0f
 	m_TreasureSubid $38, $2d, $54, $0e, TREASURE_OBJECT_RING_10
+	m_TreasureSubid $38, $00, $54, $0e, TREASURE_OBJECT_RING_11
+	m_TreasureSubid $38, $01, $54, $0e, TREASURE_OBJECT_RING_12
+	m_TreasureSubid $38, $08, $54, $0e, TREASURE_OBJECT_RING_13
 
 treasureObjectData30:
 	m_BeginTreasureSubids TREASURE_SMALL_KEY
-	m_TreasureSubid $18, $01, $ff, $42, TREASURE_OBJECT_SMALL_KEY_00
+	m_TreasureSubid $38, $01, $1a, $42, TREASURE_OBJECT_SMALL_KEY_00
 	m_TreasureSubid $28, $01, $ff, $42, TREASURE_OBJECT_SMALL_KEY_01
-	m_TreasureSubid $49, $01, $1a, $42, TREASURE_OBJECT_SMALL_KEY_02
+	m_TreasureSubid $39, $01, $1a, $42, TREASURE_OBJECT_SMALL_KEY_02
 	m_TreasureSubid $38, $01, $1a, $42, TREASURE_OBJECT_SMALL_KEY_03
 
 treasureObjectData31:
 	m_BeginTreasureSubids TREASURE_BOSS_KEY
-	m_TreasureSubid $19, $00, $1b, $43, TREASURE_OBJECT_BOSS_KEY_00
+	m_TreasureSubid $39, $00, $1b, $43, TREASURE_OBJECT_BOSS_KEY_00
 	m_TreasureSubid $29, $00, $1b, $43, TREASURE_OBJECT_BOSS_KEY_01
 	m_TreasureSubid $49, $00, $1b, $43, TREASURE_OBJECT_BOSS_KEY_02
 	m_TreasureSubid $38, $00, $1b, $43, TREASURE_OBJECT_BOSS_KEY_03
 
 treasureObjectData32:
 	m_BeginTreasureSubids TREASURE_COMPASS
-	m_TreasureSubid $1a, $00, $19, $41, TREASURE_OBJECT_COMPASS_00
+	m_TreasureSubid $68, $00, $19, $41, TREASURE_OBJECT_COMPASS_00
 	m_TreasureSubid $2a, $00, $19, $41, TREASURE_OBJECT_COMPASS_01
 	m_TreasureSubid $68, $00, $19, $41, TREASURE_OBJECT_COMPASS_02
 
 treasureObjectData33:
 	m_BeginTreasureSubids TREASURE_MAP
-	m_TreasureSubid $1a, $00, $18, $40, TREASURE_OBJECT_MAP_00
+	m_TreasureSubid $6a, $00, $18, $40, TREASURE_OBJECT_MAP_00
 	m_TreasureSubid $2a, $00, $18, $40, TREASURE_OBJECT_MAP_01
 	m_TreasureSubid $68, $00, $18, $40, TREASURE_OBJECT_MAP_02
 
@@ -300,7 +303,7 @@ treasureObjectData41:
 	m_BeginTreasureSubids TREASURE_TRADEITEM
 	m_TreasureSubid $0a, $00, $5a, $70, TREASURE_OBJECT_TRADEITEM_00
 	m_TreasureSubid $0a, $01, $5b, $71, TREASURE_OBJECT_TRADEITEM_01
-	m_TreasureSubid $0a, $02, $5c, $72, TREASURE_OBJECT_TRADEITEM_02
+	m_TreasureSubid $3a, $02, $5c, $72, TREASURE_OBJECT_TRADEITEM_02
 	m_TreasureSubid $0a, $03, $5d, $73, TREASURE_OBJECT_TRADEITEM_03
 	m_TreasureSubid $0a, $04, $5e, $74, TREASURE_OBJECT_TRADEITEM_04
 	m_TreasureSubid $0a, $05, $5f, $75, TREASURE_OBJECT_TRADEITEM_05
@@ -324,7 +327,17 @@ treasureObjectData4a:
 
 treasureObjectData4d:
 	m_BeginTreasureSubids TREASURE_PYRAMID_JEWEL
-	m_TreasureSubid $08, $00, $4a, $37, TREASURE_OBJECT_PYRAMID_JEWEL_00
+	m_TreasureSubid $3a, $00, $4a, $37, TREASURE_OBJECT_PYRAMID_JEWEL_00
 	m_TreasureSubid $02, $00, $4a, $37, TREASURE_OBJECT_PYRAMID_JEWEL_01
+
+treasureObjectData4e:
+	m_BeginTreasureSubids TREASURE_SQUARE_JEWEL
+	m_TreasureSubid $08, $00, $48, $38, TREASURE_OBJECT_SQUARE_JEWEL_00
+	m_TreasureSubid $09, $00, $48, $38, TREASURE_OBJECT_SQUARE_JEWEL_01
+
+treasureObjectData4c:
+	m_BeginTreasureSubids TREASURE_ROUND_JEWEL
+	m_TreasureSubid $0a, $00, $47, $36, TREASURE_OBJECT_ROUND_JEWEL_00
+	m_TreasureSubid $38, $00, $47, $36, TREASURE_OBJECT_ROUND_JEWEL_01
 
 .ends

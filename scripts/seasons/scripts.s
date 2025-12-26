@@ -423,7 +423,7 @@ mrsRuulScript:
 @givingDoll:
 	wait 30
 	showtext TX_0b1c
-	giveitem TREASURE_TRADEITEM, $03
+	giveitem TREASURE_X_SHAPED_JEWEL, $00
 	orroomflag $40
 	enableinput
 @gaveDoll:
@@ -494,24 +494,7 @@ malonScript:
 -
 	checkabutton
 	showtext TX_0b12
-	jumpiftradeitemeq $00, @haveCuccodex
-	scriptjump -
-@haveCuccodex:
-	disableinput
-	wait 30
--
-	showtext TX_0b13
-	jumpiftextoptioneq $00, @givingCuccodex
-	wait 30
-	showtext TX_0b16
-	enableinput
-	checkabutton
-	disableinput
-	scriptjump -
-@givingCuccodex:
-	wait 30
-	showtext TX_0b14
-	giveitem TREASURE_TRADEITEM, $01
+	giveitem TREASURE_TRADEITEM, $06
 	orroomflag $40
 	enableinput
 @gaveCuccodex:
@@ -782,51 +765,41 @@ tickTockScript:
 ; INTERAC_MITTENS
 ; ==================================================================================================
 mittensScript:
-	rungenericnpclowindex <TX_0b34
-	
-	
+	initcollisions
+	jumpifroomflagset $40, @gaveDoll
+-
+	checkabutton
+	showtextlowindex <TX_0b31
+	jumpiftradeitemeq $06, @hasDoll
+	scriptjump -
+@hasDoll:
+	disableinput
+-
+	showtextlowindex <TX_0b32
+	jumpiftextoptioneq $00, @givingDoll
+	wait 30
+	showtextlowindex <TX_0b33
+	enableinput
+	checkabutton
+	disableinput
+	scriptjump -
+@givingDoll:
+	wait 30
+	showtextlowindex <TX_0b34
+	giveitem TREASURE_X_SHAPED_JEWEL, $00
+	orroomflag $40
+	enableinput
+@gaveDoll:
+	checkabutton
+	showtextlowindex <TX_0b35
+	scriptjump @gaveDoll
+
 ; ==================================================================================================
 ; INTERAC_MITTENS_OWNER
 ; ==================================================================================================
 mittensOwnerScript:
-	initcollisions
-	jumpifroomflagset $40, @mittensCameDown
--
-	checkabutton
-	disableinput
-	showtextlowindex <TX_0b31
-	jumpiftradeitemeq $06, @hasFish
-	enableinput
-	scriptjump -
-@hasFish:
-	wait 30
--
-	showtextlowindex <TX_0b32
-	jumpiftextoptioneq $00, @givingFish
-	wait 30
-	showtextlowindex <TX_0b37
-	enableinput
-	checkabutton
-	disableinput
-	scriptjump -
-@givingFish:
-	wait 30
-	writememory $cfde, $00
-	spawninteraction INTERAC_TRADE_ITEM, $06, $44, $68
-	showtextlowindex <TX_0b33
-	ormemory $cceb, $01
-	showtextlowindex <TX_0b34
-	setcounter1 $20
-	setanimation $02
-	writememory $cfde, $40
-	showtextlowindex <TX_0b35
-	giveitem TREASURE_TRADEITEM, $07
-	orroomflag $40
-	enableinput
-@mittensCameDown:
-	checkabutton
-	showtextlowindex <TX_0b36
-	scriptjump @mittensCameDown
+	rungenericnpclowindex <TX_0b34
+
 
 
 ; ==================================================================================================
@@ -2478,10 +2451,12 @@ goronScript_upgradeRingBox:
 	showtextlowindex <TX_370a
 	asm15 scriptHelp.getNextRingboxLevel
 	jumpifmemoryeq $cba8, $05, @upgradeTo5
-	giveitem TREASURE_RING_BOX, $01
+	giveitem TREASURE_SWITCH_HOOK, $00
+	wait 40
 	scriptjump @finishedGivingRingBox
 @upgradeTo5:
-	giveitem TREASURE_RING_BOX, $02
+	giveitem TREASURE_SWITCH_HOOK, $00
+	wait 40
 @finishedGivingRingBox:
 	orroomflag $40
 	enableallobjects
@@ -2640,7 +2615,7 @@ sunkenCityBoyScript_text4:
 ; ==================================================================================================
 piratianCaptainScript_inHouse:
 	initcollisions
-	jumpifobjectbyteeq $7a, $01, @6thEssenceGotten
+	jumpifitemobtained TREASURE_X_SHAPED_JEWEL, @6thEssenceGotten
 	checkabutton
 	showtextlowindex <TX_3a17
 	disableinput
@@ -4211,23 +4186,27 @@ danceLeaderScript_promptForTutorial:
 	loadscript scripts2.danceLeaderScript_danceTutorial
 
 danceLeaderScript_boomerang:
-	giveitem TREASURE_BOOMERANG, $00
+	giveitem TREASURE_RING, $03
 	scriptjump danceLeaderScript_itemGiven
 
 danceLeaderScript_giveFlute:
-	giveitem TREASURE_FLUTE, $00
+	showtext TX_0103
 	scriptjump danceLeaderScript_itemGiven
 
 danceLeaderScript_gashaSeed:
-	giveitem TREASURE_GASHA_SEED, $00
+	showtext TX_0103
 	scriptjump danceLeaderScript_itemGiven
 
 danceLeaderScript_giveOreChunks:
-	giveitem TREASURE_ORE_CHUNKS, $00
+	showtext TX_0103
+	scriptjump danceLeaderScript_itemGiven
 
 danceLeaderScript_itemGiven:
 	wait 30
-	resetmusic
+	enableinput
+	setsubstate $ff
+
+danceLeaderScript_noitem:
 	enableinput
 	setsubstate $ff
 
@@ -6119,9 +6098,9 @@ jewelHelperScript_underwaterPyramidJewel:
 	.dw @unlinked
 	.dw @linked
 @unlinked:
-	spawnitem TREASURE_PYRAMID_JEWEL, $00
+	spawnitem TREASURE_TRADEITEM, $06
 -
-	jumpifitemobtained TREASURE_PYRAMID_JEWEL, @end
+	jumpifitemobtained TREASURE_TRADEITEM, @end
 	scriptjump -
 @end:
 	scriptend
@@ -6813,7 +6792,7 @@ moblinKeepSceneScript_settingUpFight:
 	showtextlowindex <TX_3f04
 	playsound SND_BOOMERANG
 	wait 30
-	setmusic MUS_MINIBOSS
+	setmusic MUS_BOSS
 	xorcfc0bit 0
 	enableallobjects
 	checkcfc0bit 0

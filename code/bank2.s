@@ -3106,6 +3106,19 @@ menuStateFadeIntoMenu:
 	call nz,playSound
 	ld a,$02
 	call setMusicVolume
+    ld a,(wRingMenu_mode)
+    bit 7,a
+    ret z
+    and $7f
+    ld (wRingMenu_mode),a
+    xor a
+    ldh ($a8),a    ; hCameraY
+    ldh ($aa),a    ; hCameraX
+    ld hl,wScreenOffsetY
+    ldi (hl),a
+    ldi (hl),a
+    jp $5072       ; clearMenu
+	
 ;;
 saveGraphicsOnEnterMenu_body:
 	ldh a,(<hCameraY)
@@ -3133,6 +3146,7 @@ saveGraphicsOnEnterMenu_body:
 	ld de,w4SavedVramTiles
 	call copyMemoryBc
 
+	clearMenu:
 	ld hl,wMenuUnionStart
 	ld b,wMenuUnionEnd - wMenuUnionStart
 	call clearMemory
@@ -3365,85 +3379,6 @@ updateStatusBar_body:
 	bit 1,a
 	call nz,drawItemTilesOnStatusBar
 ++
-	; Update displayed rupee count
-
-.ifdef ROM_SEASONS
-	ld a,(wDisplayedMoneyAddress)
-	ld l,a
-	ld h,>wc600Block
-.else; ROM_AGES
-	ld hl,wNumRupees
-.endif
-	ldi a,(hl)
-	ld b,(hl)
-	ld c,a
-	ld hl,wDisplayedRupees
-	ldi a,(hl)
-	ld h,(hl)
-	ld l,a
-	call compareHlToBc
-	jr z,@updateRupeeDisplay
-
-	ld hl,wStatusBarNeedsRefresh
-	set 3,(hl)
-	ld bc,$0001
-	ld l,<wDisplayedRupees
-	dec a
-	jr z,+
-
-	call addDecimalToHlRef
-	jr ++
-+
-	call subDecimalFromHlRef
-++
-	ld a,SND_RUPEE
-	call playSound
-
-@updateRupeeDisplay:
-	ld a,(wStatusBarNeedsRefresh)
-	bit 3,a
-	jr z,+
-
-	ld hl,w4StatusBarTileMap+$2c
-	call correctAddressForExtraHeart
-	ld c,$10
-	ld a,(wDisplayedRupees)
-	ld b,a
-	and $0f
-	add c
-	ldd (hl),a
-	ld a,b
-	swap a
-	and $0f
-	add c
-	ldd (hl),a
-	ld a,(wDisplayedRupees+1)
-	and $0f
-	add c
-	ldd (hl),a
-+
-	; Update displayed heart count
-	ld hl,wDisplayedHearts
-	ld a,(wLinkHealth)
-	cp (hl)
-	jr z,@updateHeartDisplay
-	jr c,+
-
-	ld a,(wFrameCounter)
-	and $03
-	jr nz,@updateHeartDisplay
-
-	inc (hl)
-	ld a,(hl)
-	and $03
-	ld a,SND_GAINHEART
-	call z,playSound
-	jr ++
-+
-	dec (hl)
-++
-	ld hl,wStatusBarNeedsRefresh
-	set 2,(hl)
 
 @updateHeartDisplay:
 	ld a,(wStatusBarNeedsRefresh)
@@ -3824,27 +3759,6 @@ drawTreasureExtraTiles:
 
 ; Display item quantity (ie. bombs, seed satchel)
 @val01:
-	; 1's digit
-	inc e
-	ld a,b
-	and $0f
-	add $10
-	ld (de),a
-
-	; Attributes
-	set 2,d
-	ld a,c
-	ld (de),a
-	dec e
-	ld (de),a
-
-	; 10's digit
-	res 2,d
-	ld a,b
-	swap a
-	and $0f
-	add $10
-	ld (de),a
 	ret
 
 ; Display the item's level
@@ -4653,8 +4567,14 @@ inventoryMenuState1:
 ;
 @checkEquipRing:
 	ld a,(wInventorySubmenu1CursorPos)
-	sub $10
-	ret c
+    cp $0f
+    ret nz
+    ld a,$81
+    ld (wRingMenu_mode),a
+    ld a,$04
+    call openMenu
+    pop hl
+    ret
 
 .ifdef ROM_SEASONS
 	; Can't equip rings while boxing
@@ -5398,6 +5318,7 @@ func_02_5a35:
 	jr nc,@seedOnlyCodeDone
 
 ; Seed-only code (for seed satchel, seed shooter)
+	jr @seedOnlyCodeDone
 	ld a,e
 	ld hl,wNumEmberSeeds
 	rst_addAToHl
@@ -9683,11 +9604,11 @@ ringMenu_unappraisedRings_state1:
 	jr z,++
 
 	; Check if Link has 20 rupees; subtract that amount if so
-	ld a,RUPEEVAL_020
+	ld a,RUPEEVAL_00
 	call cpRupeeValue
 	ld b,<TX_3006 ; "You don't have enough rupees"
 	jp nz,ringMenu_unappraisedRings_gotoState5
-	ld a,RUPEEVAL_020
+	ld a,RUPEEVAL_00
 	call removeRupeeValue
 ++
 	ld hl,wNumRingsAppraised

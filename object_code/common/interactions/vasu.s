@@ -15,7 +15,6 @@ interactionCode89:
 	ld a,$02
 	ld (wTextboxPosition),a
 	ld a,TEXTBOXFLAG_DONTCHECKPOSITION
-	ld (wTextboxFlags),a
 ++
 	call @updateState
 	ld e,Interaction.subid

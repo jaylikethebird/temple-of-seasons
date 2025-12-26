@@ -326,7 +326,7 @@ interaction18SubidData:
 	m_InteractionSubidData $65 $10 $33
 	m_InteractionSubidData $64 $1c $53
 	m_InteractionSubidData $66 $0a $04
-	m_InteractionSubidData $66 $00 $33
+	m_InteractionSubidData $65 $0c $23
 	m_InteractionSubidData $66 $04 $10
 	m_InteractionSubidData $66 $04 $20
 	m_InteractionSubidData $66 $06 $03
@@ -662,7 +662,7 @@ interaction81SubidData:
 	m_InteractionSubidData $5c $10 $50
 	m_InteractionSubidData $5d $0a $10
 	m_InteractionSubidData $5d $0a $10
-	m_InteractionSubidData $5d $10 $26
+	m_InteractionSubidData $60 $1e $40
 	m_InteractionSubidData $5d $08 $00
 	m_InteractionSubidData $5d $08 $00
 	m_InteractionSubidData $5d $08 $00

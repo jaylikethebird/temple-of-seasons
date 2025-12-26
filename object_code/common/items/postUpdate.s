@@ -224,14 +224,14 @@ itemInitializeFromLinkPosition:
 	ld (de),a
 
 	; Y
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	ld a,(wLinkRaisedFloorOffset)
 	ld b,a
 	ld a,(w1Link.yh)
 	add b
-.else
-	ld a,(w1Link.yh)
-.endif
+;.else
+;	ld a,(w1Link.yh)
+;.endif
 	add (hl)
 	ld e,Item.yh
 	ld (de),a

@@ -148,7 +148,7 @@ seasonsSpirits_createBridgeOnOrbHit:
 	checkmemoryeq w1Link.state, LINK_STATE_NORMAL
 	delay 3
 	checkmemoryeq wToggleBlocksState, $01
-	setcoords $78, $78
+	setcoords $34, $35
 	setcounter1 $0c
 	createpuff
 	delay 2
@@ -613,6 +613,8 @@ headSmelterScript_blowUpRocks:
 	delay 0
 	setangleandanimation $10
 	showtext TX_2709
+	giveitem ITEM_SEED_SATCHEL, $00
+	wait 40
 	xorcfc0bit 2
 	applyspeed $31
 	writememory $d008, $02
@@ -1569,7 +1571,7 @@ ZeldaBeingKidnappedEvent_body:
 ; INTERAC_GET_ROD_OF_SEASONS
 ; ==================================================================================================
 gettingRodOfSeasons_body:
-	setcoords $40, $50
+	setcoords $40, $70
 	setcollisionradii $02, $04
 	checkcollidedwithlink_onground
 	disableinput
@@ -1589,7 +1591,7 @@ gettingRodOfSeasons_body:
 	checkpalettefadedone
 	delay 5
 
-	spawninteraction INTERAC_GET_ROD_OF_SEASONS, $02, $38, $50
+	spawninteraction INTERAC_GET_ROD_OF_SEASONS, $02, $38, $78
 	asm15 fadeinFromWhiteWithDelay, $04
 	checkpalettefadedone
 	checkflagset $00, $cceb

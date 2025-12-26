@@ -172,9 +172,9 @@ linkApplyTileTypes:
 	or a
 	jp nz,@tileType_normal
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	ld (wLinkRaisedFloorOffset),a
-.endif
+;.endif
 	call @linkGetActiveTileType
 
 	ld (wActiveTileType),a
@@ -201,7 +201,7 @@ linkApplyTileTypes:
 	.dw @tileType_current ; TILETYPE_RIGHTCURRENT
 	.dw @tileType_current ; TILETYPE_DOWNCURRENT
 	.dw @tileType_current ; TILETYPE_LEFTCURRENT
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	.dw @tiletype_raisableFloor ; TILETYPE_RAISABLE_FLOOR
 	.dw @swimming ; TILETYPE_SEAWATER
 	.dw @swimming ; TILETYPE_WHIRLPOOL
@@ -209,7 +209,7 @@ linkApplyTileTypes:
 @tiletype_raisableFloor:
 	ld a,-3
 	ld (wLinkRaisedFloorOffset),a
-.endif
+;.endif
 
 @tileType_normal:
 	xor a
@@ -316,17 +316,19 @@ linkApplyTileTypes:
 	jr @notSwimming
 
 @tileType_cracked_ice:
-.ifdef ROM_AGES
-	ret
-.else
+	ld a,ROCS_RING
+	call cpActiveRing
+	jr z,@tileType_ice
+
 	ld a,(wStandingOnTileCounter)
 	cp $20
 	jr c,@tileType_ice
+
 	ld a,(wActiveTilePos)
 	ld c,a
-	ld a,$fd
-	call setTile
-.endif
+	ld a,TILEINDEX_HOLE
+    call setTile
+    ret
 
 @swimming:
 	ld a,(wLinkRidingObject)

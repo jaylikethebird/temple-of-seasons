@@ -108,7 +108,7 @@ treasureCollectionBehaviourTable:
 
 	; TREASURE_SHOVEL (0x15)
 	.db $00
-	.db $02
+	.db $00
 	.db SND_GETITEM
 
 	; TREASURE_BRACELET (0x16)
@@ -128,7 +128,7 @@ treasureCollectionBehaviourTable:
 
 	; TREASURE_SEED_SATCHEL (0x19)
 	.db <wSeedSatchelLevel
-	.db $02
+	.db $00
 	.db SND_GETITEM
 
 	; TREASURE_1a (0x1a)
@@ -354,7 +354,7 @@ treasureCollectionBehaviourTable:
 	; TREASURE_RIBBON (0x46)
 	.db $00
 	.db $00
-	.db SND_NONE
+	.db SND_GETITEM
 
 	; TREASURE_SPRING_BANANA (0x47)
 	.db $00

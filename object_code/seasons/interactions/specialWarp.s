@@ -211,7 +211,7 @@ specialWarp_subidD:
 	ld hl,$cc63
 	ld (hl),$85
 	inc l
-	ld (hl),$12
+	ld (hl),$ca
 	inc l
 	ld (hl),$05
 	inc l

@@ -64,7 +64,7 @@ updateSpecialObjects:
 	ld (hl),a
 
 	xor a
-	ld (wcc67),a
+;	ld (wcc67),a
 	ld (w1Link.var2a),a
 	ld (wccd8),a
 

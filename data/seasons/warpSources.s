@@ -53,16 +53,11 @@ warpSourcesTable:
 group0WarpSources:
 	m_PointerWarp     $d4 warpSource764b
 	m_StandardWarp $0 $96 $02 $4 $4
-	m_PointerWarp     $8d warpSource7657
 	m_PointerWarp     $60 warpSource766b
 	m_StandardWarp $0 $1d $05 $4 $4
 	m_StandardWarp $0 $8a $06 $4 $4
-	m_StandardWarp $0 $00 $07 $4 $4
 	m_StandardWarp $0 $d0 $00 $5 $4
 	m_StandardWarp $0 $03 $02 $5 $4
-	m_StandardWarp $0 $00 $03 $5 $4
-	m_StandardWarp $0 $00 $04 $5 $4
-	m_StandardWarp $0 $88 $00 $3 $4
 	m_StandardWarp $0 $b6 $02 $3 $4
 	m_PointerWarp     $d7 warpSource75e3
 	m_PointerWarp     $c5 warpSource7603
@@ -71,13 +66,8 @@ group0WarpSources:
 	m_StandardWarp $0 $e8 $15 $3 $4
 	m_PointerWarp     $f6 warpSource7623
 	m_StandardWarp $0 $b5 $18 $3 $4
-	m_StandardWarp $0 $4d $1d $3 $4
 	m_StandardWarp $0 $10 $1f $3 $4
-	m_StandardWarp $0 $5e $20 $3 $4
-	m_StandardWarp $0 $3f $21 $3 $4
-	m_StandardWarp $0 $6d $23 $3 $4
-	m_StandardWarp $0 $6f $32 $3 $4
-	m_PointerWarp     $7f warpSource7637
+	m_PointerWarp  $6d group0Room6dWarpSources
 	m_PointerWarp     $f9 warpSource762b
 	m_StandardWarp $0 $e6 $2b $3 $4
 	m_StandardWarp $0 $04 $30 $3 $4
@@ -85,7 +75,6 @@ group0WarpSources:
 	m_StandardWarp $0 $a3 $3c $3 $4
 	m_StandardWarp $0 $78 $3d $3 $4
 	m_PointerWarp     $62 warpSource761b
-	m_StandardWarp $0 $5d $3f $3 $4
 	m_StandardWarp $0 $43 $41 $3 $4
 	m_PointerWarp     $5b warpSource760b
 	m_StandardWarp $0 $9a $06 $1 $8
@@ -96,21 +85,14 @@ group0WarpSources:
 	m_StandardWarp $0 $04 $0b $1 $8
 	m_StandardWarp $1 $d9 $00 $2 $3
 	m_StandardWarp $2 $d9 $00 $2 $3
-	m_StandardWarp $0 $7d $5e $5 $4
-	m_PointerWarp     $8e warpSource765f
 	m_StandardWarp $0 $da $58 $5 $2
 	m_PointerWarp     $ea warpSource7673
-	m_StandardWarp $0 $4f $5f $5 $4
 	m_StandardWarp $0 $1b $60 $5 $4
 	m_StandardWarp $0 $0b $62 $5 $4
 	m_StandardWarp $0 $1c $64 $5 $4
 	m_PointerWarp     $0f warpSource7683
 	m_StandardWarp $0 $1f $67 $5 $4
 	m_StandardWarp $0 $aa $69 $5 $4
-	m_StandardWarp $0 $16 $6d $5 $4
-	m_PointerWarp     $06 warpSource767b
-	m_StandardWarp $0 $07 $6f $5 $4
-	m_StandardWarp $0 $15 $75 $5 $4
 	m_StandardWarp $0 $18 $76 $5 $4
 	m_PointerWarp     $28 warpSource75f3
 	m_StandardWarp $0 $39 $7b $5 $4
@@ -127,25 +109,48 @@ group0WarpSources:
 	m_StandardWarp $0 $c2 $5a $4 $4
 	m_StandardWarp $0 $a7 $5b $4 $4
 	m_StandardWarp $0 $b3 $39 $4 $4
-	m_StandardWarp $0 $87 $3a $4 $4
 	m_StandardWarp $0 $d3 $5c $4 $4
 	m_StandardWarp $0 $e2 $84 $5 $4
 	m_StandardWarp $0 $ee $83 $5 $4
 	m_StandardWarp $0 $dc $89 $5 $4
 	m_StandardWarp $0 $66 $8b $5 $4
-	m_StandardWarp $0 $97 $8c $5 $4
 	m_StandardWarp $0 $02 $8f $5 $4
-	m_StandardWarp $0 $8f $90 $5 $4
 	m_StandardWarp $0 $a4 $91 $5 $4
 	m_PointerWarp     $57 warpSource75eb
 	m_StandardWarp $0 $69 $93 $5 $4
 	m_StandardWarp $0 $79 $94 $5 $4
-	m_StandardWarp $0 $59 $95 $5 $4
 	m_StandardWarp $0 $49 $97 $5 $4
 	m_StandardWarp $0 $a6 $9a $5 $4
 	m_StandardWarp $0 $e0 $46 $3 $4
-	m_StandardWarp $0 $7e $9b $5 $4
 	m_StandardWarp $0 $b6 $7b $0 $4
+	m_StandardWarp $0 $97 $20 $1 $8
+	m_StandardWarp $00 $ae $2d $1 $8
+	m_PointerWarp  $6b group0Room6bWarpSources
+	m_StandardWarp $0 $8f $04 $5 $4
+	m_StandardWarp $0 $8e $45 $5 $4
+	m_PointerWarp  $7d group0Room7dWarpSources
+	m_PointerWarp  $7e group0Room7eWarpSources
+	m_PointerWarp  $4e group0Room4eWarpSources
+	m_WarpListEndNoDefault
+group0Room4eWarpSources:
+	m_PositionWarp $62 $0b $7 $4
+	m_PositionWarp $35 $0c $7 $4
+	m_WarpListEndNoDefault
+group0Room7eWarpSources:
+	m_PositionWarp $55 $33 $1 TRANSITION_SRC_SUBROSIA
+	m_PositionWarp $15 $2a $1 TRANSITION_SRC_SUBROSIA
+	m_WarpListEndNoDefault
+group0Room6dWarpSources:
+	m_PositionWarp $33 $0a $3 $4
+	m_WarpListEndNoDefault
+group0Room7dWarpSources:
+	m_PositionWarp $23 $37 $1 TRANSITION_SRC_SUBROSIA
+	m_PositionWarp $26 $32 $1 TRANSITION_SRC_SUBROSIA
+	m_PositionWarp $47 $11 $5 $4
+	m_WarpListEndNoDefault
+group0Room6bWarpSources:
+	m_PositionWarp $26 $30 $1 $8
+	m_PositionWarp $23 $31 $1 $8
 	m_WarpListEndNoDefault
 
 warpSource75e3:
@@ -175,7 +180,6 @@ warpSource7603:
 
 warpSource760b:
 	m_PositionWarp $33 $42 $3 $4
-	m_PositionWarp $35 $43 $3 $4
 	m_WarpListEndWithDefault
 
 warpSource7613:
@@ -199,10 +203,6 @@ warpSource762b:
 	m_PositionWarp $25 $2a $3 $4
 	m_WarpListEndWithDefault
 
-warpSource7637:
-	m_PositionWarp $47 $27 $3 $4
-	m_PositionWarp $27 $28 $3 $9
-	m_WarpListEndWithDefault
 
 warpSource763f:
 	m_PositionWarp $12 $8d $5 $4
@@ -219,16 +219,7 @@ warpSource7653: ; hardcoded usage of this through getLinkedHerosCaveSideEntrance
 	m_StandardWarp $0 $57 $52 $5 $9
 	m_WarpListFallThrough
 
-warpSource7657:
-	m_PositionWarp $24 $03 $4 $4
-	m_PositionWarp $18 $0c $4 $2
-	m_WarpListEndWithDefault
 
-warpSource765f:
-	m_PositionWarp $12 $0d $4 $2
-	m_PositionWarp $43 $5c $5 $4
-	m_PositionWarp $48 $5d $5 $4
-	m_WarpListEndWithDefault
 
 warpSource766b:
 	m_PositionWarp $21 $3b $4 $4
@@ -240,10 +231,6 @@ warpSource7673:
 	m_PositionWarp $07 $5a $5 $4
 	m_WarpListEndWithDefault
 
-warpSource767b:
-	m_PositionWarp $13 $71 $5 $4
-	m_PositionWarp $16 $72 $5 $4
-	m_WarpListEndWithDefault
 
 warpSource7683:
 	m_PositionWarp $15 $65 $5 $4
@@ -259,61 +246,74 @@ warpSource768b:
 
 
 group1WarpSources:
-	m_StandardWarp $0 $00 $01 $5 $4
-	m_StandardWarp $0 $09 $48 $3 $4
 	m_PointerWarp     $28 warpSource7733
-	m_StandardWarp $0 $08 $9d $5 $4
+	m_StandardWarp $0 $08 $3a $4 $4
 	m_StandardWarp $0 $0a $9e $5 $4
-	m_StandardWarp $0 $2a $9f $5 $4
+	m_StandardWarp $0 $2a $86 $5 $4
 	m_StandardWarp $0 $05 $1a $0 $8
 	m_StandardWarp $0 $57 $1b $0 $8
-	m_StandardWarp $0 $53 $1c $0 $8
-	m_StandardWarp $0 $4a $1d $0 $8
-	m_StandardWarp $0 $13 $1e $0 $8
-	m_StandardWarp $0 $20 $2f $3 $8
-	m_StandardWarp $0 $12 $74 $5 $4
-	m_PointerWarp     $35 warpSource773b
-	m_PointerWarp     $72 warpSource7727
-	m_StandardWarp $0 $22 $13 $3 $4
-	m_StandardWarp $0 $24 $19 $3 $4
-	m_StandardWarp $0 $23 $1a $3 $4
-	m_StandardWarp $0 $33 $1b $3 $4
+	m_StandardWarp $0 $24 $0f $5 TRANSITION_SRC_FADEOUT
 	m_StandardWarp $0 $49 $22 $3 $4
 	m_StandardWarp $0 $45 $24 $3 $4
-	m_StandardWarp $0 $44 $25 $3 $4
+	m_StandardWarp $0 $44 $08 $5 $4
 	m_StandardWarp $0 $26 $26 $3 $4
-	m_StandardWarp $0 $5a $31 $3 $4
-	m_StandardWarp $0 $51 $3a $3 $4
-	m_StandardWarp $0 $52 $3b $3 $4
 	m_StandardWarp $0 $54 $06 $7 $4
-	m_StandardWarp $0 $03 $4a $4 $4
 	m_StandardWarp $0 $04 $4b $4 $4
-	m_StandardWarp $0 $11 $4c $4 $4
-	m_PointerWarp     $58 warpSource771f
-	m_StandardWarp $0 $74 $82 $5 $4
 	m_StandardWarp $0 $b6 $7b $0 $4
+	m_PointerWarp  $47 group1Room47WarpSources
+	m_PointerWarp  $1a group1Room1aWarpSources
+	m_StandardWarp $0 $3a $4a $5 $4
+	m_StandardWarp $0 $36 $01 $0 TRANSITION_SRC_SUBROSIA
+	m_StandardWarp $0 $14 $0d $3 TRANSITION_SRC_INSTANT
+	m_PointerWarp  $06 group1Room06WarpSources
+	m_StandardWarp $0 $34 $10 $5 TRANSITION_SRC_FADEOUT
+	m_StandardWarp $0 $38 $05 $5 TRANSITION_SRC_FADEOUT
+	m_PointerWarp  $19 group1Room19WarpSources
+	m_StandardWarp $0 $09 $06 $5 $4
+	m_PointerWarp  $5a group1Room5aWarpSources
+	m_StandardWarp $0 $64 $0c $4 TRANSITION_SRC_INSTANT
+	m_PointerWarp  $6a group1Room6aWarpSources
+	m_PointerWarp  $68 group1Room68WarpSources
+	m_PointerWarp  $58 group1Room58WarpSources
+	m_WarpListEndNoDefault
+group1Room58WarpSources:
+	m_PositionWarp $51 $18 $4 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group1Room68WarpSources:
+	m_PositionWarp $13 $17 $4 $4
+	m_WarpListEndNoDefault
+group1Room6aWarpSources:
+	m_PositionWarp $51 $13 $4 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group1Room5aWarpSources:
+	m_PositionWarp $17 $03 $4 $4
+	m_WarpListEndNoDefault
+group1Room19WarpSources:
+	m_PositionWarp $32 $03 $0 TRANSITION_SRC_SUBROSIA
+	m_PositionWarp $37 $05 $0 TRANSITION_SRC_SUBROSIA
+	m_PositionWarp $57 $07 $5 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group1Room06WarpSources:
+	m_PositionWarp $53 $10 $3 $4
+	m_PositionWarp $24 $09 $3 $4
+	m_WarpListEndNoDefault
+group1Room1aWarpSources:
+	m_PositionWarp $66 $33 $5 $2
+	m_PositionWarp $48 $12 $0 $8
+	m_PositionWarp $46 $1f $0 $8
+	m_PositionWarp $68 $ac $5 $2
+	m_WarpListEndNoDefault
+group1Room47WarpSources:
+	m_PositionWarp $55 $0c $3 $4
 	m_WarpListEndNoDefault
 
-warpSource771f:
-	m_PositionWarp $25 $4d $4 $4
-	m_PositionWarp $52 $4e $4 $4
-	m_WarpListEndWithDefault
 
-warpSource7727:
-	m_PositionWarp $24 $34 $3 $8
-	m_PositionWarp $32 $0b $3 $4
-	m_PositionWarp $53 $08 $3 $4
-	m_WarpListEndWithDefault
 
 warpSource7733:
-	m_PositionWarp $43 $9c $5 $4
-	m_PositionWarp $55 $07 $7 $4
+	m_PositionWarp $43 $62 $4 $4
+	m_PositionWarp $52 $07 $7 $4
 	m_WarpListEndWithDefault
 
-warpSource773b:
-	m_PositionWarp $43 $58 $4 $4
-	m_PositionWarp $46 $59 $4 $4
-	m_WarpListEndWithDefault
 
 
 group2WarpSources:
@@ -381,14 +381,13 @@ group3WarpSources:
 	m_StandardWarp $4 $88 $45 $0 $3
 	m_StandardWarp $4 $89 $46 $0 $3
 	m_StandardWarp $4 $8a $19 $1 $3
-	m_StandardWarp $0 $8a $0a $3 $2
-	m_PointerWarp     $8b warpSource78f7
+	m_StandardWarp $0 $8a $34 $1 $2
 	m_StandardWarp $4 $8f $17 $1 $3
-	m_StandardWarp $4 $91 $12 $0 $3
+	m_StandardWarp $4 $91 $21 $1 $3
 	m_StandardWarp $4 $92 $13 $0 $3
 	m_StandardWarp $4 $93 $14 $0 $3
 	m_StandardWarp $4 $94 $15 $0 $3
-	m_StandardWarp $0 $95 $0d $1 $2
+	m_StandardWarp $08 $95 $2b $1 TRANSITION_SRC_LEAVESCREEN
 	m_StandardWarp $4 $96 $0e $1 $3
 	m_StandardWarp $4 $97 $0f $1 $3
 	m_StandardWarp $0 $98 $37 $4 $2
@@ -424,7 +423,6 @@ group3WarpSources:
 	m_StandardWarp $0 $b6 $0a $7 $2
 	m_StandardWarp $0 $b7 $47 $0 $2
 	m_StandardWarp $4 $b8 $53 $0 $3
-	m_StandardWarp $8 $b8 $54 $0 $3
 	m_StandardWarp $0 $b8 $45 $3 $2
 	m_StandardWarp $0 $b9 $44 $3 $2
 	m_StandardWarp $0 $ba $58 $0 $2
@@ -441,10 +439,6 @@ warpSource78ef:
 	m_PositionWarp $31 $2c $3 $2
 	m_WarpListEndWithDefault
 
-warpSource78f7:
-	m_PositionWarp $11 $09 $3 $2
-	m_PositionWarp $61 $18 $1 $2
-	m_WarpListEndWithDefault
 
 warpSource78ff:
 	m_PositionWarp $66 $52 $0 $4
@@ -454,38 +448,21 @@ warpSource78ff:
 
 group4WarpSources:
 	m_StandardWarp $4 $04 $00 $0 $3
-	m_StandardWarp $4 $1c $01 $0 $3
+	m_StandardWarp $04 $1c $28 $1 $3
 	m_StandardWarp $4 $39 $02 $0 $3
-	m_StandardWarp $4 $4b $03 $0 $3
-	m_StandardWarp $4 $81 $04 $0 $3
-	m_StandardWarp $4 $a7 $05 $0 $3
-	m_StandardWarp $4 $ba $06 $0 $3
+	m_StandardWarp $4 $81 $2f $1 $3
+	m_PointerWarp  $81 group4Room81WarpSources
+	m_StandardWarp $4 $ba $2e $1 $3
+	m_PointerWarp  $ba group4RoombaWarpSources
 	m_StandardWarp $0 $07 $00 $6 $2
-	m_StandardWarp $0 $0a $01 $6 $2
-	m_StandardWarp $0 $1f $02 $6 $2
-	m_StandardWarp $0 $32 $03 $6 $2
-	m_StandardWarp $0 $33 $26 $0 $2
 	m_StandardWarp $0 $37 $27 $0 $2
-	m_StandardWarp $0 $3e $05 $6 $2
-	m_PointerWarp     $3f warpSource7a5f
-	m_PointerWarp     $41 warpSource7a67
-	m_StandardWarp $0 $43 $19 $4 $2
-	m_StandardWarp $0 $44 $06 $6 $2
-	m_StandardWarp $0 $48 $1a $4 $2
+	m_StandardWarp $01 $43 $19 $4 $2
 	m_StandardWarp $0 $4a $1b $4 $2
-	m_StandardWarp $0 $4f $0f $4 $2
 	m_StandardWarp $0 $52 $11 $4 $2
-	m_StandardWarp $0 $53 $13 $4 $2
 	m_StandardWarp $0 $57 $15 $4 $2
 	m_StandardWarp $0 $59 $16 $4 $2
-	m_StandardWarp $0 $77 $1c $4 $2
 	m_StandardWarp $0 $65 $1d $4 $2
-	m_StandardWarp $0 $61 $1e $4 $2
 	m_StandardWarp $0 $69 $1f $4 $2
-	m_StandardWarp $0 $79 $20 $4 $2
-	m_StandardWarp $0 $66 $21 $4 $2
-	m_StandardWarp $0 $68 $08 $6 $2
-	m_StandardWarp $0 $6d $09 $6 $2
 	m_StandardWarp $0 $8e $0b $6 $2
 	m_PointerWarp     $90 warpSource7a6f
 	m_StandardWarp $0 $93 $0a $6 $2
@@ -499,16 +476,13 @@ group4WarpSources:
 	m_StandardWarp $0 $be $2b $4 $2
 	m_StandardWarp $0 $bf $2c $4 $2
 	m_StandardWarp $0 $c4 $2d $4 $2
-	m_StandardWarp $0 $c5 $34 $4 $2
 	m_StandardWarp $0 $cd $36 $4 $2
 	m_StandardWarp $0 $ce $32 $4 $2
 	m_StandardWarp $0 $d3 $38 $4 $2
-	m_StandardWarp $0 $d4 $33 $4 $2
 	m_StandardWarp $0 $d5 $1c $3 $2
 	m_StandardWarp $0 $d6 $35 $4 $2
 	m_StandardWarp $4 $e0 $0c $0 $3
-	m_StandardWarp $4 $e1 $5a $0 $3
-	m_PointerWarp     $e3 warpSource7a77
+	m_StandardWarp $4 $e1 $29 $1 $3
 	m_PointerWarp     $e5 warpSource7a7f
 	m_StandardWarp $0 $e6 $3d $4 $2
 	m_StandardWarp $0 $e7 $23 $0 $2
@@ -523,10 +497,7 @@ group4WarpSources:
 	m_StandardWarp $4 $ef $01 $1 $3
 	m_StandardWarp $4 $f0 $02 $1 $3
 	m_StandardWarp $4 $f1 $03 $1 $3
-	m_StandardWarp $0 $f2 $04 $1 $2
 	m_StandardWarp $4 $f2 $05 $1 $3
-	m_StandardWarp $4 $f3 $5d $0 $3
-	m_StandardWarp $0 $f3 $5c $0 $4
 	m_StandardWarp $0 $f4 $5e $0 $4
 	m_StandardWarp $0 $f5 $5f $0 $4
 	m_StandardWarp $0 $f6 $60 $0 $4
@@ -539,27 +510,40 @@ group4WarpSources:
 	m_StandardWarp $4 $fb $65 $0 $3
 	m_StandardWarp $4 $fc $66 $0 $3
 	m_StandardWarp $0 $b6 $7b $0 $4
+	m_StandardWarp $04 $a7 $27 $1 $4
+	m_StandardWarp $0 $ab $5d $4 $4
+	m_StandardWarp $0 $b0 $5e $4 $2
+	m_PointerWarp  $cb group4RoomcbWarpSources
+	m_StandardWarp $0 $d4 $60 $4 $2
+	m_PointerWarp  $44 group4Room44WarpSources
+	m_StandardWarp $04 $f3 $38 $1 TRANSITION_SRC_LEAVESCREEN
+	m_PointerWarp  $e3 group4Roome3WarpSources
+	m_WarpListEndNoDefault
+group4Roome3WarpSources:
+	m_PositionWarp $32 $3a $1 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group4Room44WarpSources:
+	m_PositionWarp $92 $01 $6 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group4Room81WarpSources:
+	m_PositionWarp $8d $03 $5 $4
+	m_WarpListEndNoDefault
+group4RoomcbWarpSources:
+	m_PositionWarp $9d $34 $4 $2
+	m_PositionWarp $5a $5f $4 $2
+	m_WarpListEndNoDefault
+group4RoombaWarpSources:
+	m_PositionWarp $9d $33 $4 $2
+	m_PositionWarp $7d $35 $5 $2
 	m_WarpListEndNoDefault
 
-warpSource7a5f:
-	m_PositionWarp $52 $17 $4 $2
-	m_PositionWarp $5d $07 $6 $2
-	m_WarpListEndWithDefault
 
-warpSource7a67:
-	m_PositionWarp $1d $18 $4 $2
-	m_PositionWarp $21 $04 $6 $2
-	m_WarpListEndWithDefault
 
 warpSource7a6f:
 	m_PositionWarp $97 $0e $6 $2
 	m_PositionWarp $9d $0d $6 $2
 	m_WarpListEndWithDefault
 
-warpSource7a77:
-	m_PositionWarp $12 $24 $0 $2
-	m_PositionWarp $7c $3e $4 $2
-	m_WarpListEndWithDefault
 
 warpSource7a7f:
 	m_PositionWarp $7b $3f $4 $2
@@ -568,52 +552,34 @@ warpSource7a7f:
 
 
 group5WarpSources:
-	m_StandardWarp $4 $5b $07 $0 $3
 	m_StandardWarp $4 $87 $00 $1 $3
+	m_PointerWarp  $87 group5Room87WarpSources
 	m_StandardWarp $4 $97 $08 $0 $3
 	m_StandardWarp $4 $9d $09 $0 $3
-	m_StandardWarp $0 $37 $17 $5 $2
-	m_StandardWarp $0 $39 $18 $5 $2
 	m_StandardWarp $0 $3c $1b $5 $2
-	m_PointerWarp     $43 warpSource7cdb
-	m_StandardWarp $0 $46 $2a $5 $2
-	m_StandardWarp $0 $47 $05 $5 $2
-	m_StandardWarp $0 $4a $06 $5 $2
-	m_PointerWarp     $4b warpSource7d4b
-	m_StandardWarp $0 $4c $07 $5 $2
-	m_PointerWarp     $51 warpSource7d13
-	m_StandardWarp $0 $53 $16 $5 $2
-	m_PointerWarp     $57 warpSource7d53
-	m_StandardWarp $0 $5e $39 $5 $2
-	m_StandardWarp $0 $63 $01 $7 $2
 	m_StandardWarp $0 $68 $3b $5 $2
 	m_StandardWarp $0 $69 $00 $7 $2
 	m_StandardWarp $0 $6a $3d $5 $2
 	m_StandardWarp $0 $6b $3e $5 $2
-	m_StandardWarp $0 $6c $3f $5 $2
 	m_StandardWarp $0 $6e $40 $5 $2
-	m_StandardWarp $0 $71 $41 $5 $2
 	m_StandardWarp $0 $73 $42 $5 $2
 	m_PointerWarp     $74 warpSource7d5b
 	m_StandardWarp $0 $77 $2d $5 $2
 	m_StandardWarp $0 $78 $02 $7 $2
-	m_StandardWarp $0 $84 $2f $5 $2
+	m_StandardWarp $0 $84 $01 $3 $2
 	m_StandardWarp $0 $86 $03 $7 $2
 	m_StandardWarp $0 $88 $31 $5 $2
 	m_StandardWarp $0 $89 $32 $5 $2
-	m_StandardWarp $0 $8a $33 $5 $2
 	m_StandardWarp $0 $8b $34 $5 $2
-	m_StandardWarp $0 $8c $35 $5 $2
+	m_PointerWarp  $8c group5Room8cWarpSources
 	m_StandardWarp $0 $8d $36 $5 $2
 	m_PointerWarp     $8e warpSource7d63
 	m_StandardWarp $0 $67 $46 $5 $2
-	m_StandardWarp $0 $83 $45 $5 $2
+	m_StandardWarp $0 $83 $04 $7 $2
 	m_StandardWarp $0 $9a $49 $5 $2
 	m_StandardWarp $0 $9d $32 $2 $2
 	m_StandardWarp $0 $9e $47 $5 $2
 	m_StandardWarp $4 $30 $00 $0 $3
-	m_StandardWarp $0 $31 $4b $5 $2
-	m_StandardWarp $0 $33 $4a $5 $2
 	m_StandardWarp $0 $2f $4d $5 $2
 	m_StandardWarp $0 $29 $4c $5 $2
 	m_StandardWarp $0 $28 $4f $5 $2
@@ -621,15 +587,12 @@ group5WarpSources:
 	m_StandardWarp $0 $24 $51 $5 $2
 	m_StandardWarp $0 $26 $50 $5 $2
 	m_StandardWarp $0 $27 $54 $5 $2
-	m_StandardWarp $0 $34 $53 $5 $2
 	m_StandardWarp $4 $b0 $2b $0 $3
 	m_PointerWarp     $b0 warpSource7ca3
 	m_PointerWarp     $b1 warpSource7cab
-	m_StandardWarp $8 $b2 $2c $0 $3
-	m_StandardWarp $0 $b2 $57 $5 $2
 	m_StandardWarp $4 $b3 $28 $0 $3
-	m_StandardWarp $8 $b3 $29 $0 $3
-	m_StandardWarp $4 $b4 $25 $0 $3
+	m_PointerWarp  $b3 group5Roomb3WarpSources
+	m_StandardWarp $08 $b4 $25 $0 $3
 	m_StandardWarp $4 $b5 $2e $0 $3
 	m_StandardWarp $4 $b6 $2f $0 $3
 	m_PointerWarp     $b7 warpSource7d6b
@@ -640,20 +603,17 @@ group5WarpSources:
 	m_StandardWarp $4 $bb $34 $0 $3
 	m_PointerWarp     $be warpSource7d73
 	m_PointerWarp     $bf warpSource7d7b
-	m_StandardWarp $0 $c0 $6b $5 $2
 	m_StandardWarp $4 $c1 $36 $0 $2
 	m_StandardWarp $0 $c1 $70 $5 $2
 	m_PointerWarp     $c2 warpSource7d83
 	m_StandardWarp $0 $c3 $37 $0 $2
 	m_StandardWarp $0 $c4 $38 $0 $2
 	m_StandardWarp $4 $c6 $1a $1 $3
-	m_StandardWarp $4 $c7 $3b $0 $3
-	m_StandardWarp $8 $c8 $3c $0 $3
+	m_StandardWarp $4 $c7 $0d $1 $3
+	m_PointerWarp  $c7 group5Roomc7WarpSources
 	m_StandardWarp $4 $c9 $3d $0 $3
-	m_StandardWarp $4 $ca $3e $0 $3
 	m_StandardWarp $0 $c8 $79 $5 $2
 	m_PointerWarp     $c9 warpSource7cb3
-	m_StandardWarp $0 $ca $7a $5 $2
 	m_StandardWarp $4 $cb $40 $0 $3
 	m_StandardWarp $8 $cb $41 $0 $3
 	m_StandardWarp $0 $cb $3f $0 $2
@@ -667,40 +627,67 @@ group5WarpSources:
 	m_StandardWarp $0 $d2 $88 $5 $2
 	m_StandardWarp $0 $d3 $85 $5 $2
 	m_StandardWarp $4 $d3 $57 $0 $3
-	m_StandardWarp $0 $01 $69 $0 $2
-	m_StandardWarp $0 $02 $6a $0 $2
-	m_StandardWarp $0 $03 $6b $0 $2
-	m_StandardWarp $0 $04 $6c $0 $2
-	m_StandardWarp $0 $05 $6d $0 $2
-	m_StandardWarp $0 $06 $6e $0 $2
-	m_StandardWarp $0 $07 $6f $0 $2
-	m_StandardWarp $0 $08 $70 $0 $2
-	m_StandardWarp $4 $09 $71 $0 $3
-	m_StandardWarp $0 $0a $72 $0 $2
-	m_StandardWarp $4 $0b $73 $0 $3
-	m_StandardWarp $0 $0c $74 $0 $2
-	m_StandardWarp $0 $0e $76 $0 $2
-	m_StandardWarp $0 $0f $77 $0 $2
-	m_StandardWarp $0 $10 $78 $0 $2
-	m_StandardWarp $0 $11 $79 $0 $2
-	m_StandardWarp $4 $12 $7a $0 $3
 	m_StandardWarp $4 $f3 $23 $1 $3
 	m_StandardWarp $4 $f6 $24 $1 $3
 	m_StandardWarp $4 $f9 $25 $1 $3
-	m_StandardWarp $4 $f0 $26 $1 $3
+	m_StandardWarp $4 $f0 $8c $5 $3
+	m_StandardWarp $01 $f0 $47 $4 $4
 	m_StandardWarp $0 $f3 $a1 $5 $2
 	m_PointerWarp     $f4 warpSource7cc3
-	m_StandardWarp $0 $f5 $a2 $5 $2
 	m_StandardWarp $0 $f6 $a5 $5 $2
 	m_PointerWarp     $f7 warpSource7ccb
-	m_StandardWarp $0 $f8 $a6 $5 $2
+	m_StandardWarp $0 $f8 $61 $4 $2
 	m_StandardWarp $0 $f9 $a9 $5 $2
 	m_PointerWarp     $fa warpSource7cd3
 	m_StandardWarp $0 $fb $aa $5 $2
-	m_StandardWarp $0 $f0 $ad $5 $2
-	m_PointerWarp     $f1 warpSource7cbb
-	m_StandardWarp $0 $f2 $ae $5 $2
+	m_StandardWarp $01 $f1 $87 $5 $3
+	m_StandardWarp $04 $f1 $26 $1 $3
 	m_StandardWarp $0 $b6 $7b $0 $4
+	m_PointerWarp  $7a group5Room7aWarpSources
+	m_PointerWarp  $f2 group5Roomf2WarpSources
+	m_StandardWarp $0 $f5 $07 $4 $4
+	m_StandardWarp $04 $07 $36 $1 TRANSITION_SRC_FADEOUT
+	m_PointerWarp  $c0 group5Roomc0WarpSources
+	m_StandardWarp $0 $06 $39 $1 TRANSITION_SRC_FADEOUT
+	m_PointerWarp  $5b group5Room5bWarpSources
+	m_PointerWarp  $05 group5Room05WarpSources
+	m_StandardWarp $04 $b2 $04 $0 TRANSITION_SRC_LEAVESCREEN
+	m_PointerWarp  $b2 group5Roomb2WarpSources
+	m_WarpListEndNoDefault
+group5Roomb2WarpSources:
+	m_PositionWarp $07 $0e $5 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Room8cWarpSources:
+	m_PositionWarp $65 $04 $1 TRANSITION_SRC_FADEOUT
+	m_PositionWarp $2b $09 $7 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Room05WarpSources:
+	m_PositionWarp $07 $0a $5 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Room5bWarpSources:
+	m_PositionWarp $07 $0b $5 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Roomc0WarpSources:
+	m_PositionWarp $92 $18 $1 TRANSITION_SRC_FADEOUT
+	m_PositionWarp $1c $35 $1 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Roomb3WarpSources:
+	m_PositionWarp $03 $0d $5 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Roomc7WarpSources:
+	m_PositionWarp $57 $09 $5 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Roomf2WarpSources:
+	m_PositionWarp $38 $96 $5 $2
+	m_PositionWarp $95 $2c $1 $2
+	m_WarpListEndNoDefault
+group5Room87WarpSources:
+	m_PositionWarp $8d $9f $5 $2
+	m_PositionWarp $81 $01 $7 TRANSITION_SRC_FADEOUT
+	m_WarpListEndNoDefault
+group5Room7aWarpSources:
+	m_PositionWarp $1c $05 $7 $2
+	m_PositionWarp $91 $08 $7 $2
 	m_WarpListEndNoDefault
 
 warpSource7c9b:
@@ -723,10 +710,6 @@ warpSource7cb3:
 	m_PositionWarp $9d $7c $5 $2
 	m_WarpListEndWithDefault
 
-warpSource7cbb:
-	m_PositionWarp $27 $ac $5 $2
-	m_PositionWarp $87 $af $5 $2
-	m_WarpListEndWithDefault
 
 warpSource7cc3:
 	m_PositionWarp $27 $a0 $5 $2
@@ -743,49 +726,9 @@ warpSource7cd3:
 	m_PositionWarp $87 $ab $5 $2
 	m_WarpListEndWithDefault
 
-warpSource7cdb:
-	m_PositionWarp $11 $1c $5 $2
-	m_PositionWarp $16 $1d $5 $2
-	m_PositionWarp $1b $1e $5 $2
-	m_PositionWarp $41 $1f $5 $2
-	m_PositionWarp $44 $20 $5 $2
-	m_PositionWarp $46 $21 $5 $2
-	m_PositionWarp $48 $22 $5 $2
-	m_PositionWarp $4c $23 $5 $2
-	m_PositionWarp $66 $24 $5 $2
-	m_PositionWarp $69 $25 $5 $2
-	m_PositionWarp $73 $26 $5 $2
-	m_PositionWarp $7b $27 $5 $2
-	m_PositionWarp $9d $28 $5 $2
-	m_PositionWarp $91 $29 $5 $2
-	m_WarpListEndWithDefault
 
-warpSource7d13:
-	m_PositionWarp $11 $08 $5 $2
-	m_PositionWarp $16 $09 $5 $2
-	m_PositionWarp $1b $0a $5 $2
-	m_PositionWarp $41 $0b $5 $2
-	m_PositionWarp $44 $0c $5 $2
-	m_PositionWarp $46 $0d $5 $2
-	m_PositionWarp $48 $0e $5 $2
-	m_PositionWarp $4c $0f $5 $2
-	m_PositionWarp $66 $10 $5 $2
-	m_PositionWarp $69 $11 $5 $2
-	m_PositionWarp $73 $12 $5 $2
-	m_PositionWarp $7b $13 $5 $2
-	m_PositionWarp $9d $14 $5 $2
-	m_PositionWarp $91 $15 $5 $2
-	m_WarpListEndWithDefault
 
-warpSource7d4b:
-	m_PositionWarp $82 $2b $5 $2
-	m_PositionWarp $8c $2c $5 $2
-	m_WarpListEndWithDefault
 
-warpSource7d53:
-	m_PositionWarp $82 $19 $5 $2
-	m_PositionWarp $8c $1a $5 $2
-	m_WarpListEndWithDefault
 
 warpSource7d5b:
 	m_PositionWarp $35 $43 $5 $2
@@ -836,6 +779,7 @@ group6WarpSources:
 	m_StandardWarp $1 $a8 $25 $4 $3
 	m_StandardWarp $2 $a9 $28 $4 $3
 	m_StandardWarp $0 $b6 $7b $0 $4
+	m_StandardWarp $01 $43 $0f $4 TRANSITION_SRC_LEAVESCREEN
 	m_WarpListEndNoDefault
 
 group7WarpSources:
@@ -846,10 +790,15 @@ group7WarpSources:
 	m_StandardWarp $1 $e0 $49 $0 $3
 	m_StandardWarp $2 $e1 $4a $0 $3
 	m_StandardWarp $1 $e2 $1e $1 $3
-	m_StandardWarp $1 $e3 $1f $1 $3
-	m_StandardWarp $1 $e4 $68 $0 $3
+	m_StandardWarp $02 $e3 $1f $1 $3
+	m_StandardWarp $1 $e4 $0d $4 $3
 	m_StandardWarp $1 $e6 $51 $4 $3
-	m_StandardWarp $2 $e7 $53 $4 $3
-	m_StandardWarp $1 $e8 $40 $3 $3
+	m_StandardWarp $2 $e7 $12 $5 $3
+	m_StandardWarp $1 $e8 $06 $0 $3
 	m_StandardWarp $0 $b6 $7b $0 $4
+	m_StandardWarp $01 $61 $2f $5 $3
+	m_StandardWarp $02 $61 $3f $5 $3
+	m_StandardWarp $02 $7e $0c $5 TRANSITION_SRC_LEAVESCREEN
+	m_StandardWarp $01 $7f $01 $5 TRANSITION_SRC_LEAVESCREEN
+	m_StandardWarp $01 $e9 $07 $0 TRANSITION_SRC_LEAVESCREEN
 	m_WarpListEndNoDefault

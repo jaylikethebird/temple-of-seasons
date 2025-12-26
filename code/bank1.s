@@ -377,7 +377,7 @@ screenTransitionState2:
 	rrca
 	jr c,@fail
 
-.ifdef ROM_AGES
+.ifdef ROM_SEASONS
 	ld a,TREASURE_MERMAID_SUIT
 	call checkTreasureObtained
 	ret c

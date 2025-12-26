@@ -85,34 +85,34 @@ interactionCode81:
 	; Byte 2: number of other currency required
 	; Byte 3: ore chunk cost
 	.db $01, $00,             $00, $00
-	.db $04, <wNumBombs,      $10, RUPEEVAL_050
+	.db $04, $00,             $00, $00
 	.db $08, <wNumScentSeeds, $20, RUPEEVAL_040
 	.db $00, <wNumScentSeeds, $20, RUPEEVAL_100
-	.db $02, <wNumEmberSeeds, $10, RUPEEVAL_020
+	.db $02, $00,             $00, $00
 	.db $10, $00,             $00, RUPEEVAL_030
 	.db $20, $00,             $00, RUPEEVAL_040
 	.db $40, $00,             $00, RUPEEVAL_050
 	.db $80, $00,             $00, RUPEEVAL_070
 	.db $00, $00,             $00, RUPEEVAL_005
-	.db $00, <wNumEmberSeeds, $05, $00
+	.db $00, $00,             $00, $00
 	.db $00, $00,             $00, RUPEEVAL_025
-	.db $00, $00,             $00, RUPEEVAL_010
+	.db $00, $00,             $00, RUPEEVAL_000
 	.db $00, $00,             $00, RUPEEVAL_005
 	.db $00, <wNumGaleSeeds,  $20, $00
 @table_77da:
+	.db TREASURE_SWITCH_HOOK,   $01
 	.db TREASURE_RIBBON,        $00
-	.db TREASURE_BOMBS,         $10
 	.db TREASURE_GASHA_SEED,    $01
 	.db TREASURE_GASHA_SEED,    $01
-	.db TREASURE_HEART_PIECE,   $01
-	.db TREASURE_RING,          $03
-	.db TREASURE_RING,          $03
-	.db TREASURE_RING,          $03
-	.db TREASURE_RING,          $02
+	.db TREASURE_SWITCH_HOOK,   $01
+	.db TREASURE_RING,          $13
+	.db SWIMMERS_RING,          $03
+	.db STEADFAST_RING,         $03
+	.db GOLD_JOY_RING,          $02
 	.db TREASURE_EMBER_SEEDS,   $04
 	.db TREASURE_SHIELD,        $01
 	.db TREASURE_PEGASUS_SEEDS, $10
-	.db TREASURE_HEART_REFILL,  $0c
+	.db TREASURE_POTION,        $0c
 	.db TREASURE_MEMBERS_CARD,  $10
 	.db TREASURE_ORE_CHUNKS,    $04
 @state1:
@@ -228,7 +228,7 @@ interactionCode81:
 	.db <TX_0000 ; this table not used for bomb upgrade
 	.db <TX_004b ; Gasha seed
 	.db <TX_004b ; Gasha seed
-	.db <TX_0017 ; Piece of heart
+	.db <TX_00_GET_SWITCHHOOK ; Piece of heart
 	.db <TX_0054 ; Ring
 	.db <TX_0054 ; Ring
 	.db <TX_0054 ; Ring

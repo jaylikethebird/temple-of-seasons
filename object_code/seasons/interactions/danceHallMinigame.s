@@ -258,7 +258,7 @@ interactionCode6a:
 	ld hl,@@@warpDestVariables
 	jp setWarpDestVariables
 @@@warpDestVariables:
-	m_HardcodedWarpA ROOM_SEASONS_124 $00 $14 $03
+	m_HardcodedWarpA ROOM_SEASONS_114 $00 $47 $03
 @@state5:
 	ld e,Interaction.substate
 	ld a,(de)

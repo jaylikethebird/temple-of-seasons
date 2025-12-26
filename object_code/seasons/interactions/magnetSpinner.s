@@ -27,7 +27,7 @@ interactionCode7b:
 	jp objectSetVisible82
 @state1:
 	call objectGetTileAtPosition
-	ld (hl),$3f
+	ld (hl),$f9
 	call func_75e7
 	call nc,interactionAnimate
 	call objectPreventLinkFromPassing
@@ -62,7 +62,7 @@ interactionCode7b:
 	srl a
 	ret nz
 	ld a,($ccb4)
-	cp $3f
+	cp $f9
 	ret nz
 	ld a,($d004)
 	cp $01

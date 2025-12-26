@@ -150,14 +150,14 @@ interactionCode7e:
 	.db $82 $aa
 .else
 	.db $01 $01
-	.db $0b $15
+	.db $2f $1c
 	.db $21 $39
 	.db $48 $4b
-	.db $6a $81
-	.db $a2 $a7
-	.db $c8 $ba
-	.db $42 $5b
-	.db $72 $87
+	.db $a2 $81
+	.db $6a $a7
+	.db $af $ba
+	.db $0a $07
+	.db $6c $87
 .endif
 
 

@@ -360,7 +360,7 @@ spawnRodOfSeasonsSparkles:
 	ret
 
 @spawnCoordinates:
-	.db $78 $18
-	.db $08 $18
-	.db $08 $88
-	.db $78 $88
+	.db $78 $48
+	.db $08 $48
+	.db $08 $a8
+	.db $78 $a8

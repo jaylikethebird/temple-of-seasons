@@ -70,3 +70,7 @@ interactionCode78:
 	.db $5a $5b ; $15
 	.db $5b $5a ; $16
 	.db $5c $59 ; $17
+	.db $5e $5d ; $18
+	.db $0e $0f ; $19
+	.db $0f $0e ; $1a
+

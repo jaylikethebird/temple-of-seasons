@@ -468,7 +468,7 @@ essence_stopEnergySwirl:
 ;;
 vasu_giveRingBox:
 	call getFreeInteractionSlot
-	ldbc TREASURE_RING_BOX, $00
+	ldbc TREASURE_RING_BOX, $04
 	ld (hl),INTERAC_TREASURE
 	inc l
 	ld (hl),b
@@ -536,7 +536,7 @@ blueSnake_linkOrFortune:
 ; Checks for 1000 enemies ring, 1000 rupee ring, victory ring. Writes a value to var3b
 ; indicating the action to be taken, and a ring index to var3a if applicable.
 vasu_checkEarnedSpecialRing:
-	ld a,GLOBALFLAG_1000_ENEMIES_KILLED
+	ld a,GLOBALFLAG_BEAT_GANON
 	call @checkFlagSet
 	jr nz,@setRingAndAction
 
@@ -557,7 +557,7 @@ vasu_checkEarnedSpecialRing:
 @setRingAndAction:
 	ld e,Interaction.var3a
 	ld (de),a
-	sub SLAYERS_RING ; WEALTH_RING should be right after
+	sub SUBROSIAN_RING ; WEALTH_RING should be right after
 	jr @setAction
 
 ; @param[otu]	a	Ring to give (if earned)
@@ -585,7 +585,7 @@ vasu_checkEarnedSpecialRing:
 
 ;;
 vasu_giveFriendshipRing:
-	ld a,FRIENDSHIP_RING
+	ld a, HEART_RING_L2	
 	jr ++
 
 vasu_giveHundredthRing:

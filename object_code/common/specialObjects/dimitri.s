@@ -206,7 +206,7 @@ dimitriState2Substate1:
 	call companionCalculateAdjacentWallsBitset
 	call specialObjectCheckMovingTowardWall
 	ret z
-	ld (wcc67),a
+;	ld (wcc67),a
 	ret
 
 ;;

@@ -30,7 +30,7 @@ itemData:
 	.db $00 $00 $00 ; $15: ITEM_SHOVEL
 	.db $00 $00 $00 ; $16: ITEM_BRACELET
 	.db $00 $00 $00 ; $17: ITEM_FEATHER
-	.db $00 $18 $0b ; $18: ITEM_18
+	.db $00 $18 $00 ; $18: ITEM_18
 	.db $00 $00 $00 ; $19: ITEM_SEED_SATCHEL
 	.db $00 $16 $0b ; $1a: ITEM_DUST
 	.db $00 $00 $00 ; $1b: ITEM_1b

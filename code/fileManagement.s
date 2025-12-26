@@ -377,18 +377,19 @@ initialFileVariables:
 	.db <wPirateShipAngle,			$02
 .else ;ROM_SEASONS
 	; Initial spawn location
-	.db <wDeathRespawnBuffer.group,		$00
-	.db <wDeathRespawnBuffer.room,		$a7
-	.db <wDeathRespawnBuffer.y,		$38
-	.db <wDeathRespawnBuffer.x,		$48
+	.db <wDeathRespawnBuffer.group,		$01
+	.db <wDeathRespawnBuffer.room,		$3A
+	.db <wDeathRespawnBuffer.y,		$58
+	.db <wDeathRespawnBuffer.x,		$58
 	.db <wDeathRespawnBuffer.facingDir,	$02
+	.db <wSatchelSelectedSeeds        $04
 .endif
 	.db $00
 
 ; Standard game (not linked or hero)
 initialFileVariables_standardGame:
-	.db <wLinkHealth,			$0c ; 3 hearts
-	.db <wLinkMaxHealth,			$0c
+	.db <wLinkHealth,			$10 ; 2 hearts
+	.db <wLinkMaxHealth,			$10
 	; Continue reading the following data
 
 ; Hero game (not linked+hero game)

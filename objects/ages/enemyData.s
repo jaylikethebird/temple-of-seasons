@@ -1463,7 +1463,7 @@ group4Map81EnemyObjectData:
 
 group4Map82EnemyObjectData:
 	obj_SpecificEnemyA $00 $34 $01 $28 $68
-	obj_SpecificEnemyA $00 $49 $00 $68 $78
+	obj_SpecificEnemyA     $49 $00 $68 $78
 	obj_EndPointer
 
 group4Map83EnemyObjectData:
@@ -1600,12 +1600,9 @@ group4Map9fEnemyObjectData:
 	obj_EndPointer
 
 group4Mapa0EnemyObjectData:
-	obj_SpecificEnemyA $00 $4b $00 $58 $78
-	obj_RandomEnemy $20 $24 $00
 	obj_EndPointer
 
 group4Mapa1EnemyObjectData:
-	obj_RandomEnemy $64 $32 $00
 	obj_ItemDrop $00 $01 $1c
 	obj_ItemDrop     $01 $2d
 	obj_ItemDrop     $01 $1d

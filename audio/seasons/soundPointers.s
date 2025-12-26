@@ -8,7 +8,7 @@ soundPointers:
 	/* 0x04 */ m_soundPointer musTempleRemains
 	/* 0x05 */ m_soundPointer musTarmRuins
 	/* 0x06 */ m_soundPointer musEssence
-	/* 0x07 */ m_soundPointer musUnused1
+	/* 0x07 */ m_soundPointer musSkullDungeon
 	/* 0x08 */ m_soundPointer musCarnival
 	/* 0x09 */ m_soundPointer musGameover
 	/* 0x0a */ m_soundPointer musHoronVillage

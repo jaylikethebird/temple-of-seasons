@@ -18,8 +18,6 @@
 ;
 ; @subid_00{Fairy}
 ; @subid_01{Heart}
-; @subid_02{1 Rupee}
-; @subid_03{5 Rupees}
 ; @subid_04{Bombs}
 ; @subid_05{Ember}
 ; @subid_06{Scent seeds}
@@ -132,8 +130,6 @@
 ;
 ; @subid_00{Fairy}
 ; @subid_01{Heart}
-; @subid_02{1 Rupee}
-; @subid_03{5 Rupees}
 ; @subid_04{Bombs}
 ; @subid_05{Ember}
 ; @subid_06{Scent seeds}

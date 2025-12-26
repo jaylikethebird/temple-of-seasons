@@ -238,7 +238,7 @@ bank3bChannelFallback:
 .include "audio/seasons/mus/sunkenCity.s"
 .include "audio/common/mus/essenceRoom.s"
 .include "audio/seasons/mus/templeRemains.s"
-.include "audio/seasons/mus/unused1.s"
+.include "audio/ages/mus/skullDungeon.s"
 .include "audio/seasons/mus/tarmRuins.s"
 .include "audio/seasons/mus/carnival.s"
 .include "audio/common/mus/ganon.s"

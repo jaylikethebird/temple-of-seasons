@@ -33,7 +33,6 @@ objectData4037:
 
 ; Replenishable bombs
 objectData_respawningBushBombs:
-	obj_Interaction $c7 $04 $0f $14
 	obj_EndPointer
 
 ; Replenishable ember seeds
@@ -43,13 +42,12 @@ objectData_respawningBushEmberSeeds:
 
 ; Replenishable mystery seeds
 objectData_respawningBushMysterySeeds:
-	obj_Interaction $c7 $04 $0f $19
+	obj_Interaction $c7 $04 $07 $09
 	obj_EndPointer
 
 
 ; Damaging cacti
 objectData_makeCactiDamaging:
-	obj_Interaction $c7 $bc $2f $10
 	obj_EndPointer
 
 ; Unused
@@ -59,5 +57,4 @@ objectData4054:
 
 ; Lightable torches
 objectData_makeAllTorchesLightable:
-	obj_Interaction $c7 $08 $06 $10
 	obj_EndPointer

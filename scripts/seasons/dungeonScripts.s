@@ -7,6 +7,11 @@ dungeonScript_minibossDeath:
 	wait 20
 	spawninteraction INTERAC_MINIBOSS_PORTAL, $00, $00, $00
 
+dungeonScript_minibossDeath2:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+
 enableLinkAndMenu:
 	writememory wDisableLinkCollisionsAndMenu, $00
 
@@ -43,121 +48,234 @@ spawnHeartContainerCenterOfRoom:
 snakesRemainsScript_timerForChestDisappearing:
 	stopifitemflagset
 	wait 240
-	wait 240
-	wait 240
-	wait 240
-	wait 240
-	wait 240
-	wait 240
 	stopifitemflagset
 	playsound SND_POOF
 	createpuff
 	settilehere TILEINDEX_STANDARD_FLOOR
 	scriptend
 
-
-snakesRemainsScript_bossDeath:
-	jumpifroomflagset $80, ++
-	checknoenemies
-	orroomflag $80
-++
-	stopifitemflagset
-	setcoords $88, $78
-
 spawnHeartContainerHere:
 	spawnitem TREASURE_HEART_CONTAINER, $00
 	writememory wDisableLinkCollisionsAndMenu, $00
 	scriptend
 
-
-poisonMothsLairScript_hallwayTrapRoom:
-	asm15 scriptHelp.D3spawnPitSpreader
-	checkmemoryeq wActiveTriggers, $01
-	asm15 scriptHelp.D3hallToMiniboss_buttonStepped
-	scriptend
-
-
-poisonMothsLairScript_checkStatuePuzzle:
-	asm15 scriptHelp.D3StatuePuzzleCheck
-	wait 1
-	scriptjump poisonMothsLairScript_checkStatuePuzzle
-
-
-poisonMothsLairScript_minibossDeath:
-	stopifroomflag80set
-	checknoenemies
-	orroomflag $80
-	wait 20
-	createpuff
-	settilehere TILEINDEX_INDOOR_UPSTAIRCASE
-	spawninteraction INTERAC_MINIBOSS_PORTAL, $00, $00, $00
-	scriptjump enableLinkAndMenu
-
-
-poisonMothsLairScript_bossDeath:
-	jumpifroomflagset $80, poisonMothsLair_coordsForHeartContainer
-	checknoenemies
-	wait 60
-	createpuff
-	settilehere $45
-
-poisonMothsLair_coordsForHeartContainer:
-	stopifitemflagset
-	setcoords $20, $78
-	scriptjump spawnHeartContainerHere
-
-
-poisonMothsLairScript_openEssenceDoorIfBossBeat:
-	asm15 scriptHelp.D3openEssenceDoorIfBossBeat_body
-	scriptend
-
-
 dancingDragonScript_spawnStairsToB1:
 	stopifroomflag80set
 	checknoenemies
 	orroomflag $80
-	spawninteraction INTERAC_PUFF, $00, $38, $98
+	spawninteraction INTERAC_PUFF, $00, $58, $98
 	wait 8
-	settilehere TILEINDEX_SOUTH_STAIRS
+	settilehere TILEINDEX_EAST_STAIRS
 	playsound SND_SOLVEPUZZLE
 	scriptend
 
+AutumnSwitch:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $18, $38
+	wait 8
+	settilehere $5e
+	playsound SND_SOLVEPUZZLE
+	scriptend
 
-dancingDragonScript_torchesHallway:
+AutumnHole:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_PUFF, $00, $78, $78
+	wait 8
+	settilehere $4b
+	scriptend
+
+AutumnGap:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $28, $78
+	wait 8
+	settilehere $a4
+	scriptend
+
+AutumnMine1:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $28, $38
+	wait 8
+	settilehere $5e
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+AutumnMine2:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $28, $b8
+	wait 8
+	settilehere $5e
+	scriptend
+
+Autumn431:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $48, $d8
+	wait 8
+	settilehere $a0
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+Autumn40E:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_PUFF, $00, $48, $48
+	wait 8
+	settilehere $51
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+Autumn41f:
+	stopifroomflag80set
+	checkmemoryeq wActiveTriggers, $01
+	orroomflag $80
+	spawninteraction INTERAC_PUFF, $00, $28, $68
+	wait 8
+	settilehere $52
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+Autumn423:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $38, $b8
+	wait 8
+	settilehere $a0
+	scriptend
+
+Autumn431a:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $98, $28
+	wait 8
+	settilehere $6a
+	scriptend
+
+Autumn431b:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $98, $58
+	wait 8
+	settilehere $6a
+	scriptend
+
+Autumn425a:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $58, $78
+	wait 8
+	settilehere $a0
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+Autumn425b:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $58, $c8
+	wait 8
+	settilehere $a0
+	scriptend
+
+Autumn425c:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $78, $58
+	wait 8
+	settilehere $a0
+	scriptend
+
+Autumn426:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $08, $b8
+	wait 8
+	settilehere $52
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+AutumnCarts:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $98, $28
+	wait 8
+	settilehere $5d
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+Autumn40ba:
+	stopifroomflag40set
+@loop:
+    jumpifmemoryset wActiveTriggers, $01, @spawnExplosion
+    wait 1
+    scriptjump @loop
+@spawnExplosion:
+    orroomflag $40
+    spawninteraction INTERAC_EXPLOSION, $00, $78, $78
+    wait 8
+    settilehere $a3
+    playsound SND_SOLVEPUZZLE
+    scriptend
+
+Autumn40bb:
+	stopifroomflag80set
+@loop:
+    jumpifmemoryset wActiveTriggers, $02, @spawnExplosion
+    wait 1
+    scriptjump @loop
+@spawnExplosion:
+    orroomflag $80
+    spawninteraction INTERAC_EXPLOSION, $00, $58, $78
+    wait 8
+    settilehere $a4
+    playsound SND_SOLVEPUZZLE
+    scriptend
+
+Autumn411:
+	stopifroomflag80set
+	checkmemoryeq wActiveTriggers, $01
+	orroomflag $80
+	spawninteraction INTERAC_PUFF, $00, $68, $a8
+	wait 8
+	settilehere $53
+	playsound SND_SOLVEPUZZLE
+	scriptend
+
+Autumn41a2:
+	stopifroomflag80set
+	checknoenemies
+	orroomflag $80
+	spawninteraction INTERAC_PUFF, $00, $88, $c8
+	wait 8
+	settilehere $a2
+	scriptend
+
+dancingDragonScript_pushingPotsRoom:
 	jumpifroomflagset $80, @spawnChest
-	checkmemoryeq wNumTorchesLit, $03
+	checkmemoryeq wActiveTriggers, $ff
 	orroomflag $80
 	wait 8
 @spawnChest:
 	stopifitemflagset
 	scriptjump spawnChestAfterPuff
-
-
-dancingDragonScript_spawnBossKey:
-	stopifitemflagset
-	spawnitem TREASURE_BOSS_KEY, $02
-	scriptend
-
-
-dancingDragonScript_pushingPotsRoom:
-	stopifitemflagset
-	checkmemoryeq wActiveTriggers, $ff
-	spawnitem TREASURE_SMALL_KEY, $01
-	scriptend
-
-
-dancingDragonScript_bridgeInB2:
-	stopifroomflag80set
-	checkmemoryeq wNumTorchesLit, $02
-	asm15 scriptHelp.D4spawnBridgeB2
-	scriptend
-
-
-unicornsCaveScript_spawnBossKey:
-	stopifitemflagset
-	spawnitem TREASURE_BOSS_KEY, $00
-	scriptend
-
 
 unicornsCaveScript_dropMagnetBallAfterDarknutKill:
 	stopifroomflag80set
@@ -166,147 +284,17 @@ unicornsCaveScript_dropMagnetBallAfterDarknutKill:
 	orroomflag $80
 	scriptend
 
-
 dungeonScript_spawnKeyOnMagnetBallToButton:
 	stopifitemflagset
 	checkmemoryeq wActiveTriggers, $01
 	spawnitem TREASURE_SMALL_KEY, $01
 	scriptend
 
-
-ancientRuinsScript_spawnStaircaseUp1FTopLeftRoom:
-	stopifroomflag80set
-	checkflagset $00, wToggleBlocksState
-	setangle <ROOM_SEASONS_5bc
-
-createWallUpStaircaseAndSetOtherRoomFlag:
-	; angle is the low index of the other room
-	asm15 scriptHelp.D6setFlagBit7InRoomWithLowIndexInAngle
-	playsound SND_SOLVEPUZZLE
-	orroomflag $80
-	createpuff
-	wait 8
-	settilehere TILEINDEX_INDOOR_WALL_UPSTAIRCASE
-	scriptend
-
-
-ancientRuinsScript_spawnStaircaseUp1FTopMiddleRoom:
-	stopifroomflag80set
-	checkmemoryeq wActiveTriggers, $01
-	setangle <ROOM_SEASONS_5be
-	scriptjump createWallUpStaircaseAndSetOtherRoomFlag
-
-
-; ???
-ancientRuinsScript_4c50:
-	setangle $02
-
-loopCheckToggleBlocks:
-	asm15 scriptHelp.toggleBlocksInAngleBitsHit
-	wait 8
-	scriptjump loopCheckToggleBlocks
-
-
-ancientRuinsScript_5TorchesMovingPlatformsRoom:
-	stopifroomflag80set
-	checkmemoryeq wNumTorchesLit, $05
-	setcounter1 45
-	setangle <ROOM_SEASONS_5c4
-	scriptjump createWallUpStaircaseAndSetOtherRoomFlag
-
-
-ancientRuinsScript_roomWithJustRopesSpawningButton:
-	checkmemoryeq wActiveTriggers, $01
-	asm15 scriptHelp.D6RandomButtonSpawnRopes
-	scriptend
-
-
-ancientRuinsScript_UShapePitToMagicBoomerangOrb:
-	setangle $04
-	scriptjump loopCheckToggleBlocks
-
-
-ancientRuinsScript_randomButtonRoom:
-	asm15 scriptHelp.D6getRandomButtonResult
-	jumptable_memoryaddress $cfc1
-	.dw ancientRuinsScript_randomButtonRoom
-	.dw @success
-	.dw @failed
-@success:
-	playsound SND_SOLVEPUZZLE
-	createpuff
-	wait 30
-	settilehere TILEINDEX_INDOOR_UPSTAIRCASE
-	asm15 scriptHelp.D6setFlagBit7InFirst4FRoom
-	scriptend
-@failed:
-	wait 60
-	playsound SND_ERROR
-	wait 60
-	asm15 scriptHelp.D6RandomButtonSpawnRopes
-	wait 60
-	checknoenemies
-	scriptjump ancientRuinsScript_randomButtonRoom
-
-
-ancientRuinsScript_4F3OrbsRoom:
-	setangle $38
-	scriptjump loopCheckToggleBlocks
-
-
-ancientRuinsScript_spawnStairsLeadingToBoss:
-	stopifroomflag80set
-	checkflagset $06, wToggleBlocksState
-	asm15 scriptHelp.D6setFlagBit7InLast4FRoom
-	orroomflag $80
-	playsound SND_SOLVEPUZZLE
-	createpuff
-	wait 30
-	settilehere TILEINDEX_INDOOR_DOWNSTAIRCASE
-	scriptend
-
-
-ancientRuinsScript_spawnHeartContainerAndStairsUp:
-	jumpifroomflagset $80, spawnHeartContainerCenterOfRoom
-	checknoenemies
-	orroomflag $80
-	setcoords $08, $78
-	createpuff
-	wait 30
-	settilehere TILEINDEX_INDOOR_WALL_UPSTAIRCASE
-	scriptjump spawnHeartContainerCenterOfRoom
-
-
-ancientRuinsScript_1FTopRightTrapButtonRoom:
-	checkmemoryeq wActiveTriggers, $01
-	asm15 scriptHelp.D6spawnFloorDestroyerAndEscapeBridge
-	stopifroomflag80set
-	orroomflag $80
-	scriptend
-
-
-ancientRuinsScript_crystalTrapRoom:
-	stopifitemflagset
-	spawnitem TREASURE_RUPEES, $0a
-@waitUntilRupeeGotten:
-	jumpifroomflagset $20, @rupeeGotten
-	wait 8
-	scriptjump @waitUntilRupeeGotten
-@rupeeGotten:
-	loadscript scripts2.startCrystalTrapRoomSequence
-
-
-ancientRuinsScript_spawnChestAfterCrystalTrapRoom:
-	asm15 scriptHelp.D6spawnChestAfterCrystalTrapRoom_body
-	scriptend
-
-
 explorersCryptScript_dropKeyDownAFloor:
 	stopifroomflag40set
 	checkmemoryeq wActiveTriggers, $01
 	asm15 scriptHelp.D7dropKeyDownAFloor
 	scriptend
-
 
 explorersCryptScript_keyDroppedFromAbove:
 	stopifitemflagset
@@ -316,10 +304,18 @@ explorersCryptScript_keyDroppedFromAbove:
 	spawnitem TREASURE_SMALL_KEY, $01
 	scriptend
 
-
-explorersCryptScript_4OrbTrampoline:
-	setangle $01
-
+explorersCryptScript_multibutton:
+	stopifroomflag80set
+	checkmemoryeq wActiveTriggers, $ff
+	orroomflag $80
+	wait 8
+	stopifitemflagset
+	spawninteraction INTERAC_EXPLOSION, $00, $88, $d8
+	wait 8
+	settilehere $8c
+	playsound SND_SOLVEPUZZLE
+	scriptend
+	
 explorersCryptScript_roomLeftOfRandomArmosRoom:
 	jumpifroomflagset $40, D7createTrampoline
 	checkmemoryeq wActiveTriggers, $01
@@ -341,32 +337,43 @@ D7createTrampoline:
 	asm15 scriptHelp.createD7Trampoline
 	scriptend
 
-
-; ???
-explorersCryptScript_4d05:
-	stopifitemflagset
-	jumpifroomflagset $40, spawnChestAfterPuff
+D7tileburst:
+	stopifroomflag80set
 	checkmemoryeq wActiveTriggers, $01
-	orroomflag $40
-	scriptjump spawnChestAfterPuff
-
-
-explorersCryptScript_randomlyPlaceNonEnemyArmos:
-	asm15 scriptHelp.D7randomlyPlaceNonEnemyArmos_body
+	orroomflag $80
+	spawninteraction INTERAC_EXPLOSION, $00, $58, $A8
+	wait 8
+	settilehere $fd
+	playsound SND_SOLVEPUZZLE
 	scriptend
 
+55Ea:
+	stopifroomflag40set
+@loop:
+    jumpifmemoryset wActiveTriggers, $01, @spawnExplosion
+    wait 1
+    scriptjump @loop
+@spawnExplosion:
+    orroomflag $40
+    spawninteraction INTERAC_PUFF, $00, $58, $78
+    wait 8
+    settilehere $f1
+    playsound SND_SOLVEPUZZLE
+    scriptend
 
-dungeonScript_checkIfMagnetBallOnButton:
-	stopifitemflagset
-	jumptable_memoryaddress wActiveTriggers
-	.dw @unpressed
-	.dw @pressed
-@unpressed:
-	asm15 scriptHelp.D7MagnetBallRoom_removeChest
-	scriptjump dungeonScript_checkIfMagnetBallOnButton
-@pressed:
-	asm15 scriptHelp.D7MagnetBallRoom_addChest
-	scriptjump dungeonScript_checkIfMagnetBallOnButton
+55Eb:
+	stopifroomflag80set
+@loop:
+    jumpifmemoryset wActiveTriggers, $02, @spawnExplosion
+    wait 1
+    scriptjump @loop
+@spawnExplosion:
+    orroomflag $80
+    spawninteraction INTERAC_EXPLOSION, $00, $88, $78
+    wait 8
+    settilehere $52
+    playsound SND_SOLVEPUZZLE
+    scriptend
 
 
 explorersCryptScript_1stPoeSisterRoom:
@@ -411,10 +418,10 @@ explorersCryptScript_darknutBridge:
 	asm15 scriptHelp.D7spawnDarknutBridge
 	scriptend
 
-
 swordAndShieldMazeScript_verticalBridgeUnlockedByOrb:
 	stopifroomflag80set
-	checkmemoryeq wToggleBlocksState, $01
+	checkmemoryeq wActiveTriggers, $01
+	orroomflag $80
 	asm15 scriptHelp.D8VerticalBridgeUnlockedByOrb
 	scriptend
 
@@ -450,15 +457,19 @@ puzzelSolvedSpawnUpStaircase:
 	playsound SND_SOLVEPUZZLE
 	scriptend
 
+heartpieced1:
+	stopifitemflagset
+	spawnitem TREASURE_ROUND_JEWEL, $00
+	scriptend
 
-swordAndShieldMazeScript_spawnFireKeeseAtLavaHoles:
-	stopifroomflag40set
-	asm15 scriptHelp.D8setSpawnAtLavaHole
-@loop:
-	wait 240
-	asm15 scriptHelp.D8SpawnLimitedFireKeese
-	scriptjump @loop
-
+seasonsportal:
+	stopifroomflag80set
+	checkmemoryeq wActiveTriggers, $01
+	orroomflag $80
+    spawninteraction INTERAC_PUFF, $00, $58, $78
+	spawninteraction INTERAC_MINIBOSS_PORTAL, $00, $00, $00
+	playsound SND_SOLVEPUZZLE
+	scriptend
 
 swordAndShieldMazeScript_pushableIceBlocks:
 	stopifroomflag80set
@@ -481,55 +492,4 @@ swordAndShieldMazeScript_horizontalBridgeByMoldorms:
 	stopifroomflag80set
 	checkmemoryeq wActiveTriggers, $01
 	asm15 scriptHelp.D8HorizontalBridgeByMoldorms
-	scriptend
-
-
-swordAndShieldMazeScript_tripleEyesByMiniboss:
-	stopifroomflag80set
-	checkmemoryeq wActiveTriggers, $07
-	scriptjump puzzelSolvedSpawnUpStaircase
-
-
-swordAndShieldMazeScript_tripleEyesNearStart:
-	stopifitemflagset
-	checkmemoryeq wActiveTriggers, $07
-	scriptjump spawnChestAfterPuff
-
-
-onoxsCastleScript_setFlagOnAllEnemiesDefeated:
-	stopifroomflag40set
-	checknoenemies
-	orroomflag $40
-	playsound SND_SOLVEPUZZLE
-	scriptend
-
-
-onoxsCastleScript_resetRoomFlagsOnDungeonStart:
-	asm15 scriptHelp.D9forceRoomClearsOnDungeonEntry
-	scriptend
-
-
-herosCaveScript_spawnChestOnTorchLit:
-	stopifitemflagset
-	checkmemoryeq wNumTorchesLit, $01
-	scriptjump spawnChestAfterPuff
-
-
-herosCaveScript_spawnChestOn2TorchesLit:
-	stopifitemflagset
-	checkmemoryeq wNumTorchesLit, $02
-	scriptjump spawnChestAfterPuff
-
-
-herosCaveScript_check6OrbsHit:
-	setangle $3f
-	scriptjump loopCheckToggleBlocks
-
-
-herosCaveScript_allButtonsPressedAndEnemiesDefeated:
-	stopifitemflagset
-	checkmemoryeq wActiveTriggers, $ff
-	wait 60
-	checknoenemies
-	spawnitem TREASURE_SMALL_KEY, $01
 	scriptend

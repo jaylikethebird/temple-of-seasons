@@ -118,8 +118,6 @@ applyRoomSpecificTileChangesAfterGfxLoad:
 	.db $67 $09
 	.db $72 $0a
 	.db $10 $0b
-	.db $5f $0c
-	.db $9e $0d
 	.db $97 $0e
 	.db $d9 $0f
 	.db $e9 $0f
@@ -300,7 +298,7 @@ roomTileChangesAfterLoad01:
 roomTileChangesAfterLoad03:
 	call getThisRoomFlags
 	and $40
-	ret nz
+	ret
 
 	xor a
 	ld (wRoomLayout+$14),a
@@ -428,7 +426,7 @@ dinsTroupeVramAndCollisions:
 roomTileChangesAfterLoad0e:
 	ld a,GLOBALFLAG_INTRO_DONE
 	call checkGlobalFlag
-	ret nz
+	ret
 
 	ld a,($ff00+R_SVBK)
 	ld c,a

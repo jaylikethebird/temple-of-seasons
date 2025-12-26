@@ -2018,22 +2018,22 @@ wForceLinkPushAnimation: ; $cc66/$cc81
 ; If $01, link always does a pushing animation; if bit 7 is set, he never does
 	db
 
-wcc67: ; $cc67
+; wcc67: ; $cc67
 ; when set, prevents Link from throwing an item.
 ; Used with dimitri?
-	db
+;	db
 
 wLinkClimbingVine: ; $cc68/$cc83
 ; Set to $ff when link climbs certain ladders. Forces him to face upwards.
 	db
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 wLinkRaisedFloorOffset: ; $cc69
 ; This shifts the Y position at which link is drawn.
 ; Used by the raisable platforms in various dungeons.
 ; If nonzero, Link is allowed to walk on raised floors.
 	db
-.endif
+;.endif
 
 wPushingAgainstTileCounter: ; $cc6a/$cc84
 ; Keeps track of how many frames Link has been pushing against a tile, ie. for push

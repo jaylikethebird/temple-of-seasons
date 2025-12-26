@@ -51,11 +51,16 @@ signTextGroup1Data:
 
 signTextGroup2Data:
 signTextGroup4Data:
-	.db $17, $04, <TX_2e02
+	.db $17, $ad, <TX_2e11
+	.db $17, $67, <TX_2e12
+	.db $8c, $47, <TX_2e14
 	.db $00
 
 signTextGroup5Data:
 	.db $82, $12, <TX_2e1c
+	.db $35, $7d, <TX_2e10
+    .db $17, $C7, <TX_2e14
+
 signTextGroup6Data:
 signTextGroup7Data:
 	.db $00

@@ -2742,12 +2742,12 @@ drawAllSpritesUnconditionally:
 	push af
 	call queueDrawEverything
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	ld a,(wLinkRaisedFloorOffset)
 	ld hl,w1Link.yh
 	add (hl)
 	ld (hl),a
-.endif
+;.endif
 
 	ld de,w1Link
 
@@ -2884,7 +2884,7 @@ drawAllSpritesUnconditionally:
 	jr c,-
 ++
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	; Undo link's Y offset for drawing
 	ld a,(wLinkRaisedFloorOffset)
 	cpl
@@ -2892,7 +2892,7 @@ drawAllSpritesUnconditionally:
 	ld hl,w1Link.yh
 	add (hl)
 	ld (hl),a
-.endif
+;.endif
 
 	pop af
 	setrombank
@@ -4826,7 +4826,7 @@ cpOreChunkValue:
 ; @param[out]	a	0 if Link has at least that many rupees, 1 otherwise
 ; @param[out]	zflag	Set if Link has that many rupees
 cpRupeeValue:
-	ld hl,wNumRupees
+	ld hl,wNumOreChunks
 ++
 	call getRupeeValue
 	ldi a,(hl)
@@ -4855,7 +4855,7 @@ removeOreChunkValue:
 ;
 ; @param	a	The type of rupee to lose (not the value)
 removeRupeeValue:
-	ld hl,wNumRupees
+	ld hl,wNumOreChunks
 ++
 	call getRupeeValue
 	jp subDecimalFromHlRef
@@ -4904,10 +4904,7 @@ getRupeeValue:
 ;;
 ; @param	a	Seed type to decrement
 decNumActiveSeeds:
-	and $07
-	ld hl,wNumEmberSeeds
-	rst_addAToHl
-	jr +
+
 
 ;;
 decNumBombchus:

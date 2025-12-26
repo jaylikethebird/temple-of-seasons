@@ -3090,10 +3090,10 @@ overworldSwimmingState1:
 	bit 6,a
 	jr nz,@drownWithLessInvincibility
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	call checkSwimmingOverSeawater
 	jr z,@drown
-.endif
+;.endif
 
 	ld a,TREASURE_FLIPPERS
 	call checkTreasureObtained
@@ -3142,7 +3142,7 @@ forceDrownLink:
 	set 6,(hl)
 	jr overworldSwimmingState1@drownWithLessInvincibility
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 ;;
 ; @param[out]	zflag	Set if swimming over seawater (and you have the mermaid suit)
 checkSwimmingOverSeawater:
@@ -3152,7 +3152,7 @@ checkSwimmingOverSeawater:
 	ld a,(wActiveTileType)
 	sub TILETYPE_SEAWATER
 	ret
-.endif
+;.endif
 
 ;;
 ; State 2: speed is locked for a few frames after entering the water
@@ -3200,7 +3200,8 @@ overworldSwimmingState3:
 	jr z,+
 
 	; Mermaid suit movement
-	call linkUpdateVelocity@mermaidSuit
+	call linkUpdateFlippersSpeed
+	call func_5933
 	jp specialObjectUpdatePosition
 +
 	; Flippers movement
@@ -3471,7 +3472,7 @@ linkUpdateSwimming_sidescroll:
 	jr z,++
 
 	set 7,(hl)
-	ld a,LINK_ANIM_MODE_MERMAID
+	ld a,LINK_ANIM_MODE_SWIM_2D
 	jr ++
 
 
@@ -3522,8 +3523,8 @@ linkUpdateSwimming_sidescroll:
 	jr z,+
 
 	; Mermaid suit movement
-	call linkUpdateVelocity@mermaidSuit
-	jr ++
+	call linkUpdateFlippersSpeed
+	call func_5933
 +
 	; Flippers movement
 	call linkUpdateFlippersSpeed
@@ -4799,7 +4800,7 @@ calculateAdjacentWallsBitset:
 	ld c,a
 	push hl
 
-.ifdef ROM_AGES
+;.ifdef ROM_AGES
 	ld a,(wLinkRaisedFloorOffset)
 	or a
 	jr z,+
@@ -4807,7 +4808,7 @@ calculateAdjacentWallsBitset:
 	call @checkTileCollisionAt_allowRaisedFl
 	jr ++
 +
-.endif
+;.endif
 	call checkTileCollisionAt_allowHoles
 ++
 	pop hl
@@ -4839,7 +4840,7 @@ calculateAdjacentWallsBitset:
 	.db -5,  9
 	.db  5,  0
 
-.ifdef ROM_AGES
+; .ifdef ROM_AGES
 ;;
 ; This may be identical to "checkTileCollisionAt_allowHoles", except that unlike that,
 ; this does not consider raised floors to have collision?
@@ -4898,7 +4899,7 @@ calculateAdjacentWallsBitset:
 +
 	rrca
 	ret
-.endif
+;.endif
 
 ;;
 ; Unused?

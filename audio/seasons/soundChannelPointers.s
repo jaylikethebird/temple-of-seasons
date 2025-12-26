@@ -72,15 +72,15 @@ snddd:
 	.dw sndd6Channel6
 	.db $ff
 
-musUnused1:
+musSkullDungeon:
 	.db $00
-	.dw musUnused1Channel0
+	.dw musSkullDungeonChannel0
 	.db $01
-	.dw musUnused1Channel1
+	.dw musSkullDungeonChannel1
 	.db $04
-	.dw musUnused1Channel4
+	.dw musSkullDungeonChannel4
 	.db $06
-	.dw musUnused1Channel6
+	.dw musSkullDungeonChannel6
 	.db $ff
 
 musCarnival:

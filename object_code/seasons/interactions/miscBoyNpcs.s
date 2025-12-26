@@ -28,7 +28,7 @@ interactionCode3e:
 	jr nz,@continue
 	ld a,GLOBALFLAG_MOBLINS_KEEP_DESTROYED
 	call checkGlobalFlag
-	ld a,<ROOM_SEASONS_06e
+	ld a,<ROOM_SEASONS_05d
 	jr nz,+
 	ld a,<ROOM_SEASONS_05e
 +

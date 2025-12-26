@@ -47,17 +47,7 @@ itemCode24:
 @satchel:
 	; Satchel
 	ldi a,(hl)
-	cp ITEM_GALE_SEED
 	jr nz,++
-
-	; Gale seed
-	ld l,Item.zh
-	ld a,(hl)
-	add $f8
-	ld (hl),a
-	ld l,Item.angle
-	ld (hl),$ff
-	ret
 ++
 
 	call @applySatchelOrSlingshotPositionOffsets
@@ -115,8 +105,7 @@ itemCode24:
 	cp ITEM_MYSTERY_SEED
 	ret nz
 
-	call getRandomNumber_noPreserveVars
-	and $03
+	ld a, $02
 	ld e,Item.var03
 	ld (de),a
 	add $80|ITEMCOLLISION_EMBER_SEED
@@ -292,9 +281,9 @@ seedItemState1:
 @galeLanded:
 	call @breakTileWithGaleSeed
 
-	ld a,$25
+	ld a,$26
 	call @loadGfxVarsWithIndex
-	ld a,$02
+	ld a,$03
 	call itemSetState
 
 	ld l,Item.collisionType

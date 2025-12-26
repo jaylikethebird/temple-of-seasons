@@ -58,76 +58,67 @@ interactionCode20:
 	.dw @dungeonB
 
 @dungeon0:
-	.dw mainScripts.dungeonScript_end
-	.dw mainScripts.dungeonScript_checkActiveTriggersEq01
 
 @dungeon1:
-	.dw mainScripts.dungeonScript_minibossDeath
 	.dw mainScripts.dungeonScript_checkActiveTriggersEq01
+	.dw mainScripts.dungeonScript_minibossDeath
 	.dw mainScripts.dungeonScript_checkActiveTriggersEq01
 	.dw mainScripts.dungeonScript_bossDeath
+	.dw mainScripts.dancingDragonScript_spawnStairsToB1
+	.dw mainScripts.AutumnSwitch
+	.dw mainScripts.AutumnHole
+	.dw mainScripts.AutumnGap
+	.dw mainScripts.AutumnMine1
+	.dw mainScripts.AutumnMine2
+	.dw mainScripts.Autumn431
+	.dw mainScripts.Autumn40E
+	.dw mainScripts.Autumn41f
+	.dw mainScripts.Autumn423
+	.dw mainScripts.Autumn431a
+	.dw mainScripts.Autumn431b
+	.dw mainScripts.Autumn425a
+	.dw mainScripts.Autumn425b
+	.dw mainScripts.Autumn425c
+	.dw mainScripts.Autumn426
+	.dw mainScripts.AutumnCarts
+	.dw mainScripts.Autumn40ba
+	.dw mainScripts.Autumn40bb
+	.dw mainScripts.Autumn411
+	.dw mainScripts.Autumn41a2
 
 @dungeon2:
-	.dw mainScripts.snakesRemainsScript_timerForChestDisappearing
-	.dw mainScripts.dungeonScript_minibossDeath
-	.dw mainScripts.snakesRemainsScript_bossDeath
 
 @dungeon3:
-	.dw mainScripts.poisonMothsLairScript_hallwayTrapRoom
-	.dw mainScripts.poisonMothsLairScript_checkStatuePuzzle
-	.dw mainScripts.poisonMothsLairScript_minibossDeath
-	.dw mainScripts.poisonMothsLairScript_bossDeath
-	.dw mainScripts.poisonMothsLairScript_openEssenceDoorIfBossBeat
 
 @dungeon4:
-	.dw mainScripts.dancingDragonScript_spawnStairsToB1
-	.dw mainScripts.dancingDragonScript_torchesHallway
-	.dw mainScripts.dancingDragonScript_torchesHallway
-	.dw mainScripts.dancingDragonScript_spawnBossKey
 	.dw mainScripts.dungeonScript_bossDeath
 	.dw mainScripts.dungeonScript_minibossDeath
 	.dw mainScripts.dancingDragonScript_pushingPotsRoom
-	.dw mainScripts.dancingDragonScript_bridgeInB2
 
 @dungeon5:
-	.dw mainScripts.unicornsCaveScript_spawnBossKey
 	.dw mainScripts.unicornsCaveScript_dropMagnetBallAfterDarknutKill
 	.dw mainScripts.dungeonScript_minibossDeath
 	.dw mainScripts.dungeonScript_bossDeath
 
 @dungeon6:
-	.dw mainScripts.dungeonScript_spawnKeyOnMagnetBallToButton
-	.dw mainScripts.ancientRuinsScript_spawnStaircaseUp1FTopLeftRoom
-	.dw mainScripts.ancientRuinsScript_spawnStaircaseUp1FTopMiddleRoom
-	.dw mainScripts.ancientRuinsScript_4c50
-	.dw mainScripts.ancientRuinsScript_5TorchesMovingPlatformsRoom
-	.dw mainScripts.ancientRuinsScript_roomWithJustRopesSpawningButton
-	.dw mainScripts.ancientRuinsScript_UShapePitToMagicBoomerangOrb
+	.dw mainScripts.dungeonScript_bossDeath
 	.dw mainScripts.dungeonScript_minibossDeath
-	.dw mainScripts.ancientRuinsScript_randomButtonRoom
-	.dw mainScripts.ancientRuinsScript_4F3OrbsRoom
-	.dw mainScripts.ancientRuinsScript_spawnStairsLeadingToBoss
-	.dw mainScripts.ancientRuinsScript_spawnHeartContainerAndStairsUp
-	.dw mainScripts.ancientRuinsScript_1FTopRightTrapButtonRoom
-	.dw mainScripts.ancientRuinsScript_crystalTrapRoom
-	.dw mainScripts.ancientRuinsScript_spawnChestAfterCrystalTrapRoom
 
 @dungeon7:
-	.dw mainScripts.explorersCryptScript_4OrbTrampoline
-	.dw mainScripts.explorersCryptScript_magunesuTrampoline
-	.dw mainScripts.dungeonScript_minibossDeath
+	.dw mainScripts.explorersCryptScript_multibutton
+	.dw mainScripts.snakesRemainsScript_timerForChestDisappearing
+	.dw mainScripts.dungeonScript_minibossDeath2
 	.dw mainScripts.dungeonScript_bossDeath
-	.dw mainScripts.explorersCryptScript_4d05
-	.dw mainScripts.explorersCryptScript_randomlyPlaceNonEnemyArmos
-	.dw mainScripts.dungeonScript_checkIfMagnetBallOnButton
+	.dw mainScripts.D7tileburst
+	.dw mainScripts.55Ea
+	.dw mainScripts.55Eb
 	.dw mainScripts.explorersCryptScript_1stPoeSisterRoom
 	.dw mainScripts.explorersCryptScript_2ndPoeSisterRoom
 	.dw mainScripts.explorersCryptScript_4FiresRoom_1
 	.dw mainScripts.explorersCryptScript_4FiresRoom_2
 	.dw mainScripts.explorersCryptScript_darknutBridge
-	.dw mainScripts.explorersCryptScript_roomLeftOfRandomArmosRoom
-	.dw mainScripts.explorersCryptScript_dropKeyDownAFloor
-	.dw mainScripts.explorersCryptScript_keyDroppedFromAbove
+	.dw mainScripts.dancingDragonScript_pushingPotsRoom
+	.dw mainScripts.seasonsportal
 
 @dungeon8:
 	.dw mainScripts.swordAndShieldMazeScript_verticalBridgeUnlockedByOrb
@@ -135,24 +126,15 @@ interactionCode20:
 	.dw mainScripts.swordAndShieldMazeScript_armosBlockingStairs
 	.dw mainScripts.dungeonScript_spawnKeyOnMagnetBallToButton
 	.dw mainScripts.swordAndShieldMazeScript_7torchesAfterMiniboss
-	.dw mainScripts.swordAndShieldMazeScript_spawnFireKeeseAtLavaHoles
+	.dw mainScripts.heartpieced1
 	.dw mainScripts.swordAndShieldMazeScript_pushableIceBlocks
 	.dw mainScripts.dungeonScript_minibossDeath
 	.dw mainScripts.dungeonScript_bossDeath
 	.dw mainScripts.swordAndShieldMazeScript_horizontalBridgeByMoldorms
-	.dw mainScripts.swordAndShieldMazeScript_tripleEyesByMiniboss
-	.dw mainScripts.swordAndShieldMazeScript_tripleEyesNearStart
 
 @dungeon9:
-	.dw mainScripts.onoxsCastleScript_setFlagOnAllEnemiesDefeated
-	.dw mainScripts.onoxsCastleScript_resetRoomFlagsOnDungeonStart
+
 
 @dungeonA:
 @dungeonB:
-	.dw mainScripts.dungeonScript_spawnKeyOnMagnetBallToButton
-	.dw mainScripts.dungeonScript_checkActiveTriggersEq01
-	.dw mainScripts.herosCaveScript_spawnChestOnTorchLit
-	.dw mainScripts.dungeonScript_checkIfMagnetBallOnButton
-	.dw mainScripts.herosCaveScript_check6OrbsHit
-	.dw mainScripts.herosCaveScript_allButtonsPressedAndEnemiesDefeated
-	.dw mainScripts.herosCaveScript_spawnChestOn2TorchesLit
+

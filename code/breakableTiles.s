@@ -100,10 +100,18 @@ tryToBreakTile_body:
 .endif
 
 @activeCollisions1Or2:
-	; Check value $10 (a kind of pot). What's the significance?
-	ldh a,(<hFF92)
-	cp TILEINDEX_MOVING_POT
-	jr nz,@useGivenValue
+    ; Check value $10 (a kind of pot). What's the significance?
+    ldh a,(<hFF92)
+    cp TILEINDEX_MOVING_POT
+    jr z,@useOriginalLayout
+
+    ldh a,(<hFF92)
+    cp TILEINDEX_MOVING_POT3
+    jr z,@useOriginalLayout
+
+    ldh a,(<hFF92)
+    cp TILEINDEX_MOVING_POT2
+    jr nz,@useGivenValue
 
 @useOriginalLayout:
 	; Check the original layout of the room, set the tile to its original

@@ -323,15 +323,18 @@ groups:
     text: |-
       You got the
       \col(1)Mirror Shield\col(0)!
+      Hold it high to
+      defend yourself!
 
   - name: TX_0022
     index: 0x22
     text: |-
       You got the
       \col(1)Boomerang\col(0)!
-      Use it to stop
-      enemies in their
-      tracks!
+      Use it to stun
+      foes and flip
+      switches from
+      a safe distance!
 
   - name: TX_0023
     index: 0x23
@@ -343,6 +346,10 @@ groups:
       the button to
       control its
       flight path!
+      Break petrified
+      grass and hunt
+      Armos Knights!
+
 
   - name: TX_0024
     index: 0x24
@@ -426,20 +433,24 @@ groups:
     text: |-
       You got \col(1)Gale
       Seeds\col(0)! Their
-      gust can take
-      you where you
-      want to go.
+      gusts can break
+      cracked stone or
+      fling shelled
+      enemies skyward.
       Open your \col(1)Seed
-      Satchel\col(0) to
-      use them.
+      Satchel\col(0) to use
+      them.
 
   - name: TX_002d
     index: 0x2d
     text: |-
       \pos(2)You got a \col(1)Seed
       Satchel\col(0)! And it
-      has 20 \col(1)Ember
+      has \col(1)Mystery
       Seeds\col(0)!
+      Baffle foes,
+      awaken Owls,
+      and more!
 
   - name: TX_002e
     index: 0x2e
@@ -580,21 +591,23 @@ groups:
     text: |-
       You got
       \col(1)Blue Ore\col(0)!
+      A smelter can
+      use this...
 
   - name: TX_003f
     index: 0x3f
     text: |-
       You got \col(1)Red Ore\col(0)!
+      A smelter can
+      use this...
 
   - name: TX_0040
     index: 0x40
     text: |-
       You found a
-      \col(1)Star-Shaped Ore\col(0)!
-      Maybe you can
-      trade it for
-      something
-      special!
+      \col(1)Ribbon\col(0)!
+      Someone must be
+      looking for it.
 
   - name: TX_0041
     index: 0x41
@@ -641,26 +654,30 @@ groups:
     index: 0x47
     text: |-
       \pos(2)You got the
-      \col(1)Round Jewel\col(0)!
+      \col(1)Round Medal\col(0)!
+      Congratulations!
 
   - name: TX_0048
     index: 0x48
     text: |-
       \pos(2)You got the
-      \col(1)Square Jewel\col(0)!
+      \col(1)Square Medal\col(0)!
+      Congratulations!
 
   - name: TX_0049
     index: 0x49
     text: |-
       \pos(2)You got the
-      \col(1)X-Shaped Jewel\col(0)!
+      \col(1)X-Shaped Medal\col(0)!
+      Good kitty!
 
   - name: TX_004a
     index: 0x4a
     text: |-
       \pos(2)You got the
-      \col(1)Pyramid Jewel\col(0)!
-
+      \col(1)Pyramid Medal\col(0)!
+      Congratulations!
+      
   - name: TX_004b
     index: 0x4b
     text: |-
@@ -690,8 +707,12 @@ groups:
   - name: TX_004f
     index: 0x4f
     text: |-
-      You got \col(1)four
-      Ember Seeds\col(0)!
+      You got \col(1)Ember
+      Seeds\col(0)! Time to
+      play with fire!
+      Open your \col(1)Seed
+      Satchel\col(0) to use
+      them.
 
   - name: TX_0050
     index: 0x50
@@ -720,46 +741,53 @@ groups:
   - name: TX_0054
     index: 0x54
     text: |-
-      You got a \col(1)ring\col(0)!
-      Get it appraised
-      later!
+      You got the 
+      \col(1)Dancer's Ring\col(0)!
+      Cracked floors
+      hold firm when
+      you wear it!
 
   - name: TX_0055
     index: 0x55
     text: |-
-      You got the
-      \col(1)Rusty Bell\col(0)!
-      Will something
-      this rusty do?
+      You got the 
+      \col(1)Snowshoe Ring\col(0)!
+      Icy floors won't
+      slip you up when
+      you wear it!
 
   - name: TX_0056
     index: 0x56
     text: |-
-      You got the
-      \col(1)Pirate's Bell\col(0)!
-      GONG!
+      You got the 
+      \col(1)Swimmer's Ring\col(0)!
+      Swim as fast as
+      a swordfish when
+      you wear it!
 
   - name: TX_0057
     index: 0x57
     text: |-
-      You got a
-      \col(1)L-1 Ring Box\col(0)!
-      It can hold
-      one \col(1)ring\col(0)!
+      You got the 
+      \col(1)Sturdy Ring\col(0)!
+      Conveyer belts
+      won't pull when
+      you wear it!
 
   - name: TX_0058
     index: 0x58
     text: |-
-      You got a
-      \col(1)L-2 Ring Box\col(0)!
-      It can hold
-      three \col(1)rings\col(0)!
+      You got the 
+      \col(1)Armor Ring\col(0)!
+      Cut all damage
+      in half when
+      you wear it!
 
   - name: TX_0059
     index: 0x59
     text: |-
       You got a
-      \col(1)L-3 Ring Box\col(0)!
+      \col(1)Big Ring Box\col(0)!
       It can hold
       five \col(1)rings\col(0)!
 
@@ -817,9 +845,9 @@ groups:
     index: 0x60
     text: |-
       You got a \col(0x84)\item(0x07)
-      \col(1)Fish\col(0) as thanks
-      for the \col(0x84)\item(0x06)\col(0)! It's
-      market fresh!
+      \col(1)Subrosian Fish\col(0)! 
+      It smells...
+      interesting!
 
   - name: TX_0061
     index: 0x61
@@ -951,9 +979,8 @@ groups:
       \col(1)Rod of Seasons\col(0)!
       With the powers
       of the \col(3)Season
-      Spirits\col(0), it can
-      change the
-      seasons!
+      Spirits\col(0), you can
+      return home.
 
   - name: TX_0072
     index: 0x72
@@ -965,12 +992,13 @@ groups:
     index: auto
     text: |-
       You got a
-      \col(1)Mermaid Suit\col(0)!
-      Now you can swim
-      in deep waters.
-      Press \col(0x84)\item(0x00)\col(0) to swim,
-      \bbtn to dive and
-      \abtn to use items.
+      \col(1)Frost Charm\col(0)!
+      It projects a
+      freezing aura in
+      lava, allowing
+      you to swim like
+      a Subrosian!
+
 
   - name: TX_00_GET_POWERGLOVE
     index: auto
@@ -984,9 +1012,11 @@ groups:
     index: auto
     text: |-
       You got the
-      \col(1)Cane of Somaria\col(0)!
-      Use it to create
-      blocks.
+      \col(1)Cane of Polaria\col(0)!
+      Create magnetic
+      blocks that can
+      be pushed or
+      thrown around.
 
   - name: TX_00_GET_SWITCHHOOK
     index: auto
@@ -1061,9 +1091,7 @@ groups:
     text: |-
       This is Subrosia
       Dance Hall.
-      Good dancers get
-      a prize. We're
-      about to
+      We're about to
       practice. Would
       you like to
       dance with us?
@@ -1136,8 +1164,7 @@ groups:
       You're pretty
       good. You're our
       best dancer
-      today! Here's
-      your prize!
+      today!
 
   - name: TX_010b
     index: 0x0b
@@ -1219,14 +1246,14 @@ groups:
   - name: TX_0200
     index: 0x00
     text: |-
-      Hero's Cave
+       Temple of 
+       Seasons
 
   - name: TX_0201
     index: 0x01
     text: |2-
-       Level 1
-       Gnarled Root
-        Dungeon
+       Level 4
+       Tower of Autumn
 
   - name: TX_0202
     index: 0x02
@@ -1244,9 +1271,8 @@ groups:
   - name: TX_0204
     index: 0x04
     text: |2-
-       Level 4
-       Dancing Dragon
-        Dungeon
+       Level 3
+       Tower of Spring
 
   - name: TX_0205
     index: 0x05
@@ -1257,22 +1283,20 @@ groups:
   - name: TX_0206
     index: 0x06
     text: |2-
-       Level 6
-       Ancient Ruins
+       Level 2
+       Tower of Summer
 
   - name: TX_0207
     index: 0x07
     text: |2-
-       Level 7
-       Explorer's
-       Crypt
+       Temple of 
+       Seasons
 
   - name: TX_0208
     index: 0x08
     text: |2-
-       Level 8
-       Sword & Shield
-       Maze
+       Level 1
+       Tower of Winter
 
   - name: TX_0209
     index: 0x09
@@ -2047,43 +2071,53 @@ groups:
   - name: TX_0800
     index: 0x00
     text: |-
-      \col(4)You've finally
-      come. When the
-      temple was
-      buried, I
-      thought perhaps
-      you wouldn't
-      come to see me.
+      \col(4)Brave hero...
+      You've landed in
+      Subrosia, under
+      the land of
+      Holodrum.
+      Only here, in
+      the Temple of
+      Seasons, can you
+      spring your way
+      to the Surface.
 
   - name: TX_0801
     index: 0x01
     text: |-
-      \col(1)This Temple of
-      Seasons is
-      where we four
-      spirits reside.
+      \col(1)Subrosia has but
+      one season, a
+      heat that puts
+      summer to shame.
+      The great Rod of
+      Seasons cannot
+      achieve its true
+      potential here.
 
   - name: TX_0802
     index: 0x02
     text: |-
-      \col(2)I've waited a
-      long time for
-      you. Do you
-      like spring?
-      Or summer?
-      Fall, perhaps?
+      \col(2)You must take
+      the Rod to the
+      Four Towers and
+      restore it to
+      its full glory.
+      Do not fall prey
+      to despair!
 
   - name: TX_0803
     index: 0x03
     text: |-
-      \col(3)But no! You must
-      love winter!\stop
-      Get the Rod of
-      Seasons and
-      visit us who
-      wait in each of
-      the four corner
-      towers!
+      \col(3)Make haste!
+      Winter is doing
+      its best to cool
+      things down.
+      You'll burn up
+      in this land of
+      lava unless you
+      empower the Rod
+      of Seasons with
+      its mighty cold!
 
   - name: TX_0804
     index: 0x04
@@ -2091,12 +2125,7 @@ groups:
       \col(3)Thank you for
       coming, child of
       the crested
-      hand. The Spirit
-      of Winter has
-      been waiting for
-      you.\stop
-      Din is our dear
-      friend...
+      hand.\stop
       Now, let me
       bestow the power
       of the Spirit of
@@ -2205,7 +2234,7 @@ groups:
     index: 0x0c
     text: |-
       Please hurry to
-      Din's aid.
+      the Surface!
 
   - name: TX_080d
     index: 0x0d
@@ -2237,9 +2266,8 @@ groups:
     text: |-
       \col(3)Now bring the
       Rod of Seasons
-      to us Season
-      Spirits in the
-      four towers!
+      to each of the
+      Four Towers!
 
   - name: TX_0811
     index: 0x11
@@ -2313,9 +2341,7 @@ groups:
   - name: TX_0901
     index: 0x01
     text: |-
-      Fertile Soil
-      Scattered seeds
-      are nourished.
+      Vasu Jewelers
 
   - name: TX_0902
     index: 0x02
@@ -2521,7 +2547,7 @@ groups:
   - name: TX_091f
     index: 0x1f
     text: |-
-      L-3 Ring Box
+      Big Ring Box
       Holds five
       seed rings.
 
@@ -2667,7 +2693,7 @@ groups:
     index: 0x35
     text: |-
       Gale Seeds
-      A windy trip.
+      Blow things away.
 
   - name: TX_0936
     index: 0x36
@@ -2693,7 +2719,7 @@ groups:
     index: 0x39
     text: |-
       Pegasus Seeds
-      Steals speed?
+      Knocks foes away!
 
   - name: TX_093a
     index: 0x3a
@@ -2705,8 +2731,7 @@ groups:
     index: 0x3b
     text: |-
       Mystery Seeds
-      A producer of
-      mystery effects.
+      Stunning!
 
   - name: TX_093c
     index: 0x3c
@@ -2747,15 +2772,17 @@ groups:
     index: 0x41
     text: |-
       Rod of Seasons
-      Best used from
-      atop a stump.
+      Smite the undead
+      and change the
+      seasons from
+      tree stumps.
 
   - name: TX_0942
     index: 0x42
     text: |-
       Magnetic Gloves
-      Magnetically
-      attractive!
+      Attract or
+      repel!
 
   - name: TX_0943
     index: 0x43
@@ -2816,16 +2843,16 @@ groups:
   - name: TX_094b
     index: 0x4b
     text: |-
-      Jewel
-      Treasure from a
-      bygone age.
+      Medal
+      Reward for
+      a great deed.
 
   - name: TX_094c
     index: 0x4c
     text: |-
-      Star-shaped Ore
-      Ore used when
-      bartering.
+      Ribbon
+      A big, beautiful
+      red ribbon.
 
   - name: TX_094d
     index: 0x4d
@@ -2916,9 +2943,10 @@ groups:
   - name: TX_09_MERMAIDSUIT
     index: auto
     text: |-
-      Mermaid Suit
-      The skin of the
-      mythical beast.
+      Frost Charm
+      Heat resistant
+      scale from an
+      ice dragon.
 
   - name: TX_09_POWERGLOVE
     index: auto
@@ -2930,8 +2958,8 @@ groups:
   - name: TX_09_CANE
     index: auto
     text: |-
-      Cane of Somaria
-      Used to create
+      Cane of Polaria
+      Create magnetic 
       blocks.
 
   - name: TX_09_SWITCHHOOK
@@ -3003,25 +3031,23 @@ groups:
   - name: TX_0a02
     index: 0x02
     text: |-
-      \slow()Not bad! But
-      it won't go so
-      well next time!
+      \slow()Not bad!
+      Take your prize,
+      little hero!
 
   - name: TX_0a03
     index: 0x03
     text: |-
-      So! You hope to
-      break my curse?
-      I'm tougher than
-      my sister!
-      I will stop you!
+      Like fire, huh?
+      Then you'll love
+      my little gift!
 
   - name: TX_0a04
     index: 0x04
     text: |-
-      \slow()Ugh... Next time
-      I shall leave
-      this \col(3)crypt\col(0)...
+      \slow()I'm impressed.
+      Go with pride,
+      little hero!
 
   - name: TX_0a05
     index: 0x05
@@ -3147,14 +3173,9 @@ groups:
   - name: TX_0b09
     index: 0x09
     text: |-
-      \pos(2)My books tell me
-      a fellow named
-      \col(3)Moosh\col(0) can also
-      save energy
-      while floating
-      to hit the
-      ground with
-      great force!
+      Meow! I'm looking
+      for a fish!
+      Meow!
 
   - name: TX_0b0a
     index: 0x0a
@@ -3218,13 +3239,14 @@ groups:
   - name: TX_0b12
     index: 0x12
     text: |-
-      My dad, \col(3)Talon\col(0),
-      went to climb
-      \col(3)Mt. Cucco\col(0), so I
-      have to care for
-      our hens. But
-      there's so much
-      I don't know...
+      \sfx(0x9d)I swam a long
+      way to get here.
+      My friend said
+      \col(1)Subrosian Fish\col(0)
+      are a delicacy.\stop
+      But they stink!\stop
+      Please take this
+      away from me!
 
   - name: TX_0b13
     index: 0x13
@@ -3249,10 +3271,11 @@ groups:
   - name: TX_0b15
     index: 0x15
     text: |-
-      I wonder if Dad
-      is all right up
-      there on
-      \col(3)Mt. Cucco\col(0)...
+      \sfx(0x9d)Was my friend
+      pulling a prank?
+      Or does he not
+      have a sense of
+      smell? Ugh!
 
   - name: TX_0b16
     index: 0x16
@@ -3476,47 +3499,37 @@ groups:
   - name: TX_0b31
     index: 0x31
     text: |-
-      Look! No matter
-      how much I call
-      her, my precious
-      Mittens won't
-      come down! If
-      only I had her
-      favorite treat--
-      Fish...
+      \pos(2)\sfx(0xc6)MEOW! Meow meow!\stop
+      (This cat looks
+      very hungry...)
 
   - name: TX_0b32
     index: 0x32
     text: |-
-      Hey there! You
-      have a \col(1)Fish\col(0)!
-      It's Mittens'
-      favorite food!
-      Is that for her?
+      Do you want to
+      feed her your
+      \col(1)Fish\col(0)?
         \opt()Of course \opt()No
 
   - name: TX_0b33
     index: 0x33
     text: |-
-      Oh! Thank you
-      so much!\stop
-      Mittens!
-      Here, Mittens!
+      \pos(2)\sfx(0xc6)Mrow...\stop
+      (This cat looks
+      devastated.)
 
   - name: TX_0b34
     index: 0x34
     text: |-
-      Meow!
+      \pos(2)\sfx(0xc6)Prrrrr!\stop
+      (This cat looks
+      thankful. Wait,
+      what's this?)
 
   - name: TX_0b35
     index: 0x35
     text: |-
-      Mittens! Oh,
-      good kitty!\stop
-      Thank you! Oh!
-      Yes! A reward...
-      Here! Take this
-      \col(1)Megaphone\col(0)!
+      \pos(2)\sfx(0xc6)Meow meow!
 
   - name: TX_0b36
     index: 0x36
@@ -7416,8 +7429,11 @@ groups:
   - name: TX_2706
     index: 0x06
     text: |-
-      The ore is all
-      in chunks.
+      A jeweler set up
+      shop down south.
+      It's been a gold
+      rush since this
+      "temple" fell...
 
   - name: TX_2707
     index: 0x07
@@ -7452,6 +7468,9 @@ groups:
       ever need any
       ore melted, come
       to the furnaces.
+      And here, take
+      this \col(1)Satchel\col(0) we
+      got on our dig!
 
   - name: TX_270a
     index: 0x0a
@@ -7560,7 +7579,18 @@ groups:
     index: 0x09
     text: |-
       That hole goes
-      to the "temple."
+      to the "temple,"
+      but it's flooded
+      up, and I can't
+      swim!
+      I heard a cool
+      \col(1)ring\col(0) could help
+      me in the water,
+      but it's up in
+      that super scary
+      \col(1)volcano\col(0). Too
+      many monsters! I
+      just can't win!
 
   - name: TX_280a
     index: 0x0a
@@ -7676,17 +7706,15 @@ groups:
     text: |-
       I heard \col(3)Rosa\col(0)
       lost her \col(1)Ribbon\col(0).
-      I'm looking for
-      something else
-      she'll like.
+      I gotta find
+      her a new one!
 
   - name: TX_290e
     index: 0x0e
     text: |-
-      You can find
-      \col(1)Star-Shaped Ore\col(0)
-      in the sands
-      around here.
+      Lost stuff gets
+      buried in these
+      sands...
 
   - name: TX_290f
     index: 0x0f
@@ -7709,10 +7737,12 @@ groups:
   - name: TX_2911
     index: 0x11
     text: |-
-      \col(3)Rosa\col(0), the pop
-      star, has been
-      seen around here
-      a lot lately.
+      \col(3)Rosa\col(0) loves to
+      hang out at the
+      southern beach.
+      ...not that I'm
+      stalking her or
+      anything!
 
   - name: TX_2912
     index: 0x12
@@ -7743,7 +7773,7 @@ groups:
       You can dig up
       treasure on this
       beach...\x20
-      \col(1)Star-Shaped Ore\col(0)!
+      \col(1)Ribbon\col(0)!
 
   - name: TX_2915
     index: 0x15
@@ -7758,10 +7788,10 @@ groups:
   - name: TX_2916
     index: 0x16
     text: |-
-      If you mix \col(1)Red
-      Ore\col(0) and
-      \col(1)Blue Ore\col(0), it
-      makes \col(1)Hard Ore\col(0).
+      You can make a
+      \col(1)Medal\col(0) if you mix 
+      \col(1)Red Ore\col(0) and \col(1)Blue 
+      Ore\col(0) in a furnace.
 
   - name: TX_2917
     index: 0x17
@@ -7803,7 +7833,7 @@ groups:
       and \col(1)Blue Ore\col(0)!
       Did you come to
       mix the two to
-      create \col(1)Hard Ore\col(0)?
+      create a \col(1)Medal\col(0)?
         \opt()Yep  \opt()Nope
 
   - name: TX_2a01
@@ -7825,7 +7855,7 @@ groups:
   - name: TX_2a04
     index: 0x04
     text: |-
-      Your \col(1)Hard Ore\col(0) is
+      Your \col(1)Medal\col(0) is
       done. Watch out!
       It's hot.
 
@@ -7849,11 +7879,14 @@ groups:
   - name: TX_2b01
     index: 0x01
     text: |-
-      Rare Peach Stone
-      I'll trade for
-      \col(1)\num1 Ore Chunks\col(0)
-      and
-      \col(1)10 Ember Seeds\col(0).
+      Weird spring thing.
+      Mind takin' it
+      off my hands?
+      I gotta clear up
+      that shelf for
+      all the \col(1)rings\col(0) I
+      found at the
+      "temple"...
       \jump(TX_2b0b)
     null_terminator: False
 
@@ -7976,12 +8009,10 @@ groups:
   - name: TX_2b10
     index: 0x10
     text: |-
-      It's shiny and
-      it has "Member's
-      Card" on it.
+      It's some sort
+      of contraption
       I don't know...
-      I'll trade for
-      \col(1)\num1 Ore Chunks\col(0).
+      Just take it.
       \jump(TX_2b0b)
     null_terminator: False
 
@@ -8095,13 +8126,12 @@ groups:
     index: 0x08
     text: |-
       \right Furnaces
+      and Lava Lake
 
   - name: TX_2e09
     index: 0x09
     text: |-
-      \left Subrosian
-         Hot Springs
-      \down Subrosian
+      Subrosian
          Dance Hall
 
   - name: TX_2e0a
@@ -8143,25 +8173,27 @@ groups:
   - name: TX_2e10
     index: 0x10
     text: |-
-      \Link...
-      You're my best
-      customer!
-      Take this
-      special gift.
-       Vasu
+      Come by \col(3)Vasu\col(0)
+      Jewelers to
+      appraise rings
+      for free!
 
   - name: TX_2e11
     index: 0x11
     text: |-
-      \right Winter Forest
-      \down Horon Village
+      Brave Explorers:
+      Fight with every
+      tool in your
+      arsenal!
 
   - name: TX_2e12
     index: 0x12
     text: |-
-      We carry
-      Treasure Maps.
-       Horon Shop
+      To all who seek
+      targets to grasp
+      from afar:
+      Tiles with \col(3)X\col(0)
+      mark the spot!
 
   - name: TX_2e13
     index: 0x13
@@ -8173,9 +8205,10 @@ groups:
   - name: TX_2e14
     index: 0x14
     text: |-
-      I've gone to
-      train.
-       Ricky
+      Short on heavy
+      pots and rocks?
+      They can't rival
+      iron blocks!
 
   - name: TX_2e15
     index: 0x15
@@ -8249,8 +8282,7 @@ groups:
   - name: TX_2f00
     index: 0x00
     text: |-
-      Growrrr!
-      You cannot pass!
+      For the King!
 
   - name: TX_2f01
     index: 0x01
@@ -8542,10 +8574,13 @@ groups:
     text: |-
       Do come in!\stop
       I am \col(3)Vasu\col(0), the
-      jeweler. Is this
-      your first time?
-      Then let me
-      explain jewelry.
+      jeweler. I came
+      to Subrosia to
+      seek out \col(1)five\col(0)
+      \col(1)rings\col(0) that I've
+      tracked down.
+      If you show me
+      these rings, I
       \jump(TX_303a)
     null_terminator: False
 
@@ -8568,24 +8603,33 @@ groups:
   - name: TX_3003
     index: 0x03
     text: |-
-      Do come in!
-      Welcome to
-      \col(3)Vasu\col(0) Jewelers.\stop
+      You've found me
+      again!\stop
       What can I do?\stop
-       \opt()Appraise \opt()List
+       \opt()Equip
        \opt()Quit
 
   - name: TX_3004
     index: 0x04
     text: |-
-      Which one shall
-      I appraise?
+      Yo! I can't wear
+      rings, but I can
+      put them in your
+      \col(1)Ring Box\col(0). Y'know,
+      if you wanna...\stop
+       \opt()Equip
+       \opt()Quit
 
   - name: TX_3005
     index: 0x05
     text: |-
-      It's 20 Rupees!
-       \opt()Appraise \opt()Quit
+      Hi! I help \col(3)Vasu\col(0)
+      contain rings in
+      those boxes he
+      designed. Want
+      some help?\stop
+       \opt()Equip
+       \opt()Quit
 
   - name: TX_3006
     index: 0x06
@@ -8599,13 +8643,15 @@ groups:
       You have this
       one already,
       so I'll buy it
-      for 30 Rupees.
+      for 30 Chunks.
 
   - name: TX_3008
     index: 0x08
     text: |-
-      \col(1)Rings\col(0) do nothing
-      unless worn!
+      Don't forget to
+      wear your \col(1)Ring\col(0)
+      by selecting it
+      while paused!
 
   - name: TX_3009
     index: 0x09
@@ -8729,28 +8775,8 @@ groups:
   - name: TX_3013
     index: 0x13
     text: |-
-      I'll appraise it
-      for free this
-      time, but after
-      this, it will be
-      20 Rupees per
-      \col(1)ring\col(0). If you get
-      two of the same
-      \col(1)ring\col(0), I'll buy
-      one for
-      30 Rupees.\stop
-      Now, the List!
-      Appraised \col(1)rings\col(0)
-      get added to the
-      List. When you
-      want a \col(1)ring\col(0),
-      move it from
-      your List to
-      your \col(1)box\col(0).
-      Talk to me to
-      see your List.
-      Let's take a
-      peek at it now.
+      Let's look at
+      that ring...
 
   - name: TX_3014
     index: 0x14
@@ -8763,8 +8789,8 @@ groups:
     index: 0x15
     text: |-
       Oh! You don't
-      have any \col(1)rings\col(0)
-      in your List!
+      have any \col(1)rings\col(0)!
+      How sad for you!
 
   - name: TX_3016
     index: 0x16
@@ -9077,13 +9103,7 @@ groups:
   - name: TX_3033
     index: 0x33
     text: |-
-      Until you've had
-      a \col(1)ring\col(0) appraised
-      and its power
-      revealed, you
-      cannot wear it.\stop
-      Let's appraise
-      it!
+         
 
   - name: TX_3034
     index: 0x34
@@ -9094,7 +9114,7 @@ groups:
   - name: TX_3035
     index: 0x35
     text: |-
-      Take this \col(1)ring\col(0)!
+      Great job!
 
   - name: TX_3036
     index: 0x36
@@ -9138,33 +9158,16 @@ groups:
   - name: TX_303a
     index: 0x3a
     text: |-
-      \col(1)Rings\col(0) made from
-      \col(1)Mystical Seeds\col(0)
-      have very
-      mystical powers.
-      If you wear one,
-      its mystical
-      power will be
-      passed to you.
-      But you must
-      keep it in your
-      \col(1)Ring Box\col(0).
-      The mystical
-      power will
-      gradually weaken
-      and you won't
-      be able to use
-      it. Understood?
-        \opt()Yes \opt()No
+      can add them to
+      your \col(1)Ring Box\col(0).
 
   - name: TX_303b
     index: 0x3b
     text: |-
-      Oh! You don't
-      have a \col(1)Ring Box\col(0)?
-      I like you, so
-      here! Take this
-      \col(1)Ring Box\col(0).
+      Huh?
+      You don't have a
+      \col(1)Ring Box\col(0)?
+      Let's fix that!
 
   - name: TX_303c
     index: 0x3c
@@ -9219,87 +9222,88 @@ groups:
     text: |-
       Take this \col(1)ring\col(0)
       as a sign of our
-      friendship.
+      arrangement.
+      Four remain!
 
   - name: TX_3040
     index: 0x40
     text: |-
-      Friendship Ring
+      Armor Ring
 
   - name: TX_3041
     index: 0x41
     text: |-
-      Power Ring L-1
+      Sturdy Ring
 
   - name: TX_3042
     index: 0x42
     text: |-
-      Power Ring L-2
+      Snowshoe Ring
 
   - name: TX_3043
     index: 0x43
     text: |-
-      Power Ring L-3
+      Dancer's Ring
 
   - name: TX_3044
     index: 0x44
     text: |-
-      Armor Ring L-1
+      Swimmer's Ring
 
   - name: TX_3045
     index: 0x45
     text: |-
-      Armor Ring L-2
+      Quicksand Ring
 
   - name: TX_3046
     index: 0x46
     text: |-
-      Armor Ring L-3
+      Zora Ring
 
   - name: TX_3047
     index: 0x47
     text: |-
-      Red Ring
+      Snowshoe Ring
 
   - name: TX_3048
     index: 0x48
     text: |-
-      Blue Ring
+      Dancer's Ring
 
   - name: TX_3049
     index: 0x49
     text: |-
-      Green Ring
+      Quicksand Ring
 
   - name: TX_304a
     index: 0x4a
     text: |-
-      Cursed Ring
+      Gold Joy Ring
 
   - name: TX_304b
     index: 0x4b
     text: |-
-      Expert's Ring
+      Subrosian Ring
 
   - name: TX_304c
     index: 0x4c
     text: |-
-      Blast Ring
+      Dancer's Ring
 
   - name: TX_304d
     index: 0x4d
     text: |-
-      Rang Ring L-1
+      Quicksand Ring
 
   - name: TX_304e
     index: 0x4e
     text: |-
-      GBA Time Ring
+      Gold Joy Ring
 
   - name: TX_304f
     index: 0x4f
     text: |-
-      Maple's Ring
+      Subrosian Ring
 
   - name: TX_3050
     index: 0x50
@@ -9334,37 +9338,37 @@ groups:
   - name: TX_3056
     index: 0x56
     text: |-
-      Charge Ring
+      Zora Ring
 
   - name: TX_3057
     index: 0x57
     text: |-
-      Light Ring L-1
+      Zora Ring
 
   - name: TX_3058
     index: 0x58
     text: |-
-      Light Ring L-2
+      Snowshoe Ring
 
   - name: TX_3059
     index: 0x59
     text: |-
-      Bomber's Ring
+      Dancer's Ring
 
   - name: TX_305a
     index: 0x5a
     text: |-
-      Green Luck Ring
+      Quicksand Ring
 
   - name: TX_305b
     index: 0x5b
     text: |-
-      Blue Luck Ring
+      Gold Luck Ring
 
   - name: TX_305c
     index: 0x5c
     text: |-
-      Gold Luck Ring
+      Subrosian Ring
 
   - name: TX_305d
     index: 0x5d
@@ -9394,7 +9398,7 @@ groups:
   - name: TX_3062
     index: 0x62
     text: |-
-      Roc's Ring
+      Dancer's Ring
 
   - name: TX_3063
     index: 0x63
@@ -9544,83 +9548,83 @@ groups:
   - name: TX_3080
     index: 0x80
     text: |-
-      Symbol of a
-      meeting
+      Halve damage taken
 
   - name: TX_3081
     index: 0x81
     text: |-
-      Sword damage \up
-      Damage taken \up
+      Unmoved by
+      conveyer floors
 
   - name: TX_3082
     index: 0x82
     text: |-
-      Sword damage \up\up
-      Damage taken \up\up
+      No sliding on
+      ice
 
   - name: TX_3083
     index: 0x83
     text: |-
-      Sword damage \up\up\up
-      Damage taken \up\up\up
+      Cracked floors
+      don't crumble
 
   - name: TX_3084
     index: 0x84
     text: |-
-      Damage taken \down
-      Sword damage \down
+      Swimming speed \up
 
   - name: TX_3085
     index: 0x85
     text: |-
-      Damage taken \down\down
-      Sword damage \down\down
+      Swimming speed \up
 
   - name: TX_3086
     index: 0x86
     text: |-
-      Damage taken \down\down\down
-      Sword damage \down\down\down
+      Dive without
+      breathing
 
   - name: TX_3087
     index: 0x87
     text: |-
-      Sword damage x 2
+      No sliding on
+      ice
 
   - name: TX_3088
     index: 0x88
     text: |-
-      Damage taken=1/2
+      Cracked floors
+      don't crumble
 
   - name: TX_3089
     index: 0x89
     text: |-
-      Sword damage \up
-      Damage taken \down
+      No sinking in
+      quicksand
 
   - name: TX_308a
     index: 0x8a
     text: |-
-      1/2 Sword damage
-      Damage taken x 2
+      Find double
+      items
 
   - name: TX_308b
     index: 0x8b
     text: |-
-      Punch when not
-      equipped
+      Become a
+      Subrosian
 
   - name: TX_308c
     index: 0x8c
     text: |-
-      Bomb damage \up
+      Cracked floors
+      don't crumble
 
   - name: TX_308d
     index: 0x8d
     text: |-
-      Boomerang
-      damage \up
+      No sinking in
+      quicksand
 
   - name:
     - TX_308e
@@ -9629,12 +9633,14 @@ groups:
     - 0x8e
     - 0xb3
     text: |-
-      Life Advanced!
+      Find double
+      items
 
   - name: TX_308f
     index: 0x8f
     text: |-
-      Maple meetings \up
+      Become a
+      Subrosian
 
   - name: TX_3090
     index: 0x90
@@ -9674,38 +9680,38 @@ groups:
   - name: TX_3096
     index: 0x96
     text: |-
-      Spin Attack
-      charges quickly
+      Dive without
+      breathing
 
   - name: TX_3097
     index: 0x97
     text: |-
-      Sword beams
-      at -2 Hearts
+      No sliding on
+      ice
 
   - name: TX_3098
     index: 0x98
     text: |-
-      Sword beams
-      at -3 hearts
+      Cracked floors
+      don't crumble
 
   - name: TX_3099
     index: 0x99
     text: |-
-      Set two Bombs
-      at once
+      No sinking in
+      quicksand
 
   - name: TX_309a
     index: 0x9a
     text: |-
-      1/2 damage from
-      traps
+      Find double
+      items
 
   - name: TX_309b
     index: 0x9b
     text: |-
-      1/2 damage from
-      beams
+      Become a
+      Subrosian
 
   - name: TX_309c
     index: 0x9c
@@ -10476,7 +10482,7 @@ groups:
   - name: TX_3600
     index: 0x00
     text: |-
-      Your jewels fit
+      Your medal fits
       perfectly!
 
   - name: TX_3601
@@ -10536,10 +10542,12 @@ groups:
   - name: TX_3701
     index: 0x01
     text: |-
-      \sfx(0xc7)Do you know of
-      the \col(1)Goron Vase\col(0)?\stop
-      All collectors
-      want to have it!
+      \sfx(0xc7)I came here to
+      find treasure in
+      these ruins, but
+      my friend took
+      the good stuff
+      to his shop...
 
   - name: TX_3702
     index: 0x02
@@ -10554,16 +10562,19 @@ groups:
   - name: TX_3703
     index: 0x03
     text: |-
-      \sfx(0xc7)\col(3)Goron Mountain\col(0)
-      has always had
-      winter year-
-      round, but ever
-      since the \col(3)Temple
-      of Seasons\col(0) sank,
-      it's gotten even
-      colder. You can
-      catch cold just
-      going outside.
+      \sfx(0xc7)I was exploring
+      this Tower, but
+      the floor is
+      crumbling!
+      You'd need the
+      graceful steps
+      of a \col(1)Subrosian
+      Dance Master\col(0) to
+      avoid falling.
+      So I locked it
+      up to be safe. 
+      You're welcome!
+      
 
   - name: TX_3704
     index: 0x04
@@ -10576,8 +10587,15 @@ groups:
   - name: TX_3705
     index: 0x05
     text: |-
-      \sfx(0xc7)Lava, huh?
-      I hate the cold.
+      \sfx(0xc7)My brother
+      locked up one of
+      the doors to the
+      \col(3)Temple\col(0) because
+      of the cracks in
+      the floor.
+      I bet the Dance
+      Master can slide
+      right over 'em!
 
   - name: TX_3706
     index: 0x06
@@ -10609,47 +10627,49 @@ groups:
   - name: TX_3709
     index: 0x09
     text: |-
-      \sfx(0xc7)It's so nice of
-      you to come all
-      the way here
-      just to see me!
-      Since you did,
-      shall I make it
-      so you can carry
-      more \col(1)rings\col(0)?
+      \sfx(0xc7)Oh! Uh...
+      Sorry, I'm all
+      sold out of the
+      treasures from
+      the temple...\stop
+      Do you want this
+      \col(1)weird chain\col(0) that
+      nobody bought?
         \opt()Yes! \opt()No
 
   - name: TX_370a
     index: 0x0a
     text: |-
-      \sfx(0xc7)Then let me
-      see your \col(1)box\col(0).\stop
-      Do this here...
-      That there...\stop
-      OK! I'm done!
+      \sfx(0xc7)Your call!
+      Here you go!
 
   - name: TX_370b
     index: 0x0b
     text: |-
-      \sfx(0xc7)Living alone is
-      nice, but it can
-      get lonely...
+      \sfx(0xc7)Welp, this shop
+      is a bust...
+      But that's the 
+      salvage industry
+      for you!
 
   - name: TX_370c
     index: 0x0c
     text: |-
-      \sfx(0xc7)Mind your own
-      business...\stop
-      Is that your
-      attitude..?
+      \sfx(0xc7)That makes
+      sense. It looks
+      sorta useless...
 
   - name: TX_370d
     index: 0x0d
     text: |-
-      ...But you don't
-      have a \col(1)Ring Box\col(0).
-      Come back when
-      you have one.
+      ...wait, maybe
+      you should get a
+      \col(1)Ring Box\col(0) first.
+      \col(3)Vasu\col(0) the Jeweler
+      did me a solid,
+      and he needs an
+      assistant Ring
+      Gatherer...
 
   - name: TX_370e
     index: 0x0e
@@ -10766,86 +10786,103 @@ groups:
     - 0x0c
     - 0x0d
     text: |-
-      When the mouth
-      opens, attack
-      from within.
-      Then super-
-      human strength
-      will prevail.
+      Seek the Seeds
+      of Seasons:
+      The blustery
+      \col(3)wind of Winter\col(0),
+      the rush of
+      \col(4)Springing steps\col(0),
+      the brilliant
+      \col(1)flame of Summer\col(0),
+      and the harvest
+      \col(2)scent of Autumn\col(0).
 
   - name: TX_390e
     index: 0x0e
     text: |-
-      A guarded body
-      watches with
-      unguarded eyes.
+      You cannot climb
+      unless you \col(2)Fall\col(0).
 
   - name: TX_390f
     index: 0x0f
     text: |-
-      Recall the order
-      you slay the
-      knights in.
+      As you seek the
+      \col(3)Seeds of Winter\col(0),
+      beware flurries
+      of all kinds...
 
   - name: TX_3910
     index: 0x10
     text: |-
-      A silent watch
-      may be needed.
+      Four Knights
+      must fall for
+      heroes to rise.
 
   - name: TX_3911
     index: 0x11
     text: |-
-      The magical ice
-      freezes all.
+      How do you warp
+      fire and ice?
+      How do you slay
+      a heart of ruby?
+      It's a \col(4)mystery\col(0)!
 
   - name: TX_3912
     index: 0x12
     text: |-
-      The weak shall
-      not move the
-      blue rollers.
+      The western path
+      tests \col(4)courage\col(0).
+      The eastern path
+      tests \col(3)wisdom\col(0).
+      Both are needed
+      to test \col(1)power\col(0)
+      back down south!
 
   - name: TX_3913
     index: 0x13
     text: |-
-      I shall be
-      your guide.
+      When it's hard
+      to take a step,
+      try reaching for
+      your cane!
 
   - name: TX_3914
     index: 0x14
     text: |-
-      Do not forget
-      to give me
-      Mystery Seeds.
+      It may seem
+      safer to walk
+      with a cane.
+      But here, you
+      must run!
 
   - name: TX_3915
     index: 0x15
     text: |-
-      In water, it is
-      invincible...
+      Summer!
 
   - name: TX_3916
     index: 0x16
     text: |-
-      The source of
-      the curse is
-      hidden in
-      darkness.
+      Autumn!
 
   - name: TX_3917
     index: 0x17
     text: |-
-      Good defense is
-      the best offense
-      against spikes.
+      With \col(3)wisdom\col(0), you
+      must dive!
+      With \col(1)power\col(0), you
+      must lift!
+      With \col(4)courage\col(0),
+      you must leap!
 
   - name: TX_3918
     index: 0x18
     text: |-
-      Jumping up and
-      on will send you
-      even higher.
+      \col(3)Reflect\col(0) on my
+      words: there is
+      no season where
+      evil's gaze is
+      welcome here.
 
   - name: TX_3919
     index: 0x19
@@ -10883,13 +10920,14 @@ groups:
   - name: TX_3a00
     index: 0x00
     text: |-
-      It was so stormy
-      that \col(3)Cap'n\col(0) lost
-      the \col(1)bell\col(0) he got
-      from a special
-      someone.
-      That's a bit o'
-      trouble...
+      I'm allergic to
+      \col(3)Cap'n\col(0)'s cat, so
+      he ordered me to
+      search the beach
+      for his \col(1)medal\col(0).
+      I dug everywhere
+      to no avail!
+      Arrgh!
 
   - name: TX_3a01
     index: 0x01
@@ -10903,14 +10941,10 @@ groups:
   - name: TX_3a02
     index: 0x02
     text: |-
-      Our ship got
-      caught in a
-      storm and sank.
-      When we woke,
-      'ere we were.
-      Where are we?
-      It all looks so
-      weird.
+      Where oh where
+      could that \col(1)medal\col(0)
+      be? \col(3)Cap'n\col(0) always
+      keeps it close!
 
   - name: TX_3a03
     index: 0x03
@@ -10927,8 +10961,8 @@ groups:
     text: |-
       With the \col(3)Cap'n\col(0)
       in such a state,
-      we'll never get
-      the ship out!
+      nobody's fed his
+      cat! Poor girl!
 
   - name: TX_3a05
     index: 0x05
@@ -10962,14 +10996,10 @@ groups:
   - name: TX_3a08
     index: 0x08
     text: |-
-      'Ave you seen
-      our ship? It's
-      over by the
-      graveyard.
-      We 'aven't fixed
-      it, so it's in
-      terrible shape.
-
+      Ahoy! Here to
+      join a \col(1)treasure\col(0)
+      \col(1)hunt\col(0)? Come in!
+    
   - name: TX_3a09
     index: 0x09
     text: |-
@@ -11020,9 +11050,12 @@ groups:
   - name: TX_3a0f
     index: 0x0f
     text: |-
-      Aye, I guess
-      I'm used to life
-      'ere now.
+       \col(3)Cap'n\col(0) brought us
+       here to hunt for
+       treasure. But
+       instead, he lost
+       his \col(1)medal\col(0)!
+
 
   - name: TX_3a10
     index: 0x10
@@ -11078,50 +11111,40 @@ groups:
   - name: TX_3a16
     index: 0x16
     text: |-
-      Useless fools!
-      Can't someone
-      find me \col(1)bell\col(0)?\stop
-      Aye? You..?
+      Ar, har, har!    
 
   - name: TX_3a17
     index: 0x17
     text: |-
       \call(TX_3a16)\stop
-      Ar, har, har!
-      Don't be silly!\n
+      Can't someone
+      find me \col(1)medal\col(0)?\stop
+      Aye? You..?\n
     null_terminator: False
 
   - name: TX_3a18
     index: 0x18
     text: |-
-      You ain't an
-      experienced
-      adventurer yet!
-      If you 'aven't
-      at least proven
-      your adventurin'
-      skills by seein'
-      the inside o'
-      some ruins, I've
-      no use for you!
+      You ain't got a
+      clue. Begone!
 
   - name: TX_3a19
     index: 0x19
     text: |-
       \call(TX_3a16)\stop
-      Aye, I can see
-      it in your eyes.
-      You're a
-      competent
-      adventurer...
-      OK! Go get it!\n
+      ...me cat?
+      Me CAT had it?
+      And she gave it
+      to you? Fine!
+      Yarr! Keep it!\n
     null_terminator: False
 
   - name: TX_3a1a
     index: 0x1a
     text: |-
-      Find me \col(1)bell\col(0)!
-      I'll be waitin'!
+      I'm a scurvy dog
+      if a cat can get
+      one up on me!
 
   - name: TX_3a1b
     index: 0x1b
@@ -11539,22 +11562,19 @@ groups:
       \call(TX_3b14)
       So what'll it\x20
       be?\stop
-       \opt()Make it fine!
+       \opt()Yes, sir!
        \opt()Do whatever.
 
   - name: TX_3b0b
     index: 0x0b
     text: |-
-      "Fine!"--?!?\stop
-      You put too much
-      value on your
-      belongings!\stop
-      Try again later!
+      I'm a woman!
+      How dare you!
+      Get out!
 
   - name: TX_3b0c
     index: 0x0c
     text: |-
-      "Do whatever"???\stop
       Say no more!
 
   - name: TX_3b0d
@@ -11614,9 +11634,8 @@ groups:
       The Master
       misses nothing!\stop
       That \col(1)Hard Ore\col(0)
-      could make your
-      cheap \col(1)shield\col(0)
-      amazingly fine!
+      could be shaped
+      into a fine \col(1)Medal\col(0)!
 
   - name: TX_3b15
     index: 0x15
@@ -11973,17 +11992,23 @@ groups:
   - name: TX_3e02
     index: 0x02
     text: |-
-      Things haven't
-      been right ever
-      since that
-      "temple" fell.
+      The "temple" had
+      to go and fall
+      into Subrosia.
+      Crashed into a
+      perfectly good
+      lava lake!
+      Even worse, now
+      we have this
+      ugly portal
+      to the Surface.
+      Ugh! Hideous!
 
   - name: TX_3e03
     index: 0x03
     text: |-
-      Whoa! A "temple"
-      fell into the
-      \col(3)East Plaza\col(0).
+      I'm all danced
+      out, oof!
 
   - name: TX_3e04
     index: 0x04
@@ -11998,6 +12023,9 @@ groups:
     text: |-
       Ahhh...
       It feels good!
+      But you'll burn
+      up without a
+      \col(3)special suit\col(0).
 
   - name: TX_3e06
     index: 0x06
@@ -12031,11 +12059,15 @@ groups:
   - name: TX_3e09
     index: 0x09
     text: |-
-      You can get a
-      lot of good
-      \col(1)Ore Chunks\col(0)
-      around here.
-
+      That "temple"
+      must be full of
+      \col(1)weird heart-
+      shaped doodads\col(0).
+      When it fell, a
+      few of 'em wound
+      up scattered in
+      Subrosia.
+      
   - name: TX_3e0a
     index: 0x0a
     text: |-
@@ -12056,22 +12088,15 @@ groups:
   - name: TX_3e0c
     index: 0x0c
     text: |-
-      If you dig up
-      the ground near
-      here, you can
-      get \col(1)Ore Chunks\col(0).
-      Some spots
-      produce lots of
-      \col(1)Ore Chunks\col(0)!
+      Get out of my
+      house, creep!
 
   - name: TX_3e0d
     index: 0x0d
     text: |-
-      If you can do
-      the Subrosian
-      Dance well, you
-      can get a
-      \col(1)Boomerang\col(0).
+      I hear the Dance
+      Master found a
+      \col(1)Magic Ring\col(0)!
 
   - name:
     - TX_3e0e
@@ -12089,10 +12114,10 @@ groups:
   - name: TX_3e10
     index: 0x10
     text: |-
-      Having Rupees
-      doesn't do you
-      any good. You
-      need \col(1)Ore Chunks\col(0)!
+      Are you a good
+      dancer? Show off
+      at the Dance
+      Hall up north!
 
   - name: TX_3e11
     index: 0x11
@@ -12103,10 +12128,12 @@ groups:
   - name: TX_3e12
     index: 0x12
     text: |-
-      \sym(0x1c)Diggin' around
-      for \col(1)Ore Chunks\col(0)\sym(0x1c)
-      \sym(0x1c)Diggin' down
-      for more chunks\sym(0x1c)
+      Whoa! With that
+      bracelet, this
+      load of dirt
+      would be so
+      much lighter!
+      You're so lucky!
 
   - name: TX_3e13
     index: 0x13
@@ -12120,22 +12147,21 @@ groups:
   - name: TX_3e14
     index: 0x14
     text: |-
-      I smell \col(1)Ore
-      Chunks\col(0) nearby...
+      I tried giving
+      \col(3)Rosa\col(0) a \col(1)Bomb
+      Flower\col(0), but it
+      blew up in my
+      face! Blast it!
 
   - name: TX_3e15
     index: 0x15
     text: |-
-      Rumors tell of
-      precious
-      \col(1)Red Ore\col(0) and
-      \col(1)Blue Ore\col(0).\stop
-      If you mix the
-      two, you get
-      unbelievably
-      hard ore!\stop
-      But it's a
-      secret!
+      If only I had a
+      \col(1)shovel\col(0), I could
+      dig treasures
+      from the ground.
+      Instead I gotta
+      haul this junk!
 
   - name: TX_3e16
     index: 0x16
@@ -12148,13 +12174,13 @@ groups:
   - name: TX_3e17
     index: 0x17
     text: |-
-      Lately, Subrosia
-      Market has begun
-      carrying lots
-      of weird things.\stop
-      I think they get
-      it all from the
-      "temple."
+      A Goron bought
+      Subrosia Market.
+      But he already
+      sold out of all
+      the treasure he
+      got from that
+      "temple"....
 
   - name: TX_3e18
     index: 0x18
@@ -12165,6 +12191,7 @@ groups:
       from far away...\stop
       \col(1)Boomerangs\col(0) are
       so useful!
+      But I wish I had a \col(1)Switch Hook\col(0)!
 
   - name: TX_3e19
     index: 0x19
@@ -12352,13 +12379,15 @@ groups:
     - 0x03
     - 0x04
     text: |-
-      \pos(2)So, the pesky
-      kid has come!\stop
-      I won't let you
-      stand up to me
-      anymore! This
-      time, victory
-      will be mine!
+      \pos(2)So you're the
+      punk scurrying
+      around my Tower!
+      I'm gonna take
+      over Subrosia
+      first, then the
+      whole Surface!
+      Just try and
+      stop me, kid!
 
   - name: TX_3f05
     index: 0x05
@@ -12366,10 +12395,11 @@ groups:
       \pos(0)Hak! Hak! How
       could this child
       defeat me?!?
-      Argh! I'll
-      remember this!
-      I shall get my
-      revenge!!!
+      Argh! Fine!
+      Keep that stupid
+      Subrosian Tower!
+      It's nicer up
+      here, anyway!
 
   - name: TX_3f06
     index: 0x06
@@ -12391,8 +12421,8 @@ groups:
       Oh! You have
       \col(1)Red Ore\col(0) and
       \col(1)Blue Ore\col(0) there!
-      Shall I make
-      \col(1)Hard Ore\col(0)?
+      Shall I make a
+      \col(1)Medal\col(0)?
         \opt()Yes \opt()No
 
   - name: TX_4001
@@ -12415,7 +12445,7 @@ groups:
     index: 0x04
     text: |-
       Here is your
-      \col(1)Hard Ore\col(0)!
+      \col(1)Medal\col(0)!
       It's hot, so be
       careful.
 
@@ -15060,7 +15090,7 @@ groups:
     index: 0x00
     text: |-
       You need a \col(1)key\col(0)
-      for this door!
+      to pass!
 
   - name: TX_5101
     index: 0x01
@@ -15071,8 +15101,8 @@ groups:
   - name: TX_5102
     index: 0x02
     text: |-
-      Huh? This block
-      has a keyhole.
+      You need a \col(1)key\col(0)
+      to pass!
 
   - name: TX_5103
     index: 0x03

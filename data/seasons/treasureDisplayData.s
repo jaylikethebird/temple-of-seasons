@@ -13,7 +13,6 @@ treasureDisplayData1:
 	.db TREASURE_BOOMERANG,     <wBoomerangLevel,        $07
 	.db TREASURE_PIRATES_BELL,  <wPirateBellState,       $09
 	.db TREASURE_MAGNET_GLOVES, <wMagnetGlovePolarity,   $0a
-	.db TREASURE_BRACELET,      <wBraceletLevel,         $0c
 	.db TREASURE_SWITCH_HOOK,   <wSwitchHookLevel,       $0d
 	.db TREASURE_HARP,          <wSelectedHarpSong,      $0f
 	.db $00,                    $00,                     $00
@@ -71,7 +70,7 @@ treasureDisplayData_standard:
 	.db $00,                         $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_MINECART_COLLISION
 	.db TREASURE_FOOLS_ORE,          $9a, $00, $00, $00, $ff, <TX_093f ; TREASURE_FOOLS_ORE
 	.db $00,                         $9a, $00, $9a, $00, $ff, <TX_0900 ; TREASURE_1f
-	.db $20,                         $80, $00, $83, $00, $ff, <TX_0932 ; TREASURE_EMBER_SEEDS
+	.db TREASURE_EMBER_SEEDS,        $80, $00, $83, $00, $ff, <TX_0932 ; TREASURE_EMBER_SEEDS
 	.db TREASURE_SCENT_SEEDS,        $80, $00, $84, $00, $ff, <TX_0933 ; TREASURE_SCENT_SEEDS
 	.db TREASURE_PEGASUS_SEEDS,      $80, $00, $85, $00, $ff, <TX_0934 ; TREASURE_PEGASUS_SEEDS
 	.db TREASURE_GALE_SEEDS,         $80, $00, $86, $00, $ff, <TX_0935 ; TREASURE_GALE_SEEDS
@@ -82,7 +81,7 @@ treasureDisplayData_standard:
 	.db TREASURE_RUPEES,             $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_RUPEES
 	.db $00,                         $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_HEART_REFILL
 	.db TREASURE_HEART_CONTAINER,    $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_HEART_CONTAINER
-	.db TREASURE_HEART_PIECE,        $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_HEART_PIECE
+	.db TREASURE_HEART_PIECE,        $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_SWITCH_HOOK
 	.db $00,                         $00, $00, $00, $00, $ff, <TX_0900 ; TREASURE_RING_BOX
 	.db TREASURE_RING,               $24, $00, $00, $00, $01, <TX_0917 ; TREASURE_RING
 	.db TREASURE_FLIPPERS,           $22, $05, $23, $05, $ff, <TX_0918 ; TREASURE_FLIPPERS
@@ -108,7 +107,7 @@ treasureDisplayData_standard:
 	.db TREASURE_GNARLED_KEY,        $37, $05, $00, $00, $ff, <TX_0944 ; TREASURE_GNARLED_KEY
 	.db TREASURE_FLOODGATE_KEY,      $38, $04, $00, $00, $ff, <TX_0945 ; TREASURE_FLOODGATE_KEY
 	.db TREASURE_DRAGON_KEY,         $39, $01, $00, $00, $ff, <TX_0946 ; TREASURE_DRAGON_KEY
-	.db TREASURE_STAR_ORE,           $f0, $03, $f1, $03, $ff, <TX_094c ; TREASURE_STAR_ORE
+	.db TREASURE_STAR_ORE,           $e6, $02, $e7, $02, $ff, <TX_094c ; TREASURE_STAR_ORE
 	.db TREASURE_RIBBON,             $e6, $02, $e7, $02, $ff, <TX_094d ; TREASURE_RIBBON
 	.db TREASURE_SPRING_BANANA,      $e8, $03, $e9, $03, $ff, <TX_0947 ; TREASURE_SPRING_BANANA
 	.db TREASURE_RICKY_GLOVES,       $de, $05, $df, $05, $ff, <TX_091b ; TREASURE_RICKY_GLOVES
@@ -131,11 +130,11 @@ treasureDisplayData_standard:
 	.db TREASURE_MERMAID_SUIT,       $2b, $04, $2c, $04, $ff, <TX_09_MERMAIDSUIT ; TREASURE_MERMAID_SUIT
 
 treasureDisplayData_satchel:
-	.db TREASURE_EMBER_SEEDS,        $80, $05, $83, $02, $01, <TX_092d
-	.db TREASURE_SCENT_SEEDS,        $80, $05, $84, $03, $01, <TX_092d
-	.db TREASURE_PEGASUS_SEEDS,      $80, $05, $85, $01, $01, <TX_092d
-	.db TREASURE_GALE_SEEDS,         $80, $05, $86, $01, $01, <TX_092d
-	.db TREASURE_MYSTERY_SEEDS,      $80, $05, $87, $00, $01, <TX_092d
+	.db TREASURE_EMBER_SEEDS,        $80, $05, $83, $02, $ff, <TX_092d
+	.db TREASURE_SCENT_SEEDS,        $80, $05, $84, $03, $ff, <TX_092d
+	.db TREASURE_PEGASUS_SEEDS,      $80, $05, $85, $01, $ff, <TX_092d
+	.db TREASURE_GALE_SEEDS,         $80, $05, $86, $01, $ff, <TX_092d
+	.db TREASURE_MYSTERY_SEEDS,      $80, $05, $87, $00, $ff, <TX_092d
 
 treasureDisplayData_slingshot:
 	.db TREASURE_EMBER_SEEDS,        $81, $04, $83, $02, $01, <TX_093c
@@ -145,29 +144,29 @@ treasureDisplayData_slingshot:
 	.db TREASURE_MYSTERY_SEEDS,      $81, $04, $87, $00, $01, <TX_093c
 
 treasureDisplayData_hyperSlingshot:
-	.db TREASURE_EMBER_SEEDS,        $81, $05, $83, $02, $01, <TX_093d
-	.db TREASURE_SCENT_SEEDS,        $81, $05, $84, $03, $01, <TX_093d
-	.db TREASURE_PEGASUS_SEEDS,      $81, $05, $85, $01, $01, <TX_093d
-	.db TREASURE_GALE_SEEDS,         $81, $05, $86, $01, $01, <TX_093d
-	.db TREASURE_MYSTERY_SEEDS,      $81, $05, $87, $00, $01, <TX_093d
+	.db TREASURE_EMBER_SEEDS,        $81, $05, $83, $02, $ff, <TX_093d
+	.db TREASURE_SCENT_SEEDS,        $81, $05, $84, $03, $ff, <TX_093d
+	.db TREASURE_PEGASUS_SEEDS,      $81, $05, $85, $01, $ff, <TX_093d
+	.db TREASURE_GALE_SEEDS,         $81, $05, $86, $01, $ff, <TX_093d
+	.db TREASURE_MYSTERY_SEEDS,      $81, $05, $87, $00, $ff, <TX_093d
 
 treasureDisplayData_sword:
-	.db TREASURE_SWORD,              $90, $00, $00, $00, $00, <TX_0923
-	.db TREASURE_SWORD,              $91, $05, $00, $00, $00, <TX_0924
-	.db TREASURE_SWORD,              $92, $04, $00, $00, $00, <TX_0925
+	.db TREASURE_SWORD,              $90, $00, $00, $00, $ff, <TX_0923
+	.db TREASURE_SWORD,              $91, $05, $00, $00, $ff, <TX_0924
+	.db TREASURE_SWORD,              $92, $04, $00, $00, $ff, <TX_0925
 
 treasureDisplayData_shield:
-	.db TREASURE_SHIELD,             $93, $00, $00, $00, $00, <TX_0920
-	.db TREASURE_SHIELD,             $94, $05, $00, $00, $00, <TX_0921
-	.db TREASURE_SHIELD,             $95, $04, $00, $00, $00, <TX_0922
+	.db TREASURE_SHIELD,             $93, $00, $00, $00, $ff, <TX_0920
+	.db TREASURE_SHIELD,             $94, $05, $00, $00, $ff, <TX_0921
+	.db TREASURE_SHIELD,             $95, $04, $00, $00, $ff, <TX_0922
 
 treasureDisplayData_feather:
 	.db TREASURE_FEATHER,            $96, $04, $00, $00, $00, <TX_092c
 	.db TREASURE_FEATHER,            $97, $05, $00, $00, $00, <TX_093e
 
 treasureDisplayData_boomerang:
-	.db TREASURE_BOOMERANG,          $9c, $05, $00, $00, $00, <TX_0927
-	.db TREASURE_BOOMERANG,          $9c, $04, $00, $00, $00, <TX_0940
+	.db TREASURE_BOOMERANG,          $9c, $05, $00, $00, $ff, <TX_0927
+	.db TREASURE_BOOMERANG,          $9c, $04, $00, $00, $ff, <TX_0940
 
 treasureDisplayData_tradeItem:
 	.db TREASURE_TRADEITEM,          $c0, $00, $c1, $00, $ff, <TX_0909
@@ -198,19 +197,19 @@ treasureDisplayData_flute:
 	.db TREASURE_FLUTE,              $8b, $01, $8f, $01, $ff, <TX_0931
 
 treasureDisplayData_bracelet:
-	.db TREASURE_BRACELET,           $99, $05, $00, $00, $00, <TX_092b, ; L1
-	.db TREASURE_BRACELET,           $af, $05, $00, $00, $00, <TX_09_POWERGLOVE, ; L2
+	.db TREASURE_BRACELET,           $99, $05, $00, $00, $ff, <TX_092b, ; L1
+	.db TREASURE_BRACELET,           $af, $05, $00, $00, $ff, <TX_09_POWERGLOVE, ; L2
 
 treasureDisplayData_switchHook:
-	.db TREASURE_SWITCH_HOOK,        $9f, $04, $00, $00, $00, <TX_09_SWITCHHOOK, ; L1
-	.db TREASURE_SWITCH_HOOK,        $9f, $04, $00, $00, $00, <TX_09_LONGHOOK,   ; L2
+	.db TREASURE_SWITCH_HOOK,        $9f, $04, $00, $00, $ff, <TX_09_SWITCHHOOK, ; L1
+	.db TREASURE_SWITCH_HOOK,        $9f, $04, $00, $00, $ff, <TX_09_LONGHOOK,   ; L2
 
 treasureDisplayData_shooter:
-	.db TREASURE_EMBER_SEEDS,        $8a, $05, $83, $02, $01, <TX_09_SEED_SHOOTER,
-	.db TREASURE_SCENT_SEEDS,        $8a, $05, $84, $03, $01, <TX_09_SEED_SHOOTER,
-	.db TREASURE_PEGASUS_SEEDS,      $8a, $05, $85, $01, $01, <TX_09_SEED_SHOOTER,
-	.db TREASURE_GALE_SEEDS,         $8a, $05, $86, $01, $01, <TX_09_SEED_SHOOTER,
-	.db TREASURE_MYSTERY_SEEDS,      $8a, $05, $87, $00, $01, <TX_09_SEED_SHOOTER,
+	.db TREASURE_EMBER_SEEDS,        $8a, $05, $83, $02, $ff, <TX_09_SEED_SHOOTER,
+	.db TREASURE_SCENT_SEEDS,        $8a, $05, $84, $03, $ff, <TX_09_SEED_SHOOTER,
+	.db TREASURE_PEGASUS_SEEDS,      $8a, $05, $85, $01, $ff, <TX_09_SEED_SHOOTER,
+	.db TREASURE_GALE_SEEDS,         $8a, $05, $86, $01, $ff, <TX_09_SEED_SHOOTER,
+	.db TREASURE_MYSTERY_SEEDS,      $8a, $05, $87, $00, $ff, <TX_09_SEED_SHOOTER,
 
 treasureDisplayData_harp:
 	.db $00, $02, $04, $02, $00, $05, <TX_09_HARP ; No song?

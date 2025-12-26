@@ -50,7 +50,7 @@ pushableTilePropertiesTable:
 	.db $10 $a0 $10 $01
 	.db $11 $a0 $10 $01
 	.db $12 $a0 $10 $01
-	.db $13 $0d $10 $01
+	.db $13 $0d $13 $01
 	.db $25 $a0 $25 $01
 	.db $07 $a0 $06 $01
 @sidescrolling:

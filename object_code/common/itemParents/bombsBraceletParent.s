@@ -349,7 +349,7 @@ parentItemCode_bracelet:
 	ld a,(wLinkInAir)
 	rlca
 	ret c
-	ld a,(wcc67)
+	;ld a,(wcc67)
 	or a
 	ret nz
 	ld a,(w1Link.var2a)

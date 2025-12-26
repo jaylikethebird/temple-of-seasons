@@ -36,6 +36,7 @@ cliffTilesTable:
 	.db $ea, ANGLE_DOWN
 	.db $eb, ANGLE_DOWN
 	.db $54, ANGLE_DOWN
+	.db $ff, ANGLE_DOWN
 	.db $00
 
 @makutree:
@@ -43,11 +44,14 @@ cliffTilesTable:
 
 @indoors:
 @dungeons:
+    .db $66, ANGLE_DOWN
+    .db $67, ANGLE_DOWN
 	.db $b0, ANGLE_DOWN
 	.db $b1, ANGLE_LEFT
 	.db $b2, ANGLE_UP
 	.db $b3, ANGLE_RIGHT
 	.db $05, ANGLE_UP
 	.db $06, ANGLE_DOWN
+	.db $9c, ANGLE_DOWN
 @sidescrolling:
 	.db $00

@@ -32,6 +32,8 @@ pushableTilePropertiesTable:
 @overworld:
 @subrosia:
 	.db $d6 $04 $9c $01
+	.db $10 $84 $10 $01
+	.db $fc $2d $fc $01
 @makutree:
 	.db $00
 
@@ -47,7 +49,7 @@ pushableTilePropertiesTable:
 	.db $2d $a0 $2d $01
 	.db $10 $a0 $10 $01
 	.db $11 $a0 $10 $01
-	.db $12 $a0 $10 $01
+	.db $12 $8c $12 $01
 	.db $13 $0d $10 $01
 	.db $25 $a0 $25 $01
 	.db $2f $8c $2f $02

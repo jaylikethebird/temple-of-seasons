@@ -352,7 +352,7 @@ oreChunkDigSpot:
 	jp interactionDelete
 	
 staticHeartPiece:
-	ldbc TREASURE_HEART_PIECE $00
+	ldbc TREASURE_HEART_PIECE $01
 misc1_spawnTreasureBCifRoomFlagBit5NotSet:
 	call getThisRoomFlags
 	and $20
@@ -833,7 +833,7 @@ hardOre:
 	call getThisRoomFlags
 	and $40
 	jp z,interactionDelete
-	ldbc TREASURE_HARD_ORE $00
+	ldbc TREASURE_SQUARE_JEWEL $01
 	jp misc1_spawnTreasureBCifRoomFlagBit5NotSet
 
 ; TODO: has 3 buttons, 2 keese (linked hero's cave?)

@@ -324,7 +324,7 @@
 	SND_b7                  db ; $b7 (blank)
 .else
 	SND_UNKNOWN_b5          db ; $b5 ; Not blank, but unknown
-	SND_b6                  db ; $b6 (blank)
+	SND_TOKAY               db ; $b6 (blank)
 	SND_UNKNOWN_b7          db ; $b7 ; Not blank, but unknown
 .endif
 

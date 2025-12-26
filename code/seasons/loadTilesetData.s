@@ -169,4 +169,4 @@ getMoblinKeepScreenIndex:
 	ret
 
 moblinKeepRooms:
-	.db $5b $5c $6b $6c $7b
+	.db $6d $5c $7d $6c $7b

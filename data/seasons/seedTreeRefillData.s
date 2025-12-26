@@ -14,7 +14,7 @@ seedTreeRefillLocations:
 	m_TreeRefillData $9e, (<wxSeedTreeRefillData+$08)
 	m_TreeRefillData $67, (<wxSeedTreeRefillData+$10)
 	m_TreeRefillData $72, (<wxSeedTreeRefillData+$18)
-	m_TreeRefillData $5f, (<wxSeedTreeRefillData+$20)
+	m_TreeRefillData $01, (<wxSeedTreeRefillData+$20)
 	m_TreeRefillData $10, (<wxSeedTreeRefillData+$28)
 	m_TreeRefillData $6f, (<wxSeedTreeRefillData+$30) ; king moblin?
 	m_TreeRefillData $f6, (<wxSeedTreeRefillData+$38) ; child

@@ -414,12 +414,11 @@ doorController_openWhenTorchesLit_left_2Torches:
 	setspeed $02
 	scriptjump doorController_shutUntilTorchesLit
 
-.ifdef ROM_AGES
 ; Subid $16
 doorController_openWhenTorchesLit_down_1Torch:
 	setcollisionradii $0a, $08
 	setangle $14
-	setspeed $01
+	setspeed $02
 	scriptjump doorController_shutUntilTorchesLit
 
 ; Subid $17
@@ -428,7 +427,6 @@ doorController_openWhenTorchesLit_left_1Torch:
 	setangle $16
 	setspeed $01
 	scriptjump doorController_shutUntilTorchesLit
-.endif
 
 
 ; ==================================================================================================
@@ -929,10 +927,11 @@ essenceScript_essenceGetCutscene:
 
 ; ==================================================================================================
 ; INTERAC_VASU
-; ==================================================================================================
+
+
 
 vasuScript:
-	setcollisionradii $12, $06
+	setcollisionradii $06, $06
 	makeabuttonsensitive
 
 @npcLoop:
@@ -940,56 +939,20 @@ vasuScript:
 	checkabutton
 	disableinput
 	jumpifglobalflagset GLOBALFLAG_OBTAINED_RING_BOX, @alreadyGaveRingBox
-	jumpifmemoryeq wIsLinkedGame, $00, @firstTime
-	jumpifmemoryset wObtainedRingBox, $01, @linkedGameFirstTime
 	scriptjump @firstTime
-
-@linkedGameFirstTime:
-	showtextlowindex <TX_303e
-	jumpifobjectbyteeq Interaction.var36, $01, ++ ; Check TREASURE_RING_BOX
-
-	; Give ring box in linked game
-	showtextlowindex <TX_303b
-	asm15 scriptHelp.vasu_giveRingBox
-	wait 1
-++
-	setdisabledobjectsto11
-	checktext
-	scriptjump @justGaveRingBox
 
 @firstTime:
 	showtextnonexitablelowindex <TX_3000
-@giveExplanation:
-	jumpiftextoptioneq $00, @explanationDone
-	showtextnonexitablelowindex <TX_303a
-	scriptjump @giveExplanation
-@explanationDone:
 	jumpifobjectbyteeq Interaction.var36, $01, ++ ; Check TREASURE_RING_BOX
 
 	; Give ring box in unlinked game
+	wait 3
 	showtextlowindex <TX_303b
 	asm15 scriptHelp.vasu_giveRingBox
 	wait 1
 	setdisabledobjectsto11
 	checktext
 ++
-	; Give friendship ring
-	showtextlowindex <TX_303f
-	asm15 scriptHelp.vasu_giveFriendshipRing
-	wait 1
-	setdisabledobjectsto11
-	checktext
-
-	; Force Link to appraise it
-	showtextlowindex <TX_3033
-	asm15 scriptHelp.vasu_openRingMenu, $00
-	wait 10
-
-	; Open ring list
-	showtextlowindex <TX_3013
-	asm15 scriptHelp.vasu_openRingMenu, $01
-	wait 10
-	showtextlowindex <TX_3008
 
 @justGaveRingBox:
 	setglobalflag GLOBALFLAG_OBTAINED_RING_BOX
@@ -997,37 +960,10 @@ vasuScript:
 	enableinput
 	scriptjump @npcLoop
 
-
 @alreadyGaveRingBox:
-	; Check whether to give special rings
-	asm15 scriptHelp.vasu_checkEarnedSpecialRing
-	jumptable_objectbyte Interaction.var3b
-	.dw @giveSlayersRing
-	.dw @giveWealthRing
-	.dw @giveVictoryRing
-	.dw @noSpecialRing
-
-@giveSlayersRing:
-	showtextlowindex <TX_3036
-	scriptjump @giveSpecialRing
-
-@giveWealthRing:
-	showtextlowindex <TX_3037
-	scriptjump @giveSpecialRing
-
-@giveVictoryRing:
-	showtextlowindex <TX_3039
-@giveSpecialRing:
-	checktext
-	asm15 scriptHelp.vasu_giveRingInVar3a
-	scriptjump @npcLoop
-
-
-; Just show normal welcome text
-@noSpecialRing:
 	showtextnonexitablelowindex <TX_3003
-	jumpiftextoptioneq $00, @appraise
-	jumpiftextoptioneq $01, @list
+	jumpiftextoptioneq $00, @list
+	jumpiftextoptioneq $01, @appraise
 
 	; Selected "Quit"
 	enableinput
@@ -1035,8 +971,6 @@ vasuScript:
 	scriptjump @npcLoop
 
 @appraise:
-	jumpifobjectbyteeq Interaction.var37, $00, @noUnappraisedRings
-	asm15 scriptHelp.vasu_openRingMenu, $00
 	scriptjump @exitedRingMenu
 
 @list:
@@ -1052,15 +986,6 @@ vasuScript:
 	scriptjump @npcLoop
 
 @giveHundredthRing:
-	showtextlowindex <TX_3038
-	checktext
-	unsetglobalflag GLOBALFLAG_APPRAISED_HUNDREDTH_RING
-	asm15 scriptHelp.vasu_giveHundredthRing
-	scriptjump @npcLoop
-
-
-@noUnappraisedRings:
-	showtextlowindex <TX_3014
 	scriptjump @npcLoop
 
 @noAppraisedRings:
@@ -1070,35 +995,83 @@ vasuScript:
 
 ; Red snake before beating unlinked game
 redSnakeScript_preLinked:
-	showtextnonexitablelowindex <TX_3009
-	jumpiftextoptioneq $00, redSnake_explain
+	setcollisionradii $06, $06
+	makeabuttonsensitive
 
-	writememory wTextIsActive, $01
+@npcLoop:
 	enableinput
-	scriptend
+	checkabutton
+	disableinput
+	showtextnonexitablelowindex <TX_3004
+	jumpiftextoptioneq $00, @list
+	jumpiftextoptioneq $01, @appraise
 
-redSnake_explain:
-	wait 30
-	showtextnonexitablelowindex <TX_300a
-	jumpiftextoptioneq $01, @explainBox
+	; Selected "Quit"
+	enableinput
+	showtextlowindex <TX_3008
+	scriptjump @npcLoop
 
-@explainAppraisal:
-	showtextnonexitablelowindex <TX_300b
-	scriptjump ++
+@appraise:
+	scriptjump @exitedRingMenu
 
-@explainBox:
-	showtextnonexitablelowindex <TX_300c
-++
-	jumpiftextoptioneq $00, redSnake_explain
-	writememory wTextIsActive, $01
-	scriptend
+@list:
+	jumpifobjectbyteeq Interaction.var38, $00, @noAppraisedRings
+	asm15 scriptHelp.vasu_openRingMenu, $01
 
+@exitedRingMenu:
+	wait 10
+	jumpifglobalflagset GLOBALFLAG_APPRAISED_HUNDREDTH_RING, @giveHundredthRing
 
-; Blue snake before beating unlinked game
+	showtextlowindex <TX_3008
+	enableinput
+	scriptjump @npcLoop
+
+@giveHundredthRing:
+	scriptjump @npcLoop
+
+@noAppraisedRings:
+	showtextlowindex <TX_3015
+	scriptjump @npcLoop
+
+; Blue snake ring help
 blueSnakeScript_preLinked:
-	showtextnonexitablelowindex <TX_301f
-	jumpiftextoptioneq $01, blueSnakeScript_doNotRemoveCable
-	scriptjump blueSnake_linkOrFortune
+	setcollisionradii $06, $06
+	makeabuttonsensitive
+
+@npcLoop:
+	enableinput
+	checkabutton
+	disableinput
+	showtextnonexitablelowindex <TX_3005
+	jumpiftextoptioneq $00, @list
+	jumpiftextoptioneq $01, @appraise
+
+	; Selected "Quit"
+	enableinput
+	showtextlowindex <TX_3006
+	scriptjump @npcLoop
+
+@appraise:
+	scriptjump @exitedRingMenu
+
+@list:
+	jumpifobjectbyteeq Interaction.var38, $00, @noAppraisedRings
+	asm15 scriptHelp.vasu_openRingMenu, $01
+
+@exitedRingMenu:
+	wait 10
+	jumpifglobalflagset GLOBALFLAG_APPRAISED_HUNDREDTH_RING, @giveHundredthRing
+
+	showtextlowindex <TX_3008
+	enableinput
+	scriptjump @npcLoop
+
+@giveHundredthRing:
+	scriptjump @npcLoop
+
+@noAppraisedRings:
+	showtextlowindex <TX_3015
+	scriptjump @npcLoop
 
 ; Blue snake after beating linked game
 blueSnakeScript_linked:

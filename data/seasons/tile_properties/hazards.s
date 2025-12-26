@@ -32,27 +32,34 @@ hazardCollisionTable:
 @subrosia:
 	.db $f3 $02
 	.db $f4 $02
-	.db $7b $04
-	.db $7c $04
-	.db $7d $04
-	.db $7e $04
-	.db $7f $04
-	.db $c0 $04
-	.db $c1 $04
-	.db $c2 $04
-	.db $c3 $04
-	.db $c4 $04
-	.db $c5 $04
-	.db $c6 $04
-	.db $c7 $04
-	.db $c8 $04
-	.db $c9 $04
-	.db $ca $04
-	.db $cb $04
-	.db $cc $04
-	.db $cd $04
-	.db $ce $04
-	.db $cf $04
+	.db $7b $01
+	.db $7c $01
+	.db $7d $01
+	.db $7e $01
+	.db $7f $01
+	.db $c0 $01
+	.db $c1 $01
+	.db $c2 $01
+	.db $c3 $01
+	.db $c4 $01
+	.db $c5 $01
+	.db $c6 $01
+	.db $c7 $01
+	.db $c8 $01
+	.db $c9 $01
+	.db $ca $01
+	.db $cb $01
+	.db $cc $01
+	.db $cd $01
+	.db $ce $01
+	.db $cf $01
+	.db $f3 $02
+	.db $d6 $02
+	.db $d7 $02
+	.db $d8 $02
+	.db $da $02
+
+
 @makutree:
 	.db $00
 

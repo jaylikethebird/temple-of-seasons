@@ -106,7 +106,7 @@ tilesetData:
 	.db UNIQUE_GFXH_SUBROSIA
 	.db GFXH_TILESET_SUBROSIA
 	.db PALH_TILESET_SUBROSIA_A
-	.db $1c, $04, $10
+	.db $1c, $04, $11
 
 	; 0x25
 	.db $1f, $81
@@ -158,10 +158,10 @@ tilesetData:
 	.db $34, $04, $ff
 
 	; 0x2c
-	.db $3f, $04
+	.db $3f, $84
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_INDOORS
-	.db PALH_TILESET_INDOORS_A
+	.db PALH_TILESET_SUBROSIA_INDOORS
 	.db $2e, $04, $18
 
 	; 0x2d
@@ -200,14 +200,14 @@ tilesetData:
 	.db $2f, $04, $18
 
 	; 0x32
-	.db $3f, $04
+	.db $3f, $84
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_CAVE
 	.db PALH_TILESET_MOBLIN_KEEP
 	.db $2f, $04, $18
 
 	; 0x33
-	.db $3f, $04
+	.db $47, $88
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_CAVE
 	.db PALH_TILESET_TEMPLE_OF_SEASONS
@@ -224,7 +224,7 @@ tilesetData:
 	.db $3f, $04
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_SUBROSIA_INDOORS
-	.db PALH_TILESET_SUBROSIA_FURNACE
+	.db PALH_TILESET_SIDESCROLL_SWORD_AND_SHIELD_MAZE_ICE
 	.db $31, $04, $18
 
 	; 0x36
@@ -238,42 +238,42 @@ tilesetData:
 	.db $41, $08
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_GNARLED_ROOT_DUNGEON
-	.db PALH_TILESET_GNARLED_ROOT_DUNGEON
+	.db PALH_TILESET_SIDESCROLL_UNDERWATER
 	.db $22, $05, $18
 
 	; 0x38
-	.db $42, $08
+	.db $54, $28
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_SNAKES_REMAINS
-	.db PALH_TILESET_SNAKES_REMAINS
-	.db $23, $05, $19
+	.db PALH_TILESET_SIDESCROLL_UNDERWATER
+	.db $23, $05, $1a
 
 	; 0x39
-	.db $43, $08
+	.db $41, $08
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_POISON_MOTHS_LAIR
-	.db PALH_TILESET_POISON_MOTHS_LAIR
+	.db PALH_TILESET_GRAVEYARD_AUTUMN
 	.db $24, $05, $18
 
 	; 0x3a
 	.db $44, $08
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_DANCING_DRAGON_DUNGEON
-	.db PALH_TILESET_DANCING_DRAGON_DUNGEON
+	.db PALH_TILESET_TEMPLE_SPRING
 	.db $25, $05, $18
 
 	; 0x3b
-	.db $45, $08
+	.db $46, $88
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_UNICORNS_CAVE
-	.db PALH_TILESET_UNICORNS_CAVE
+	.db PALH_TILESET_MAKU_TREE_INSIDE
 	.db $26, $05, $18
 
 	; 0x3c
-	.db $46, $08
+	.db $46, $88
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_ANCIENT_RUINS
-	.db PALH_TILESET_ANCIENT_RUINS
+	.db PALH_TILESET_MAKU_TREE_INSIDE
 	.db $27, $05, $19
 
 	; 0x3d
@@ -284,17 +284,17 @@ tilesetData:
 	.db $28, $04, $ff
 
 	; 0x3e
-	.db $47, $08
+	.db $46, $08
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_EXPLORERS_CRYPT
-	.db PALH_TILESET_EXPLORERS_CRYPT_A
+	.db PALH_TILESET_EXPLORERS_CRYPT_B
 	.db $29, $06, $18
 
 	; 0x3f
 	.db $47, $08
 	.db UNIQUE_GFXH_EXPLORERS_CRYPT_PALETTE_A
 	.db GFXH_TILESET_EXPLORERS_CRYPT
-	.db PALH_TILESET_EXPLORERS_CRYPT_A
+	.db PALH_TILESET_ONOX_CASTLE
 	.db $29, $06, $18
 
 	; 0x40
@@ -305,31 +305,31 @@ tilesetData:
 	.db $29, $06, $18
 
 	; 0x41
-	.db $48, $08
+	.db $4f, $88
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_SWORD_AND_SHIELD_MAZE_ICE
-	.db PALH_TILESET_SWORD_AND_SHIELD_MAZE_ICE
+	.db PALH_TILESET_TEMPLE_WINTER
 	.db $2a, $06, $18
 
 	; 0x42
-	.db $48, $08
+	.db $48, $88
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_SWORD_AND_SHIELD_MAZE_FIRE
-	.db PALH_TILESET_SWORD_AND_SHIELD_MAZE_FIRE
+	.db PALH_TILESET_TEMPLE_WINTER
 	.db $2a, $06, $18
 
 	; 0x43
 	.db $48, $08
 	.db UNIQUE_GFXH_SWORD_AND_SHIELD_MAZE_FIRE_MINIBOSS
 	.db GFXH_TILESET_SWORD_AND_SHIELD_MAZE_FIRE
-	.db PALH_TILESET_SWORD_AND_SHIELD_MAZE_FIRE_MINIBOSS
+	.db PALH_TILESET_TARM_RUINS_AUTUMN
 	.db $2a, $06, $18
 
 	; 0x44
 	.db $49, $08
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_ONOX_CASTLE
-	.db PALH_TILESET_ONOX_CASTLE
+	.db PALH_TILESET_ANCIENT_RUINS
 	.db $2b, $06, $18
 
 	; 0x45
@@ -410,10 +410,10 @@ tilesetData:
 	.db $2f, $06, $18
 
 	; 0x50
-	.db $4f, $10
+	.db $4f, $90
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_CAVE
-	.db PALH_TILESET_MAKU_TREE_INSIDE
+	.db PALH_TILESET_CAVE
 	.db $2f, $06, $18
 
 	; 0x51
@@ -438,7 +438,7 @@ tilesetData:
 	.db $2f, $06, $18
 
 	; 0x54
-	.db $4f, $10
+	.db $4f, $90
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_CAVE
 	.db PALH_TILESET_TEMPLE_WINTER
@@ -476,7 +476,7 @@ tilesetData:
 	.db $54, $28
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_SIDESCROLL
-	.db PALH_TILESET_SIDESCROLL_DANCING_DRAGON_DUNGEON
+	.db PALH_TILESET_SIDESCROLL_POISON_MOTHS_LAIR
 	.db $32, $05, $1a
 
 	; 0x5a
@@ -548,203 +548,203 @@ tilesetData:
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x64
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x65
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x66
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x67
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x68
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x69
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x6a
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x6b
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x6c
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x6d
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x6e
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x6f
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x70
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x71
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x72
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x73
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x74
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x75
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x76
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x77
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x78
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x79
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x7a
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x7b
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x7c
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x7d
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x7e
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 	; 0x7f
 	.db $0f, $01
 	.db $00
 	.db $00
-	.db $00
+	.db PALH_00
 	.db $00, $00, $00
 
 
@@ -753,7 +753,7 @@ tileset00Seasons:
 	.db $0f, $01
 	.db UNIQUE_GFXH_HORON_VILLAGE
 	.db GFXH_TILESET_OVERWORLD_SPRING
-	.db PALH_TILESET_OVERWORLD_SPRING_A
+	.db PALH_TILESET_ONOX_CASTLE_OUTSIDE_SPRING
 	.db $00, $00, $00
 
 	; Summer
@@ -782,7 +782,7 @@ tileset01Seasons:
 	.db $0f, $01
 	.db UNIQUE_GFXH_CLOCK_HOUSE
 	.db GFXH_TILESET_OVERWORLD_SPRING
-	.db PALH_TILESET_OVERWORLD_SPRING_A
+	.db PALH_TILESET_UNICORNS_CAVE
 	.db $01, $00, $00
 
 	; Summer
@@ -956,28 +956,28 @@ tileset07Seasons:
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_ENTRANCE
 	.db GFXH_TILESET_OVERWORLD_SPRING
-	.db PALH_TILESET_TARM_RUINS_SPRING
+	.db PALH_TILESET_OVERWORLD_SPRING_A
 	.db $08, $00, $00
 
 	; Summer
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_ENTRANCE
 	.db GFXH_TILESET_OVERWORLD_SUMMER
-	.db PALH_TILESET_TARM_RUINS_SUMMER
+	.db PALH_TILESET_OVERWORLD_SPRING_A
 	.db $08, $01, $00
 
 	; Autumn
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_ENTRANCE
 	.db GFXH_TILESET_OVERWORLD_AUTUMN
-	.db PALH_TILESET_TARM_RUINS_AUTUMN
+	.db PALH_TILESET_OVERWORLD_AUTUMN_A
 	.db $08, $02, $00
 
 	; Winter
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_ENTRANCE
 	.db GFXH_TILESET_OVERWORLD_WINTER
-	.db PALH_TILESET_TARM_RUINS_WINTER
+	.db PALH_TILESET_OVERWORLD_WINTER_A
 	.db $08, $03, $00
 
 tileset08Seasons:
@@ -1217,29 +1217,29 @@ tileset10Seasons:
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_NORTH
 	.db GFXH_TILESET_OVERWORLD_SPRING
-	.db PALH_TILESET_OVERWORLD_SPRING_A
-	.db $0f, $00, $03
+	.db PALH_TILESET_OVERWORLD_SPRING_C
+	.db $0f, $00, $02
 
 	; Summer
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_NORTH
 	.db GFXH_TILESET_OVERWORLD_SUMMER
-	.db PALH_TILESET_OVERWORLD_SUMMER_A
-	.db $0f, $01, $03
+	.db PALH_TILESET_OVERWORLD_SUMMER_C
+	.db $0f, $01, $02
 
 	; Autumn
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_NORTH
 	.db GFXH_TILESET_OVERWORLD_AUTUMN
-	.db PALH_TILESET_OVERWORLD_AUTUMN_A
-	.db $0f, $02, $03
+	.db PALH_TILESET_OVERWORLD_AUTUMN_C
+	.db $0f, $02, $02
 
 	; Winter
 	.db $0f, $01
 	.db UNIQUE_GFXH_TARM_RUINS_NORTH
 	.db GFXH_TILESET_OVERWORLD_WINTER
-	.db PALH_TILESET_OVERWORLD_WINTER_A
-	.db $0f, $03, $03
+	.db PALH_TILESET_OVERWORLD_WINTER_C
+	.db $0f, $03, $02
 
 tileset11Seasons:
 	; Spring
@@ -1507,7 +1507,7 @@ tileset1aSeasons:
 	.db $0f, $01
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_NATZU_PRAIRIE
-	.db PALH_TILESET_NATZU_PRAIRIE
+	.db PALH_TILESET_TARM_RUINS_SPRING
 	.db $18, $00, $00
 
 	; Summer
@@ -1528,5 +1528,5 @@ tileset1aSeasons:
 	.db $0f, $01
 	.db UNIQUE_GFXH_NONE
 	.db GFXH_TILESET_NATZU_WASTELAND
-	.db PALH_TILESET_NATZU_WASTELAND
+	.db PALH_TILESET_OVERWORLD_WINTER_A
 	.db $1a, $02, $05

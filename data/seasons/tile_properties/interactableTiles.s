@@ -48,6 +48,8 @@ interactableTilesTable:
 	.db $f1 $04
 	.db $f2 $05
 	.db $ec $07
+	.db $10 $c0
+	.db $fc $c0
 @makutree:
 	.db $00
 

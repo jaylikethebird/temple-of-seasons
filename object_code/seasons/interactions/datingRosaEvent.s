@@ -191,7 +191,12 @@ interactionCode31:
 	.db $00
 @@group4:
 	.db <ROOM_SEASONS_4f0 $02
+    .db <ROOM_SEASONS_4ba $02
+    .db <ROOM_SEASONS_41c $02
+	.db <ROOM_SEASONS_481 $02		
 @@group5:
+	.db <ROOM_SEASONS_587 $02
+	.db <ROOM_SEASONS_507 $02
 	.db $00
 
 @@state2:
@@ -334,13 +339,13 @@ interactionCode31:
 	ret nz
 	ld (hl),INTERAC_TREASURE
 	inc l
-	ld (hl),TREASURE_STAR_ORE
+	ld (hl),TREASURE_RIBBON
 	ld e,$71
 	ld a,(de)
 	ld l,$4b
 	jp setShortPosition
 +
-	ld a,TREASURE_STAR_ORE
+	ld a,TREASURE_RIBBON
 	call checkTreasureObtained
 	jr c,+
 	ld a,b
